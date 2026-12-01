@@ -315,7 +315,7 @@ def copy_validation(src: Path, dst: Path, repo: str) -> None:
     if not (src / "index.html").exists():
         return
     dst.mkdir(parents=True, exist_ok=True)
-    for name in ("index.html", "sample.csv", "shots.csv"):
+    for name in ("index.html", "sample.csv", "shots.csv", "shots-live.csv"):
         if (src / name).exists():
             shutil.copy(src / name, dst / name)
     (dst / "config.json").write_text(json.dumps({"repo": repo}))

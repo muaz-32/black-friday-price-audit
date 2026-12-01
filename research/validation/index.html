@@ -43,6 +43,9 @@ button { cursor: pointer; } button:disabled { opacity: .45; cursor: default; }
 .shot { max-height: 78vh; overflow: auto; border-radius: 8px; border: 1px solid var(--border); background: var(--page); }
 .shot img { display: block; width: 100%; height: auto; }
 .shot .none { padding: 40px 16px; color: var(--muted); text-align: center; }
+.views { display: flex; gap: 6px; margin: 0 0 8px; flex-wrap: wrap; }
+.views button[aria-pressed="true"] { border-color: var(--text2); font-weight: 600; }
+.live-note { font-size: 13px; margin: 0 0 8px; padding: 8px 10px; border-radius: 7px; border: 1px solid var(--border); background: var(--page); }
 dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0 0 10px; font-size: 13px; }
 dt { color: var(--muted); } dd { margin: 0; overflow-wrap: anywhere; }
 .price { font-variant-numeric: tabular-nums; }
@@ -113,7 +116,7 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } c
 try { $("coder").value = localStorage.getItem(KEY + "-coder") || ""; } catch {}
 $("coder").addEventListener("input", () => { try { localStorage.setItem(KEY + "-coder", $("coder").value.trim()); } catch {} });
 
-const state = { items: [], shots: {}, repo: "", idx: 0 };
+const state = { items: [], shots: {}, live: {}, view: {}, repo: "", idx: 0 };
 const status = (n) => { const c = store[n] || {}; const k = Q.filter(([q]) => c[q]).length; return k === Q.length ? "done" : k ? "partial" : ""; };
 const visible = () => {
   const f = $("filter").value;
@@ -129,13 +132,21 @@ function render() {
   if (!list.length) { $("app").innerHTML = `<p class="msg">Nothing to show with this filter.</p>`; return; }
   state.idx = Math.min(Math.max(state.idx, 0), list.length - 1);
   const it = list[state.idx], c = store[it.n] || {}, shot = state.shots[it.n] || {};
-  const img = shot.screenshot ? `https://github.com/${state.repo}/releases/download/validation/${encodeURIComponent(shot.screenshot)}` : "";
+  const live = state.live[it.n];
+  const view = live && (state.view[it.n] || "live") === "live" ? live : shot;
+  const img = view.screenshot ? `https://github.com/${state.repo}/releases/download/validation/${encodeURIComponent(view.screenshot)}` : "";
+  const day = (t) => (t || "").slice(0, 10);
   $("app").innerHTML = `
   <div class="layout">
     <div class="card">
-      <div class="shot">${img ? `<a href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="Screenshot of ${esc(it.store)} product page, taken ${esc(shot.taken_at)}" loading="eager"></a>`
+      ${live ? `<p class="live-note"><strong>Code from the ${live.preferred === "live" ? "later capture" : "Black Friday screenshot"}.</strong> ${esc(live.use)}</p>
+      <div class="views" role="group" aria-label="Screenshot">
+        <button type="button" data-view="shot" aria-pressed="${view === shot}" ${shot.screenshot ? "" : "disabled"}>${shot.taken_at ? esc(day(shot.taken_at)) : "Black Friday"} screenshot</button>
+        <button type="button" data-view="live" aria-pressed="${view === live}">${esc(day(live.taken_at))} capture${live.selected ? " (variant selected)" : ""}</button>
+      </div>` : ""}
+      <div class="shot">${img ? `<a href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="Screenshot of ${esc(it.store)} product page, taken ${esc(view.taken_at)}" loading="eager"></a>`
         : `<div class="none">No screenshot${shot.note ? `: ${esc(shot.note)}` : ""}. Open the live page instead.</div>`}</div>
-      <p class="note">${shot.taken_at ? `Taken ${esc(shot.taken_at)} UTC from a US runner${it.platform === "shopify" ? `, shown in the store's home market (${esc(it.country)})` : ""}.` : ""}</p>
+      <p class="note">${view.taken_at ? `Taken ${esc(view.taken_at)} UTC ${view === live ? `from ${esc(live.vantage)}` : "from a US runner"}${it.platform === "shopify" ? `, shown in the store's home market (${esc(it.country)})` : ""}${view === live && live.selected ? `, with ${esc(live.selected)} selected` : ""}.` : ""}</p>
     </div>
     <div class="card">
       <dl>
@@ -161,6 +172,7 @@ function render() {
   $("prev").addEventListener("click", () => { state.idx--; render(); });
   $("next").addEventListener("click", () => { state.idx++; render(); });
   $("app").querySelectorAll(".list button").forEach((b) => b.addEventListener("click", () => { state.idx = +b.dataset.i; render(); }));
+  $("app").querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () => { state.view[it.n] = b.dataset.view; render(); }));
 }
 function refreshStatus() {
   const list = visible();
@@ -193,11 +205,12 @@ $("import").addEventListener("change", async (e) => {
   save(); render(); e.target.value = "";
 });
 
-Promise.all(["sample.csv", "shots.csv", "config.json"].map((f) => fetch(f, { cache: "no-cache" }).then((r) => r.ok ? r.text() : "")))
-  .then(([sample, shots, config]) => {
+Promise.all(["sample.csv", "shots.csv", "shots-live.csv", "config.json"].map((f) => fetch(f, { cache: "no-cache" }).then((r) => r.ok ? r.text() : "")))
+  .then(([sample, shots, liveShots, config]) => {
     if (!sample) { $("app").innerHTML = `<p class="msg">The validation sample has not been drawn yet. It is drawn from the first Black Friday snapshot (27 Nov).</p>`; return; }
     state.items = parseCSV(sample);
     for (const s of parseCSV(shots || "")) state.shots[s.n] = s;
+    for (const s of parseCSV(liveShots || "")) if (s.n && s.screenshot) state.live[s.n] = s;
     try { state.repo = JSON.parse(config || "{}").repo || ""; } catch {}
     render();
   })
