@@ -2801,3 +2801,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-01T19:37:36Z,BD,8,michael caine,1000,2026-12-01T17:20:00Z,Deadline,"Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93"
 2026-12-01T19:37:36Z,BD,9,antequera vs levante,1000,2026-12-01T17:20:00Z,El Sol de Antequera,Siga en directo el partido de Copa del Rey entre Antequera y Levante
 2026-12-01T19:37:36Z,BD,10,ukraine vs england,200,2026-12-01T17:10:00Z,Reuters Connect,Licensable picture: FIFA Women's World Cup 2027 - UEFA Qualifiers - Play-Offs - First Leg - Ukraine v England
+2026-12-01T20:37:50Z,US,1,bayern munich,2000,2026-12-01T20:10:00Z,FC Bayern,"Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16"
+2026-12-01T20:37:50Z,US,2,baaja,2000,2026-12-01T20:10:00Z,Axios,House Democrats face 11th-hour standoff on energy permitting before taking power
+2026-12-01T20:37:50Z,US,3,patty hearst,500,2026-12-01T20:10:00Z,Yahoo,Patty Hearst’s family makes ‘emergency’ move to stop heiress’ socialite boyfriend from controlling her life and fortune
+2026-12-01T20:37:50Z,US,4,singer,2000,2026-12-01T20:00:00Z,ESPN,American singer who erred on 'O Canada' lyrics aces second chance in Toronto
+2026-12-01T20:37:50Z,US,5,cartagena - elche c. f.,1000,2026-12-01T20:00:00Z,Diario AS,Anselmi: “Hay que ser inteligentes y saber rotar y dosificar”
+2026-12-01T20:37:50Z,US,6,europa - rayo vallecano,500,2026-12-01T20:00:00Z,Diario AS,"Europa - Rayo Vallecano en directo: Copa del Rey hoy, en vivo"
+2026-12-01T20:37:50Z,US,7,numancia - athletic,1000,2026-12-01T19:50:00Z,Mundo Deportivo,Terzic reconoce que al Athletic le falta consistencia en el juego
+2026-12-01T20:37:50Z,US,8,bob chesney,1000,2026-12-01T19:50:00Z,ESPN,UCLA extends Bob Chesney after school's biggest turnaround
+2026-12-01T20:37:50Z,US,9,extremadura - real betis,5000,2026-12-01T19:40:00Z,ABC,El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»
+2026-12-01T20:37:50Z,US,10,inter vs genoa,5000,2026-12-01T19:20:00Z,Juvefc.com,Thuram's nine-game home run lifts Inter 11 points clear of Juventus -
+2026-12-01T20:37:50Z,GB,1,york city fc,200,2026-12-01T20:20:00Z,BBC,York City v Shrewsbury Town: League Two stats & head-to-head
+2026-12-01T20:37:50Z,GB,2,prue leith,500,2026-12-01T20:10:00Z,Woman & Home,'I'm not interested in the things Paul's interested in' Prue Leith gives update on Paul Hollywood friendship after Bake Off
+2026-12-01T20:37:50Z,GB,3,planet rugby,500,2026-12-01T20:10:00Z,BBC,No Ireland players in World Rugby dream team
+2026-12-01T20:37:50Z,GB,4,copa del rey,500,2026-12-01T20:10:00Z,Superdeporte,Los once elegidos por Luís Castro para la segunda ronda de Copa del Rey
+2026-12-01T20:37:50Z,GB,5,extremadura vs betis,500,2026-12-01T20:00:00Z,ABC,El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»
+2026-12-01T20:37:50Z,GB,6,chesterfield fc,200,2026-12-01T20:00:00Z,Derbyshire Times,"Zach Hemming, Ryan Boot and Chesterfield’s goalkeepers’ union"
+2026-12-01T20:37:50Z,GB,7,accrington stanley vs crewe,200,2026-12-01T19:40:00Z,BBC,Accrington Stanley v Crewe Alexandra: League Two stats & head-to-head
+2026-12-01T20:37:50Z,GB,8,ballymena vs larne,200,2026-12-01T19:40:00Z,BBC,Irish Premiership: Ballymena United vs Larne - text updates
+2026-12-01T20:37:50Z,GB,9,dfb-pokal,1000,2026-12-01T19:40:00Z,Kicker,Ultras schweigen: Ungewöhnliche Atmosphäre in Stuttgart
+2026-12-01T20:37:50Z,GB,10,gillingham vs swindon town,1000,2026-12-01T19:30:00Z,BBC,Gillingham v Swindon Town: League Two stats & head-to-head
+2026-12-01T20:37:50Z,CA,1,bayern munich,200,2026-12-01T20:20:00Z,FC Bayern,"Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16"
+2026-12-01T20:37:50Z,CA,2,dfb-pokal,200,2026-12-01T20:20:00Z,Stuttgarter Nachrichten,VfB Stuttgart News: So steht es um die angeschlagenen Abwehrspieler
+2026-12-01T20:37:50Z,CA,3,jonas johansson,100,2026-12-01T20:20:00Z,NHL.com,Senators agree to mutually terminate contract with Jonas Johansson
+2026-12-01T20:37:50Z,CA,4,copa del rey,100,2026-12-01T20:20:00Z,DAZN,"Antequera vs Levante de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España"
+2026-12-01T20:37:50Z,CA,5,майкл кейн,100,2026-12-01T20:10:00Z,Meduza,Умер актер Майкл Кейн
+2026-12-01T20:37:50Z,CA,6,inter – genoa,200,2026-12-01T19:50:00Z,La Gazzetta dello Sport,"Inter-Genoa, Chivu cambia ma non rinuncia a Lautaro: ecco chi gioca in Coppa Italia"
+2026-12-01T20:37:50Z,CA,7,coventry vs ipswich town,200,2026-12-01T19:40:00Z,BBC,"Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head"
+2026-12-01T20:37:50Z,CA,8,lil durk,100,2026-12-01T19:40:00Z,Rolling Stone,"Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest"
+2026-12-01T20:37:50Z,CA,9,wind,100,2026-12-01T19:40:00Z,azcentral.com and The Arizona Republic,"Arizona storm timeline. When wind, rain and maybe snow arrive near you"
+2026-12-01T20:37:50Z,CA,10,cfb wainwright,500,2026-12-01T19:30:00Z,CBC,Severely burned Alberta soldier takes first steps following fire at CFB Wainwright
+2026-12-01T20:37:50Z,AU,1,openai,100,2026-12-01T20:20:00Z,The Information,"OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts"
+2026-12-01T20:37:50Z,AU,2,bon jovi gold coast,200,2026-12-01T20:10:00Z,The Courier Mail,Bon Jovi’s first Gold Coast show in 33 years set to inject $20m into Queensland economy
+2026-12-01T20:37:50Z,AU,3,lani pallister,100,2026-12-01T20:10:00Z,Nine.com.au,‘Ruthless’ Aussie superstar stuns swimming with new record
+2026-12-01T20:37:50Z,AU,4,naplan,100,2026-12-01T19:50:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Underprivileged school beat Australia's richest in some NAPLAN areas
+2026-12-01T20:37:50Z,AU,5,britney spears,100,2026-12-01T19:50:00Z,Yahoo,Britney Spears Steps Out in Manhattan After Family Thanksgiving
+2026-12-01T20:37:50Z,AU,6,philadelphia marathon,500,2026-12-01T19:40:00Z,The Guardian,"Anthony Ellis, 25, dies after Philadelphia Marathon from same condition that killed NYC runner"
+2026-12-01T20:37:50Z,AU,7,inter vs genoa,200,2026-12-01T19:40:00Z,懂球帝,"John Stones starts for Inter vs Genoa after 77 days out, club weighs January defender move"
+2026-12-01T20:37:50Z,AU,8,chuck schumer,100,2026-12-01T19:40:00Z,ABC News & Headlines – Australian Broadcasting Corporation,"Schumer re-elected US Senate leader, vows to vanish 'dark cloud of Trumpism'"
+2026-12-01T20:37:50Z,AU,9,coventry vs ipswich town,200,2026-12-01T19:30:00Z,BeSoccer Livescore,Coventry v Ipswich: An Early Relegation Final
+2026-12-01T20:37:50Z,AU,10,cfmeu,2000,2026-12-01T19:20:00Z,ABC News & Headlines – Australian Broadcasting Corporation,VIDEO: Former Labor government under scrutiny over handling of industrial disputes
+2026-12-01T20:37:50Z,DE,1,kennet eichhorn,200,2026-12-01T20:20:00Z,Kicker,"Comeback in der U 19: Drei Gründe, warum Eichhorn bei Bayer noch warten muss"
+2026-12-01T20:37:50Z,DE,2,guardians of the galaxy,100,2026-12-01T20:20:00Z,IMDb,Chris Pratt wants James Gunn back for Guardians of the Galaxy 4
+2026-12-01T20:37:50Z,DE,3,aleksandar pavlović,200,2026-12-01T20:10:00Z,ESPN,Bayern's Kimmich gets three-game Bundesliga ban for pulling rival's hair
+2026-12-01T20:37:50Z,DE,4,kaulitz zwillinge,500,2026-12-01T20:00:00Z,BILD,"„Wetten, dass..?“: Karoline Herfurth und Jessica Schwarz kommen!"
+2026-12-01T20:37:50Z,DE,5,copa del rey,500,2026-12-01T20:00:00Z,DAZN,"Antequera vs Levante de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España"
+2026-12-01T20:37:50Z,DE,6,tatort friss oder stirb,100,2026-12-01T20:00:00Z,TV Movie,Tatort: Friss oder stirb am 01. Dezember 2026 um 20:15 Uhr auf BR
+2026-12-01T20:37:50Z,DE,7,jonas urbig,2000,2026-12-01T19:50:00Z,WELT,FC Bayern: Auch die Mannschaftskollegen wundern sich über Manuel Neuer
+2026-12-01T20:37:50Z,DE,8,fcb,1000,2026-12-01T19:50:00Z,FC Barcelona Website,FC Barcelona’s Christmas campaign that brings the entire Blaugrana family together
+2026-12-01T20:37:50Z,DE,9,criminal minds,200,2026-12-01T19:50:00Z,IMDb,'Criminal Minds' Icon Returns in New Albert Einstein CBS Series Trailer
+2026-12-01T20:37:50Z,DE,10,bayern munich,200,2026-12-01T19:50:00Z,FC Bayern,Liveticker: FC Bayern vs. Hertha BSC - DFB-Pokal 26/27
+2026-12-01T20:37:50Z,FR,1,malik bentalha,1000,2026-12-01T20:20:00Z,Journal des Femmes,"Malik Bentalha a perdu entre 35 et 40 kilos : ""Il fallait vraiment que je me mette au vélo elliptique"""
+2026-12-01T20:37:50Z,FR,2,jordan demain nous appartient,500,2026-12-01T20:20:00Z,AlloCiné,Demain nous appartient : ce qui vous attend dans l'épisode 2348 du mercredi 2 décembre 2026 [SPOILERS]
+2026-12-01T20:37:50Z,FR,3,inter milan,200,2026-12-01T20:20:00Z,Juvefc.com,Thuram's nine-game home run lifts Inter 11 points clear of Juventus -
+2026-12-01T20:37:50Z,FR,4,jerome commandeur,100,2026-12-01T20:20:00Z,Le Parisien,Jérôme Commandeur - « Après-soleil »
+2026-12-01T20:37:50Z,FR,5,fargo,100,2026-12-01T20:20:00Z,Valley News Live,Fargo police respond to hit-and-run that damaged garages at apartment complex; resident asks for help finding vehicle
+2026-12-01T20:37:50Z,FR,6,diamant blazi,100,2026-12-01T20:20:00Z,Eurosport,"Diamant Blazi, le basketteur-influenceur... et recrue olympique ?"
+2026-12-01T20:37:50Z,FR,7,laurence ferrari,2000,2026-12-01T20:10:00Z,Le Monde.fr,« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? »
+2026-12-01T20:37:50Z,FR,8,hollande,200,2026-12-01T20:10:00Z,franceinfo,Présidentielle : Olivier Faure demande à François Hollande de préciser ses intentions
+2026-12-01T20:37:50Z,FR,9,pauvreté,200,2026-12-01T20:10:00Z,Le Monde.fr,L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France
+2026-12-01T20:37:50Z,FR,10,programme tv,50000,2026-12-01T20:00:00Z,Télé-Loisirs,"Corinne (L'amour est dans le pré) perturbée par les commentaires des internautes, elle se confie sur les conséquences de la diffusion"
+2026-12-01T20:37:50Z,IT,1,67,500,2026-12-01T20:20:00Z,The New York Times,"Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67"
+2026-12-01T20:37:50Z,IT,2,cartagena - elche,200,2026-12-01T20:20:00Z,DAZN,"Cartagena vs Elche de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España"
+2026-12-01T20:37:50Z,IT,3,spence,200,2026-12-01T20:20:00Z,Tottenham Hotspur,‘She was outstanding’ | Ho’s praise for Vinberg after City success
+2026-12-01T20:37:50Z,IT,4,finale x factor 2026,100,2026-12-01T20:20:00Z,XFactor/Sky,"Semifinale X Factor 2026, Le Distanze cantano ""Mon amour"""
+2026-12-01T20:37:50Z,IT,5,copa italia,100,2026-12-01T20:20:00Z,DAZN,"Inter de Milán vs Genoa de Coppa Italia 2026/27: cuándo se juega, horario y canal de TV en España"
+2026-12-01T20:37:50Z,IT,6,coppa del re,100,2026-12-01T20:20:00Z,bet365 - Scommesse sportive online,"Extremadura-Real Betis: data, orario, probabili formazioni e dove vederla in TV e streaming"
+2026-12-01T20:37:50Z,IT,7,stankovic inter,2000,2026-12-01T20:10:00Z,La Gazzetta dello Sport,"Inter, ultima chance per Stankovic, Luis Henrique e Stones: serve una risposta o sarà mercato"
+2026-12-01T20:37:50Z,IT,8,raoul bova,500,2026-12-01T20:10:00Z,RaiPlay,Belve 11 - Rocío Muñoz Morales e gli audio di Raoul Bova - Video
+2026-12-01T20:37:50Z,IT,9,trinity netflix,100,2026-12-01T20:10:00Z,The Guardian,Trinity review – Jed Mercurio’s nuclear thriller is so terrible it’s criminal
+2026-12-01T20:37:50Z,IT,10,mediaset infinity,10000,2026-12-01T20:00:00Z,Youmark,Mediaset Infinity lancia PASSalCINEMA: in palio buoni per andare al cinema
+2026-12-01T20:37:50Z,ES,1,maria jesus montero,200,2026-12-01T20:20:00Z,EL PAÍS,El PSOE de Andalucía afronta dividido la discusión sobre la convocatoria del congreso extraordinario
+2026-12-01T20:37:50Z,ES,2,coventry city - ipswich,100,2026-12-01T20:20:00Z,BBC,"Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head"
+2026-12-01T20:37:50Z,ES,3,tdp,200,2026-12-01T20:10:00Z,https://www.metroindia.net/,BRS backs delimitation bill puts BJP in a spot
+2026-12-01T20:37:50Z,ES,4,huesca girona,200,2026-12-01T20:10:00Z,Aragón Play,SD Huesca - Girona FC: horario y dónde ver en TV el partido
+2026-12-01T20:37:50Z,ES,5,megan montaner,200,2026-12-01T20:10:00Z,Diez Minutos ES,Es una de las mejores series de Megan Montaner y llega a Netflix antes de su final en Antena 3
+2026-12-01T20:37:50Z,ES,6,mönchengladbach – darmstadt 98,100,2026-12-01T20:10:00Z,Borussia Mönchengladbach,Kühn mit Startelfdebüt
+2026-12-01T20:37:50Z,ES,7,cuando juega el madrid,200,2026-12-01T20:00:00Z,Diario AS,"Rueda de prensa de Mourinho, previa a la Real Sociedad, en directo"
+2026-12-01T20:37:50Z,ES,8,sergio pasapalabra,200,2026-12-01T20:00:00Z,Antena 3,Sergio gana hoy en Pasapalabra: resumen de AlaZ este 30 de noviembre de 2026
+2026-12-01T20:37:50Z,ES,9,television canaria,100,2026-12-01T20:00:00Z,Radio Televisión Canaria,El tiempo en Canarias: las mejores fotos y vídeos de diciembre de 2026
+2026-12-01T20:37:50Z,ES,10,raúl castro,100,2026-12-01T20:00:00Z,EL PAÍS,Fotos con Raúl Castro y Díaz-Canel: parte de la diáspora cubana recuerda a Feijóo sus vínculos con el castrismo
+2026-12-01T20:37:50Z,NL,1,straaljagers vandaag,2000,2026-12-01T20:20:00Z,AD.nl,Twee F-35's vliegen laag over meerdere provincies: 'Ik dacht dat er een vliegtuig neerstortte'
+2026-12-01T20:37:50Z,NL,2,go ahead eagles,500,2026-12-01T20:20:00Z,AD.nl,"Sven won de KNVB-beker met Go Ahead Eagles, nu keert hij terug met TOP Oss: ‘Denk dat we serieus kans maken’"
+2026-12-01T20:37:50Z,NL,3,artemijs zizins,100,2026-12-01T20:20:00Z,BBC,Watch UK Championship: Higgins level with Zizins; Xiao level with Zhang
+2026-12-01T20:37:50Z,NL,4,rosalia,1000,2026-12-01T20:00:00Z,KERA News Breakthroughs,"Jazz wasn’t his path, but a UNT grad parlayed his education into a Grammy nomination alongside Rosalía"
+2026-12-01T20:37:50Z,NL,5,noord korea,200,2026-12-01T20:00:00Z,NOS,Kim Jong-un als eerste Noord-Koreaanse leider sinds 1982 op staatsbezoek in China
+2026-12-01T20:37:50Z,NL,6,dfb pokal,100,2026-12-01T20:00:00Z,Stuttgarter Nachrichten,VfB Stuttgart News: So steht es um die angeschlagenen Abwehrspieler
+2026-12-01T20:37:50Z,NL,7,airbus a380,100,2026-12-01T19:50:00Z,Simple Flying,"How Many Economy Seats Does The Airbus A380 Fit At Emirates, Qantas & British Airways?"
+2026-12-01T20:37:50Z,NL,8,purmersteijn,500,2026-12-01T19:40:00Z,NOS,Tweede ronde van de KNVB-beker • Amateurclubs loeren op nieuwe stunts tegen profs
+2026-12-01T20:37:50Z,NL,9,woudenberg,200,2026-12-01T19:40:00Z,RTV Utrecht,Zware crash in Woudenberg
+2026-12-01T20:37:50Z,NL,10,afc,200,2026-12-01T19:40:00Z,Cincinnati Bengals,2026 AFC Playoff Picture: Bengals Lead The North As Season Hits Home Stretch
+2026-12-01T20:37:50Z,BR,1,bayern,2000,2026-12-01T20:20:00Z,BILD,FC Bayern: Kompany erstellt Verletzten-Ranking seiner Stars
+2026-12-01T20:37:50Z,BR,2,caixa,5000,2026-12-01T20:20:00Z,G1,BRB assina acordo de confidencialidade com Caixa para avaliar possível investimento ou parceria financeira
+2026-12-01T20:37:50Z,BR,3,betis,500,2026-12-01T20:20:00Z,OneFootball,El Real Betis visita Almendralejo sin canteranos
+2026-12-01T20:37:50Z,BR,4,michelangelo,200,2026-12-01T20:20:00Z,The Guardian,"Netflix just got fined for saying Michelangelo’s David has a tiny penis. Personally, I think it’s an absolute beast"
+2026-12-01T20:37:50Z,BR,5,bayer,200,2026-12-01T20:20:00Z,Börse Express,Bayer Aktie: Jain sieht im Pharmageschäft Luft nach oben
+2026-12-01T20:37:50Z,BR,6,barnsley wycombe 01/12/2026,200,2026-12-01T20:10:00Z,BBC,Barnsley vs Wycombe Wanderers: League One stats & head-to-head
+2026-12-01T20:37:50Z,BR,7,sp-340,200,2026-12-01T20:10:00Z,G1,"Acidente entre caminhões deixa um morto e outro gravemente ferido na SP-340, em Campinas"
+2026-12-01T20:37:50Z,BR,8,inter milan,500,2026-12-01T20:00:00Z,Tu Futbolero,"Inter-Genoa in the Coppa Italia: Stankovic starts, Pio with Thuram"
+2026-12-01T20:37:50Z,BR,9,michael olise,500,2026-12-01T20:00:00Z,FC Bayern,"Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16"
+2026-12-01T20:37:50Z,BR,10,gimnástica torrelavega x alavés,2000,2026-12-01T19:40:00Z,kirolakeitb.eus,"Sánchez Flores, sobre el partido ante el Torrelavega: “Tenemos que imponer ritmo desde el principio”"
+2026-12-01T20:37:50Z,MX,1,1 de diciembre de 2026,500,2026-12-01T20:30:00Z,MILENIO,Precio del dólar HOY 1 de diciembre: Peso mexicano cotiza a la alza este inicio de mes | Tipo de cambio
+2026-12-01T20:37:50Z,MX,2,real betis vs,200,2026-12-01T20:30:00Z,ESPN,Fantasy football rankings for Week 13: D/ST
+2026-12-01T20:37:50Z,MX,3,bayern munich,2000,2026-12-01T20:10:00Z,FC Bayern,"Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16"
+2026-12-01T20:37:50Z,MX,4,bayer vs,200,2026-12-01T20:10:00Z,Tu Futbolero,Leverkusen-Leipzig: Leverkusen has won three of five meetings
+2026-12-01T20:37:50Z,MX,5,cartagena - elche c. f.,1000,2026-12-01T20:00:00Z,DAZN,"Cartagena vs Elche de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España"
+2026-12-01T20:37:50Z,MX,6,bayern vs,1000,2026-12-01T20:00:00Z,ESPN México,"Cuándo juegan Bayern vs Hertha Berlín por octavos de Copa de Alemania: equipo, fecha, hora y TV en vivo"
+2026-12-01T20:37:50Z,MX,7,cuarta transformación,500,2026-12-01T20:00:00Z,EL PAÍS,Claudia Sheinbaum resume en 30 logros los ocho años de la Cuarta Transformación
+2026-12-01T20:37:50Z,MX,8,clima frente frio,200,2026-12-01T20:00:00Z,N+,Frente Frío 9: Así Estará el Clima en Tamaulipas Este Martes 1 de Diciembre
+2026-12-01T20:37:50Z,MX,9,europa - rayo vallecano,1000,2026-12-01T19:50:00Z,Ruptura360,"Alineaciones de CE Europa vs Rayo Vallecano: Estadísticas, horarios y dónde ver"
+2026-12-01T20:37:50Z,MX,10,numancia - athletic,500,2026-12-01T19:50:00Z,Yahoo,"🚨 Numancia-Athletic Club: con rotaciones, así salen ambos equipos"
+2026-12-01T20:37:50Z,IN,1,bayern munich,200,2026-12-01T20:20:00Z,ESPN India,"Bayern hope Michael Olise, Luis Díaz can ease injury crisis - Vincent Kompany"
+2026-12-01T20:37:50Z,IN,2,cambridge united vs leicester city,100,2026-12-01T20:20:00Z,BBC,Cambridge United vs Leicester City: League One stats & head-to-head
+2026-12-01T20:37:50Z,IN,3,street fighter movie,200,2026-12-01T20:00:00Z,Forbes,"‘Street Fighter’ Hits Wall At Box Office, Begins Round 2 On Digital This Week"
+2026-12-01T20:37:50Z,IN,4,extremadura vs betis,1000,2026-12-01T19:40:00Z,ABC,El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»
+2026-12-01T20:37:50Z,IN,5,sony playstation,100,2026-12-01T19:40:00Z,The Verge,GTA VI is so big that I keep discovering new things even after beating it
+2026-12-01T20:37:50Z,IN,6,inter vs genoa,2000,2026-12-01T19:20:00Z,OneFootball,"Internazionale vs Genoa - Prediction, where to watch, kick-off time and line-ups 01-12-2026"
+2026-12-01T20:37:50Z,IN,7,coventry vs ipswich town,500,2026-12-01T19:20:00Z,BBC,"Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head"
+2026-12-01T20:37:50Z,IN,8,9/11,100,2026-12-01T19:20:00Z,The Washington Post,FAA says it has preliminary culprits for nationwide ground stop
+2026-12-01T20:37:50Z,IN,9,coppa italia,200,2026-12-01T19:10:00Z,La Gazzetta dello Sport,"LIVE Alle 21 Inter-Genoa, le ufficiali: Stankovic titolare. De Rossi con El Shaarawy e Venturino dal 1'"
+2026-12-01T20:37:50Z,IN,10,harsha bhogle,200,2026-12-01T19:10:00Z,Cricbuzz,Prasidh Krishna replaces Akash Deep as concussion sub for Christchurch Test
+2026-12-01T20:37:50Z,JP,1,本田響矢,100,2026-12-01T20:20:00Z,TVer,第7話 優しさと強さを胸にー新天地へ
+2026-12-01T20:37:50Z,JP,2,竜王戦,100,2026-12-01T20:10:00Z,読売新聞,藤井聡太竜王「よく眠りたいと思って△８六歩を封じ手にせず」、第４局を自戦解説…大型ルーキー・小野花依女流２級の登場にどよめき＜増上寺祝賀会＞
+2026-12-01T20:37:50Z,JP,3,バイエルン,100,2026-12-01T20:10:00Z,Yahoo!ニュース,愚行で一発退場「弁解の余地はない」 ドイツ主将が試合後に反省「本当に愚かな行為だった」（FOOTBALL ZONE）
+2026-12-01T20:37:50Z,JP,4,恵俊彰,500,2026-12-01T20:10:00Z,Yahoo!ニュース,恵俊彰 MC務める「ひるおび」2日連続欠席 OPで江藤愛アナが伝える（スポニチアネックス）
+2026-12-01T20:37:50Z,JP,5,朝倉未来,1000,2026-12-01T20:00:00Z,Yahoo!ニュース,安保瑠輝也の格闘プロジェクト、コーチ務める人物にSNSざわつく「!!!??嘘でしょ」「もうめちゃくちゃ」（ENCOUNT）
+2026-12-01T20:37:50Z,JP,6,玉川徹,500,2026-12-01T20:00:00Z,Yahoo!ニュース,玉川徹氏、「モーニングショー」降板後の仕事先候補を明かす 「ちょっと、いいなぁと思って」（エンタメNEXT）
+2026-12-01T20:37:50Z,JP,7,セブン-イレブン,1000,2026-12-01T20:00:00Z,Yahoo!ニュース,ちいかわ×セブン‐イレブンコラボ！ 作中の食べ物を再現したコラボ商品や限定グッズなどが登場（ラジトピ ラジオ関西トピックス）
+2026-12-01T20:37:50Z,JP,8,"kōki,",100,2026-12-01T20:00:00Z,Yahoo!ニュース,「こりゃすげえや…」綾瀬はるか〝ネックレスで隠す〟大胆姿に騒然「全ての視線を奪いに来た」「ハイジュエリーよりも目を引く」「なかなか刺激的」の声（西スポWEB OTTO!）
+2026-12-01T20:37:50Z,JP,9,2026,100,2026-12-01T20:00:00Z,blog.youtube,Your YouTube Recap 2026 is here
+2026-12-01T20:37:50Z,JP,10,松山 千春,1000,2026-12-01T19:50:00Z,,
+2026-12-01T20:37:50Z,BD,1,bayern munich,100,2026-12-01T20:30:00Z,news.bet365.com,"How to watch Bayern Munich v Hertha Berlin: Live streaming, TV channel, kick-off time & odds"
+2026-12-01T20:37:50Z,BD,2,numancia vs athletic,200,2026-12-01T20:20:00Z,Mundo Deportivo,Terzic reconoce que al Athletic le falta consistencia en el juego
+2026-12-01T20:37:50Z,BD,3,cambridge united vs leicester city,200,2026-12-01T20:20:00Z,news.bet365.com,Cambridge United v Leicester City confirmed lineups and team news
+2026-12-01T20:37:50Z,BD,4,youtube recap,200,2026-12-01T20:10:00Z,TechCrunch,YouTube launches year-end recaps for videos and music
+2026-12-01T20:37:50Z,BD,5,coventry vs ipswich town,200,2026-12-01T20:10:00Z,BBC,"Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head"
+2026-12-01T20:37:50Z,BD,6,extremadura vs betis,1000,2026-12-01T19:50:00Z,ABC,El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»
+2026-12-01T20:37:50Z,BD,7,inter vs genoa,2000,2026-12-01T19:40:00Z,Juvefc.com,Thuram's nine-game home run lifts Inter 11 points clear of Juventus -
+2026-12-01T20:37:50Z,BD,8,huesca vs girona,200,2026-12-01T19:10:00Z,MARCA,Segunda eliminatoria de la Copa del Rey en directo | Cuatro equipos de Segunda en liza
+2026-12-01T20:37:50Z,BD,9,gautam gambhir,200,2026-12-01T19:10:00Z,Cricbuzz,"Question my decision, but no one has the right to question my intention - Gambhir"
+2026-12-01T20:37:50Z,BD,10,bayern vs hertha,5000,2026-12-01T19:00:00Z,sportschau.de,Aufstellungen: Geschwächte Bayern stürmen mit Codjo-Evora gegen Hertha
