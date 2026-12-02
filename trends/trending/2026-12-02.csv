@@ -1679,3 +1679,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-02T11:37:40Z,BD,8,অস্ট্রেলিয়া বনাম ইংল্যান্ড,1000,2026-12-02T10:30:00Z,bdnews24.com,টানা দ্বিতীয় সেঞ্চুরিতে মার্শের কীর্তি
 2026-12-02T11:37:40Z,BD,9,result,200,2026-12-02T10:10:00Z,NBC News,Ohio county finds hundreds of missing ballots that appear to change an election result
 2026-12-02T11:37:40Z,BD,10,results,500,2026-12-02T09:50:00Z,Reuters Connect,Preliminary Results Of The Pilot Project On The Volunteer Social Year: A Blueprint For All Of Germany?
+2026-12-02T12:37:40Z,US,1,tim teter,1000,2026-12-02T12:20:00Z,NBC News,Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown
+2026-12-02T12:37:40Z,US,2,line of fire,100,2026-12-02T12:20:00Z,TVLine,Line Of Fire Reveals Major Family Secrets In Tell-All Thanksgiving Episode — EP Joshua Safran Teases The Fallout
+2026-12-02T12:37:40Z,US,3,weather houston,200,2026-12-02T12:20:00Z,KHOU,Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect
+2026-12-02T12:37:40Z,US,4,沈晓明,200,2026-12-02T12:10:00Z,凤凰网,湖南省委原书记沈晓明被查
+2026-12-02T12:37:40Z,US,5,spider-man brand new day netflix,200,2026-12-02T12:10:00Z,What's on Netflix,‘Spider-Man: Brand New Day’ Finally Sets Netflix US Release Date
+2026-12-02T12:37:40Z,US,6,laura rutledge,200,2026-12-02T12:00:00Z,Fox News,"Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies"
+2026-12-02T12:37:40Z,US,7,chiefs bengals nfl schedule change,100,2026-12-02T12:00:00Z,Fox News,The NFL moves Chiefs-Bengals to 1pm and gives Sunday afternoon fans a game worth planning around
+2026-12-02T12:37:40Z,US,8,sirius xm,200,2026-12-02T12:00:00Z,TradingView,Sirius XM Director Sold Shares Worth Over $663K
+2026-12-02T12:37:40Z,US,9,fujifilm xt6,200,2026-12-02T12:00:00Z,The Verge,Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus
+2026-12-02T12:37:40Z,US,10,the rookie,200,2026-12-02T12:00:00Z,Collider,Nathan Fillion’s 9-Part Crime Series Is Officially a Netflix Sensation
+2026-12-02T12:37:40Z,GB,1,poundland high street retail crisis,200,2026-12-02T12:10:00Z,The Guardian,Wednesday briefing: Poundland is the latest high street store in crisis. Why does this keep happening?
+2026-12-02T12:37:40Z,GB,2,frederik vesti mercedes fp1 abu dhabi,200,2026-12-02T11:50:00Z,PlanetF1,George Russell replaced as Mercedes makes Abu Dhabi GP FP1 announcement
+2026-12-02T12:37:40Z,GB,3,chris coleman,200,2026-12-02T11:50:00Z,BBC,Ex-Wales boss Coleman named Lithuania head coach
+2026-12-02T12:37:40Z,GB,4,germany ukraine airspace defense stance,500,2026-12-02T11:40:00Z,The Guardian,Germany rejects call for Nato to shoot down Russian missiles over Ukraine
+2026-12-02T12:37:40Z,GB,5,british museum,200,2026-12-02T11:40:00Z,AP News,Naga ancestors laid to rest in India after their return from a British museum
+2026-12-02T12:37:40Z,GB,6,manchester united leny yoro red card,200,2026-12-02T11:30:00Z,Sky Sports,Leny Yoro red card: Key Match Incidents Panel supports referee Sam Barrott's decision to send Yoro off at Liverpool despite FA overturning red card
+2026-12-02T12:37:40Z,GB,7,fujifilm xt6,500,2026-12-02T11:20:00Z,PetaPixel,"Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared"
+2026-12-02T12:37:40Z,GB,8,oil field,200,2026-12-02T11:10:00Z,The Telegraph,Drilling to begin on giant new Falklands oil field after Milei defeated
+2026-12-02T12:37:40Z,GB,9,ilt20,100,2026-12-02T11:10:00Z,Cricbuzz,"SW 153/9 (20) vs GG 203/6 (Waqar Salamkheil 0(4) Farhan Khan 13(7)) | Sharjah Warriorz vs Gulf Giants, 14th Match, International League T20 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Cana"
+2026-12-02T12:37:40Z,GB,10,sam curran,200,2026-12-02T11:00:00Z,BBC,"Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates"
+2026-12-02T12:37:40Z,CA,1,nato,100,2026-12-02T12:20:00Z,CTV News,Poland urges NATO to consider destroying Russian missiles and drones before they land in Europe
+2026-12-02T12:37:40Z,CA,2,tax break,200,2026-12-02T12:20:00Z,CBS News,"The $2,000 tax break you could lose if you don't act before Dec. 31"
+2026-12-02T12:37:40Z,CA,3,toronto,200,2026-12-02T12:20:00Z,CBC,Home invasions have Toronto on edge. Why are they so hard to solve?
+2026-12-02T12:37:40Z,CA,4,alcohol study,500,2026-12-02T11:50:00Z,Fox News,Alcohol can change body’s response to cancer treatment in startling development
+2026-12-02T12:37:40Z,CA,5,go train,200,2026-12-02T11:50:00Z,CBC,"GO train service resumes on Lakeshore East line after repairs caused delays, Metrolinx says"
+2026-12-02T12:37:40Z,CA,6,people,100,2026-12-02T11:50:00Z,News24,‘Terrifying’: Why Bond girl was forced to take off underwear at Aussie premiere
+2026-12-02T12:37:40Z,CA,7,weather calgary,100,2026-12-02T11:50:00Z,Daily Hive,Snow won't stick around in Calgary with big temperature swing forecast
+2026-12-02T12:37:40Z,CA,8,nouvelle emission,200,2026-12-02T11:40:00Z,www.cg-tv.com,"Audiences chaînes info : CNews survole la concurrence, Nelly Daynac et Sonia Mabrouk au sommet"
+2026-12-02T12:37:40Z,CA,9,stat,100,2026-12-02T11:40:00Z,Basket Under Review,"Stat Pack Week 5: Tyler Tanner's eye-popping splits, Houston's sustainability"
+2026-12-02T12:37:40Z,CA,10,julia garner,100,2026-12-02T11:40:00Z,People.com,Julia Garner Reveals She ‘Walked Away’ from a Director After He Referred to Her as a ‘Warm Prop’
+2026-12-02T12:37:40Z,AU,1,rivals season 3,200,2026-12-02T11:30:00Z,Deadline,"'Rivals': David Tennant & EP Break Down Season 2 Finale, Talk Season 3"
+2026-12-02T12:37:40Z,AU,2,fujifilm xt6,200,2026-12-02T11:20:00Z,PetaPixel,"Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared"
+2026-12-02T12:37:40Z,AU,3,australia vs colombia,10000,2026-12-02T11:10:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Glorious late strike earns Colombia draw against Matildas in Geelong
+2026-12-02T12:37:40Z,AU,4,jaafar jackson,100,2026-12-02T11:00:00Z,Yahoo,Jaafar Jackson Salutes the King of Pop as ‘Michael' Is Honored at Gotham Awards
+2026-12-02T12:37:40Z,AU,5,sir richard hadlee,200,2026-12-02T10:30:00Z,The Times of India,'World Cups are so special... ODIs will be here for a long time': Chris Harris | Exclusive
+2026-12-02T12:37:40Z,AU,6,centrelink payments,1000,2026-12-02T10:20:00Z,Yahoo Finance Australia,"Centrelink alert over 'common myth' as young Aussies eligible for $1,350 a month cash payment"
+2026-12-02T12:37:40Z,AU,7,joel davies,1000,2026-12-02T10:20:00Z,cricket.com.au,Round six Sheffield Shield squads as they drop
+2026-12-02T12:37:40Z,AU,8,big brother,500,2026-12-02T09:50:00Z,Marie Claire,"""I Am Very Blunt, Very Assertive”: Big Brother's Ebony Confesses Her Only Regret After Eviction"
+2026-12-02T12:37:40Z,AU,9,hospital,500,2026-12-02T09:40:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Mother of toddler who died in a Sydney hospital feels 'compassion' for staff
+2026-12-02T12:37:40Z,AU,10,aus cricket,1000,2026-12-02T09:30:00Z,CODE Sports,‘That’s a big chasm’: Truth behind sandpaper’s biggest question
+2026-12-02T12:37:40Z,DE,1,herford,200,2026-12-02T12:20:00Z,DIE ZEIT,Nordrhein-Westfalen: BKA nimmt mutmaßlichen Online-Sadisten im Kreis Herford fest
+2026-12-02T12:37:40Z,DE,2,julian schuster,100,2026-12-02T12:20:00Z,SWR3,Freiburg-Trainer Julian Schuster rührt Reporter zu Tränen
+2026-12-02T12:37:40Z,DE,3,tomorrowland,100,2026-12-02T12:20:00Z,Nieuwsblad,VIDEO. Tomorrowland keert in februari terug naar Sphere in Las Vegas
+2026-12-02T12:37:40Z,DE,4,gebäudetyp e,200,2026-12-02T12:10:00Z,tagesschau.de,"Kabinett billigt ""Gebäudetyp E"" - Bauen soll wieder billiger werden"
+2026-12-02T12:37:40Z,DE,5,самолёт,200,2026-12-02T12:00:00Z,Tochka.by,"""Услышали хлопок"": самолет Belavia экстренно сел на Шри-Ланке"
+2026-12-02T12:37:40Z,DE,6,sym,200,2026-12-02T12:00:00Z,Autocar India,SYM Maxsym Turbo concept revealed with 465cc turbocharged parallel-twin engine
+2026-12-02T12:37:40Z,DE,7,танкер,200,2026-12-02T12:00:00Z,Neftegaz.RU,Танкер Agioi Fanendes с российским дизелем удаляется от Нью-Йорка. Дизельная сделка – всё?
+2026-12-02T12:37:40Z,DE,8,ki-boom,200,2026-12-02T12:00:00Z,tagesschau.de,Nvidia als Bank des KI-Booms - warum Ökonomen vor einem Dominoeffekt warnen
+2026-12-02T12:37:40Z,DE,9,taschendiebstahl,500,2026-12-02T11:50:00Z,ZDFheute,"Gedränge, Ablenkung und Teamarbeit: Welche Maschen Taschendiebe auf dem Weihnachtsmarkt nutzen"
+2026-12-02T12:37:40Z,DE,10,ne dosis wissen der medizin podcast für menschen im gesundheitswesen,200,2026-12-02T11:50:00Z,Apotheken Umschau,Depression: Antidepressiva im Langzeitvergleich
+2026-12-02T12:37:40Z,FR,1,conduite de véhicules,200,2026-12-02T12:20:00Z,Caradisiac,Votre permis auto pourrait bientôt permettre de conduire ces véhicules lourds
+2026-12-02T12:37:40Z,FR,2,prime de noel,200,2026-12-02T12:20:00Z,20 Minutes,"Prime de Noël : montants, versement… Avez-vous droit à cette aide ?"
+2026-12-02T12:37:40Z,FR,3,leïla bekhti,5000,2026-12-02T12:20:00Z,Le Parisien,« Une pure masterclass » : le succès fou du playback de Leïla Bekhti sur du Céline Dion dans « Quotidien »
+2026-12-02T12:37:40Z,FR,4,lucas chevalier,200,2026-12-02T12:20:00Z,L'Équipe,"L'évidence Verbruggen, l'opportunité Risser, un retour de Marin... Quel gardien pour remplacer Lucas Chevalier s'il part cet hiver ?"
+2026-12-02T12:37:40Z,FR,5,quotidien,200,2026-12-02T12:20:00Z,Le Parisien,"« Ca sent le cramé partout » : incendie dans les studios de « Quotidien », « Quelle époque ! » et T18"
+2026-12-02T12:37:40Z,FR,6,ducs d'angers,200,2026-12-02T12:20:00Z,L'Équipe,"Grenoble - Bordeaux, le choc des quarts de finale de la Coupe de France"
+2026-12-02T12:37:40Z,FR,7,marc touati,200,2026-12-02T12:10:00Z,JeChange,"La France consacre 57,3 % de son PIB à la dépense publique, presque le double de la Chine communiste"
+2026-12-02T12:37:40Z,FR,8,prévision météorologique,100,2026-12-02T12:10:00Z,CNews,"Douceur dans le Sud, perturbations au Nord... Voici le temps qui vous attend en cette première semaine de décembre"
+2026-12-02T12:37:40Z,FR,9,sacristain,100,2026-12-02T12:10:00Z,Le Figaro,«Une véritable honte» : un sacristain d’une église de Bruxelles violemment agressé après avoir demandé à un homme d’arrêter de manger dans l’édifice
+2026-12-02T12:37:40Z,FR,10,orne,500,2026-12-02T12:00:00Z,Ouest-France,« Les résultats permettent de lever les recommandations » : l’accès à l’eau potable est rétabli dans ces cinq communes de l’Orne
+2026-12-02T12:37:40Z,IT,1,vacanze di natale 2026,200,2026-12-02T12:20:00Z,Virgilio Sapere,"Scuole chiuse fino a 5 giorni all'Immacolata, dove e perché"
+2026-12-02T12:37:40Z,IT,2,luca zingaretti,200,2026-12-02T12:20:00Z,Corriere della Sera,Luca Zingaretti è Il capo perfetto per Netflix
+2026-12-02T12:37:40Z,IT,3,imposta patrimoniale,200,2026-12-02T12:20:00Z,Sky TG24,"Imposta Patrimoniale, come potrebbe essere in Italia: l'analisi di Carlo Cottarelli"
+2026-12-02T12:37:40Z,IT,4,manu koné,200,2026-12-02T12:10:00Z,Sportmediaset,"Dalla Francia: Koné ha un accordo per lasciare la Roma a gennaio, le cifre"
+2026-12-02T12:37:40Z,IT,5,anticipazioni il paradiso delle signore,200,2026-12-02T12:10:00Z,Il Messaggero,"Il Paradiso delle Signore, anticipazioni 1-3 dicembre: Roberto rivela il suo segreto a Valeria, poi affronta Iacopo. Diana torna con una..."
+2026-12-02T12:37:40Z,IT,6,consigliere comunale,200,2026-12-02T12:10:00Z,RomaToday,"Campidoglio, Nando Bonessio lascia il consiglio comunale: nuovo incarico sullo sport con Gualtieri"
+2026-12-02T12:37:40Z,IT,7,pilar fogliati,500,2026-12-02T12:10:00Z,,
+2026-12-02T12:37:40Z,IT,8,mario pepe,100,2026-12-02T12:10:00Z,Il Post,"Mario Pepe, il presidente della Commissione di vigilanza sui fondi pensione, è indagato per falso ideologico"
+2026-12-02T12:37:40Z,IT,9,qualificazioni al campionato europeo di calcio,100,2026-12-02T12:10:00Z,FIGC,"Domenica 6 dicembre a Belfast il sorteggio delle qualificazioni a EURO 2028, l’Italia è tra le teste di serie"
+2026-12-02T12:37:40Z,IT,10,mario biondi,10000,2026-12-02T11:50:00Z,Il Fatto Quotidiano,"""Comincio a stare meglio. Adesso mi ripiglio e torno presto"": Mario Biondi dopo l'operazione rassicura i fan"
+2026-12-02T12:37:40Z,ES,1,josé luis calama,200,2026-12-02T12:20:00Z,El Mundo,El juez Calama cita a declarar a Zapatero como investigado por sus negocios en Bolivia y por las joyas halladas en su caja fuerte
+2026-12-02T12:37:40Z,ES,2,rania de jordania,200,2026-12-02T12:20:00Z,HOLA,"Paloma Ferrero, estilista, sobre el vestido de terciopelo burdeos que llevó Rania de Jordania en París hace 27 años: ""Creo que ningún look de una 'royal' me ha gustado tanto nunca"""
+2026-12-02T12:37:40Z,ES,3,pilar bernabé,200,2026-12-02T12:20:00Z,Las Provincias,La pregunta de la presidenta de mesa a Pilar Bernabé: «¿Usted es?»
+2026-12-02T12:37:40Z,ES,4,mercado navideño,200,2026-12-02T12:10:00Z,Huelva Información,"Un pueblo de Huelva celebrará este puente de diciembre un mercado navideño con buñuelos, paella, zambombas flamencas y hasta nieve"
+2026-12-02T12:37:40Z,ES,5,centro nacional de inteligencia,200,2026-12-02T12:00:00Z,El Mundo,Marruecos favoreció el vuelco en Melilla para el PSOE con puertas abiertas en la frontera
+2026-12-02T12:37:40Z,ES,6,roca rey,200,2026-12-02T12:00:00Z,HOLA,Roca Rey rompe su silencio tras su año más difícil: el importante mensaje junto a su madre tras su ruptura con Tana Rivera
+2026-12-02T12:37:40Z,ES,7,سبتة,200,2026-12-02T12:00:00Z,الجزيرة نت,إسبانيا تطلق عملية أمنية لترحيل مهاجرين من سبتة إلى المغرب
+2026-12-02T12:37:40Z,ES,8,pensión no contributiva,2000,2026-12-02T11:50:00Z,ABC,"Alfonso Muñoz, funcionario de la Seguridad Social, explica lo que pasará con las pensiones en España a partir de enero: «Vamos a asistir a una auténtica estampida de jubilaciones»"
+2026-12-02T12:37:40Z,ES,9,tezanos,5000,2026-12-02T11:40:00Z,El Mundo,El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS
+2026-12-02T12:37:40Z,ES,10,page,1000,2026-12-02T11:40:00Z,El Mundo,"Page augura que es ""probable"" que a Sánchez lo suceda una mujer y advierte a los que ya están ""levantando la mano"": ""Ojo, que puede haber amputaciones"""
+2026-12-02T12:37:40Z,NL,1,politie,1000,2026-12-02T12:10:00Z,De Gelderlander,Puck mag pas naar de geheime opvang als de politie haar auto op trackers heeft gecheckt
+2026-12-02T12:37:40Z,NL,2,verdachte,500,2026-12-02T12:00:00Z,NOS,Derde verdachte aangehouden voor spoorsabotage op Prinsjesdag
+2026-12-02T12:37:40Z,NL,3,rob jetten,500,2026-12-02T12:00:00Z,Trouw,Jetten grijpt naar het wapen van Rutte
+2026-12-02T12:37:40Z,NL,4,doetinchem,100,2026-12-02T12:00:00Z,Omroep Gelderland,Erik Ronnes wordt waarnemend burgemeester Doetinchem
+2026-12-02T12:37:40Z,NL,5,jinek,2000,2026-12-02T11:50:00Z,AD.nl,Eva Jinek ‘meest invloedrijke persoon in de Nederlandse media’
+2026-12-02T12:37:40Z,NL,6,bn destem,500,2026-12-02T11:50:00Z,ed.nl,"Lena (32) uit Spanje heeft een goede baan in Duizel, maar dreigt alles kwijt te raken door haar Nederlands"
+2026-12-02T12:37:40Z,NL,7,wereldkampioenschap vrouwenvoetbal,10000,2026-12-02T11:50:00Z,NU,Staf Oranjevrouwen moest vergaderen in spelersbus: 'Treurige omstandigheden'
+2026-12-02T12:37:40Z,NL,8,planeet,200,2026-12-02T11:50:00Z,de Volkskrant,"In één klap 2.300 nieuwe planeten erbij, na ontdekkingen Europese ruimtetelescoop"
+2026-12-02T12:37:40Z,NL,9,freek rikkerink,500,2026-12-02T11:40:00Z,RTL.nl,Suzan en Freek zetten jarige zoon Sef in het zonnetje: 'Onze lieve vrolijke Sef'
+2026-12-02T12:37:40Z,NL,10,handbal,200,2026-12-02T11:40:00Z,NU,EK handbal gaat donderdag van start: bekijk hier het programma van Oranje
+2026-12-02T12:37:40Z,BR,1,esocial,2000,2026-12-02T12:20:00Z,GOV.BR,Fim da escala 6x1: empregador doméstico precisa atualizar o contrato de todos os empregados no eSocial
+2026-12-02T12:37:40Z,BR,2,nio,200,2026-12-02T12:20:00Z,Yahoo Finance,"NIO Reports November Deliveries of 34,323 Vehicles as Year-to-Date Volumes Increase 32.7%"
+2026-12-02T12:37:40Z,BR,3,acidente,500,2026-12-02T12:00:00Z,Globo,Tokinho revela acidente com vibrador que resultou em cirurgia de emergência: 'Tomei 17 pontos'
+2026-12-02T12:37:40Z,BR,4,previsão do tempo sorocaba,500,2026-12-02T12:00:00Z,G1,Chuva em Sorocaba fica acima da média em nove dos onze meses de 2026
+2026-12-02T12:37:40Z,BR,5,"catherine, princesa de gales",200,2026-12-02T12:00:00Z,EL PAÍS,Kate Middleton vuelve a la recepción del cuerpo diplomático en Londres por primera vez en tres años
+2026-12-02T12:37:40Z,BR,6,calor,100,2026-12-02T11:50:00Z,G1,Como será o tempo em dezembro no Brasil? Veja onde deve chover mais e onde o calor será mais intenso
+2026-12-02T12:37:40Z,BR,7,midway,200,2026-12-02T11:40:00Z,ABC7 Chicago,"Federal judge dismisses lawsuit filed by Chicago, Illinois over Trump administration immigration enforcement"
+2026-12-02T12:37:40Z,BR,8,assédio moral,100,2026-12-02T11:40:00Z,Esquerda Diário,"Denúncia Assédio moral, perseguição e adoecimento. A realidade do trabalho no Lar São Francisco em São Leopoldo/RS"
+2026-12-02T12:37:40Z,BR,9,draft5,200,2026-12-02T11:20:00Z,Dust2,FURIA e Legacy têm adversários definidos na estreia do Stage 3
+2026-12-02T12:37:40Z,BR,10,terceirização,1000,2026-12-02T11:00:00Z,Estadão,PF encontra anotações e ‘sala fictícia’ de esquema bilionário de terceirização em Brasília
+2026-12-02T12:37:40Z,MX,1,clima chihuahua,100,2026-12-02T12:20:00Z,N+,Clima en el Estado de Chihuahua: Conoce las Temperaturas y Condiciones del Día
+2026-12-02T12:37:40Z,MX,2,alaska,100,2026-12-02T11:50:00Z,Alaska Beacon,Alaska wildlife disease discoveries show new risks for people
+2026-12-02T12:37:40Z,MX,3,clima cancun,200,2026-12-02T11:40:00Z,El Informador,Clima en Cancún hoy: el pronóstico para el miércoles 2 de diciembre de 2026
+2026-12-02T12:37:40Z,MX,4,aeropuerto internacional felipe ángeles,100,2026-12-02T11:40:00Z,,
+2026-12-02T12:37:40Z,MX,5,antonio mohamed,200,2026-12-02T11:40:00Z,ESPN México,Turco Mohamed crítica calendario y apuesta por la Copa Intercontinental
+2026-12-02T12:37:40Z,MX,6,invierno,500,2026-12-02T11:30:00Z,Meteored México,"Arranca el invierno meteorológico: qué es, por qué comienza hoy 1 de diciembre y cómo cambiará el tiempo en México"
+2026-12-02T12:37:40Z,MX,7,pan,100,2026-12-02T11:30:00Z,Central Electoral INE,Entrevista del Consejero Electoral Uuc-kib Espadas con Erika Salgado para AltaVox
+2026-12-02T12:37:40Z,MX,8,clara brugada,100,2026-12-02T11:10:00Z,CDMX,CIUDAD DE MÉXICO INAUGURA LA CLÍNICA CONDESA MÁS GRANDE PARA REFORZAR LA LUCHA CONTRA EL VIH
+2026-12-02T12:37:40Z,MX,9,omar garcía harfuch,200,2026-12-02T11:00:00Z,Gob MX,SSPC FORTALECE CAPACIDADES DEL CNI A 108 AÑOS DE LOS SERVICIOS DE INTELIGENCIA CIVIL EN MÉXICO
+2026-12-02T12:37:40Z,MX,10,i,100,2026-12-02T11:00:00Z,wtol.com,Woman ejected from SUV in life-threatening I-475 crash near Perrysburg
+2026-12-02T12:37:40Z,IN,1,naman dhir,1000,2026-12-02T12:20:00Z,Jansatta,"अभिषेक शर्मा-प्रभसिमरन सिंह ओपनर, नमनधीर शामिल; मुंबई के खिलाफ सैयद मुश्ताक अली सुपर लीग मैच के लिए पंजाब की संभावित प्लेइंग 11"
+2026-12-02T12:37:40Z,IN,2,who is rohit pawar,1000,2026-12-02T12:20:00Z,Lokmat.com,"आणखी एक बंड! रोहित पवारांनी राष्ट्रवादीची सगळी पदं सोडली, प्रदेशाध्यक्षांना पाठवलं पत्र"
+2026-12-02T12:37:40Z,IN,3,nasa,200,2026-12-02T12:20:00Z,Vajiram & Ravi,"Terra Satellite, Mission, Objectives, Latest News"
+2026-12-02T12:37:40Z,IN,4,भैंस,200,2026-12-02T12:20:00Z,News18 Hindi,"Animal Husbandry : दूध देने वाली मशीन है ये भैंस, 1.75 लाख कीमत, फैमिली मेंबर की तरह रखते हैं गोंडा के विजय..."
+2026-12-02T12:37:40Z,IN,5,finn allen,500,2026-12-02T12:10:00Z,Cricinfo,Munro finds his late-career template in Allen's company
+2026-12-02T12:37:40Z,IN,6,मिथुन चक्रवर्ती,500,2026-12-02T12:00:00Z,AajTak,"पद्मिनी संग हद भूले मिथुन चक्रवर्ती? एक्ट्रेस ने झटका, कपिल शर्मा के शो पर शक्ति कपूर ने खोली पोल"
+2026-12-02T12:37:40Z,IN,7,সুদ,1000,2026-12-02T12:00:00Z,Aajkaal,"এফডি-তে সুদের হার ৮.৬ শতাংশ, প্রবীণদের জন্য কোন কোন ব্যাঙ্ক দিচ্ছে বিনিয়োগের সেরা সুযোগ?"
+2026-12-02T12:37:40Z,IN,8,sharad pawar trust award return,200,2026-12-02T12:00:00Z,The Hindu,"Delimitation: 2 writers to return awards, fellowships given by Sharad Pawar-headed trust"
+2026-12-02T12:37:40Z,IN,9,+1 result 2026,200,2026-12-02T12:00:00Z,WWE,"NXT results, Dec. 1, 2026: Zilla Fatu earns NXT North American Title No. 1 Contendership in thrilling Fatal 4-Way"
+2026-12-02T12:37:40Z,IN,10,premanand ji maharaj news,200,2026-12-02T11:40:00Z,Inshorts,"Premanand Maharaj undergoes dialysis for the 1,090th time in 6 years; hospital video surfaces"
+2026-12-02T12:37:40Z,JP,1,ちいかわ映画,2000,2026-12-02T12:20:00Z,Yahoo!ニュース,祝！「映画ちいかわ 人魚の島のひみつ」報知映画賞で“アニメ作品賞”受賞！興収192億円、ロングランの盛況続く
+2026-12-02T12:37:40Z,JP,2,ポートfc,200,2026-12-02T12:20:00Z,ABEMA,ポートFC vs 鹿島 : 第6節 【AFCチャンピオンズリーグエリート】
+2026-12-02T12:37:40Z,JP,3,ミスド新作,100,2026-12-02T12:20:00Z,朝日新聞,「素通りできないな」ミスド『新作ドーナツ』12/2発売。もちもち生地に冬らしいトッピング
+2026-12-02T12:37:40Z,JP,4,アルフィー,5000,2026-12-02T12:00:00Z,Yahoo!ニュース,「汗が出るくらい暑い」冬の風物詩・秩父夜祭が一変 10年に一度の暖冬 乾燥で火事相次ぐ スキー場は深刻な積雪不足
+2026-12-02T12:37:40Z,JP,5,福田悠太,500,2026-12-02T12:00:00Z,Yahoo!ニュース,「ふぉ～ゆ～」福田悠太 生放送で「声が…」喉の不調訴えるも…自虐「意外とちゃんと40歳なんだな」（スポニチアネックス）
+2026-12-02T12:37:40Z,JP,6,鈴木亮平,200,2026-12-02T12:00:00Z,Yahoo!ニュース,鈴木亮平、奈良・猿沢池へ“スイーツ旅行”！「メガネがお似合い」「奈良交通バスで見た」と目撃情報も（ハフポスト日本版）
+2026-12-02T12:37:40Z,JP,7,百田夏菜子,500,2026-12-02T11:50:00Z,,
+2026-12-02T12:37:40Z,JP,8,내일 날씨,500,2026-12-02T11:50:00Z,연합뉴스,[날씨] 목요일 전국 흐리고 비…낮 최고기온 21도
+2026-12-02T12:37:40Z,JP,9,ワシントンdc,200,2026-12-02T11:50:00Z,NBA docomo,昨季王者ニックスが12月中旬のワシントンD.C.遠征時にホワイトハウス訪問を見送りへ
+2026-12-02T12:37:40Z,JP,10,sbiホールディングス,200,2026-12-02T11:50:00Z,Yahoo!ファイナンス,"【アナリスト評価】ＳＢＩＨ、レーティング中立を据置き、目標株価3,410円に引下げ（米系大手証券）(アイフィス株予報)"
+2026-12-02T12:37:40Z,BD,1,al nassr match,100,2026-12-02T12:20:00Z,The Guardian,Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team
+2026-12-02T12:37:40Z,BD,2,প্রাথমিক বিদ্যালয়,100,2026-12-02T12:20:00Z,Dainik Shiksha,"প্রাথমিক বিদ্যালয়ে বিজয় দিবসের বিশেষ কর্মসূচি, থাকছে নানা প্রতিযোগিতা"
+2026-12-02T12:37:40Z,BD,3,ভাইরাল ভিডিও,200,2026-12-02T12:00:00Z,প্রথম আলো,ভিডিও ছড়িয়ে পড়ার পর মাদ্রাসার দুই শিক্ষককে বহিষ্কার
+2026-12-02T12:37:40Z,BD,4,ergo,100,2026-12-02T12:00:00Z,About Amazon,"Introducing Amazon Ergo: A fast, cost-effective open-weights model"
+2026-12-02T12:37:40Z,BD,5,সোনার ভরি কত,500,2026-12-02T11:40:00Z,Dainik Shiksha,ভরিতে ৪০ হাজার টাকা দাম কমবে স্বর্ণের
+2026-12-02T12:37:40Z,BD,6,adil rashid,100,2026-12-02T11:40:00Z,ICC,"Bumrah, Bavuma edge towards top spot on latest Test rankings"
+2026-12-02T12:37:40Z,BD,7,পুলিশ,2000,2026-12-02T11:10:00Z,প্রথম আলো,নোয়াখালীর সাবেক সংসদ সদস্য মামুনুর রশীদ ঢাকায় আটক
+2026-12-02T12:37:40Z,BD,8,পাখি,200,2026-12-02T11:10:00Z,Daily Naya Diganta,ঝালকাঠিতে শীতের বার্তা নিয়ে হাজারো পরিযায়ী পাখি: Daily Naya Diganta (দৈনিক নয়া দিগন্ত)
+2026-12-02T12:37:40Z,BD,9,শফিকুর রহমান,500,2026-12-02T11:00:00Z,bdnews24.com,‘ধর্মান্তরের জন্য চাপ’: জামায়াতের এমপি আমির হামজাকে উকিল নোটিস
+2026-12-02T12:37:40Z,BD,10,নাহিদ রানা,500,2026-12-02T10:50:00Z,Ajker Patrika,রানাকে নিয়ে ফের দুশ্চিন্তা বাংলাদেশের
