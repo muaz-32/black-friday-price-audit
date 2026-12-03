@@ -56,7 +56,7 @@ jobs:
           --shard "${{ matrix.shard }}/$SHARDS" --budget-minutes 240
           --raw "cc-${{ matrix.shard }}.csv" || true
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: cc-${{ matrix.shard }}
           path: cc-${{ matrix.shard }}.csv
@@ -82,7 +82,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           pattern: cc-*
           path: cc
