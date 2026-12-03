@@ -2,6 +2,8 @@
 
 **[📊 Live dashboard](https://muaz-32.github.io/black-friday-price-audit/)**: prices, discounts and product price histories, updated after every snapshot.
 
+[![A tour of the live dashboard: headline figures, price charts through Black Friday, a store's history, a product whose "was" price appeared without the price ever being higher, and the validation coding page](portfolio/black-friday-audit.gif)](https://muaz-32.github.io/black-friday-price-audit/)
+
 Are Black Friday discounts real? This project records the public prices of
 online stores every few hours, starting before the sale and running until
 January, so that every "was / now" claim can be checked against what the price
