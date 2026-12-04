@@ -1824,3 +1824,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-04T12:37:46Z,BD,8,live cricket,500,2026-12-04T11:50:00Z,Cricbuzz,Mayank Yadav to be ruled out of Sri Lanka series
 2026-12-04T12:37:46Z,BD,9,south africa vs bangladesh,100000,2026-12-04T11:40:00Z,Cricinfo,"SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak"
 2026-12-04T12:37:46Z,BD,10,mustafizur rahman,1000,2026-12-04T11:40:00Z,Cricbuzz,"Mulder, Bracewell among 41 new additions to IPL 2027 auction list"
+2026-12-04T13:37:44Z,US,1,wapt weather,50000,2026-12-04T13:20:00Z,FOX 26 Houston,Tornado watch issued with severe storms possible in Houston-area: Forecast
+2026-12-04T13:37:44Z,US,2,jobs report today,200,2026-12-04T13:20:00Z,CNBC,The big November jobs report will be released Friday. Here's what to expect
+2026-12-04T13:37:44Z,US,3,tini younger,200,2026-12-04T13:20:00Z,Forbes,How Carnation Framed Its Mac And Cheese Campaign Left Out Black History
+2026-12-04T13:37:44Z,US,4,nasa,200,2026-12-04T13:20:00Z,Department of Justice (.gov),Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel
+2026-12-04T13:37:44Z,US,5,wlbt,200,2026-12-04T13:10:00Z,WLBT,Jackson police investigate shooting at Shell station on Highway 80
+2026-12-04T13:37:44Z,US,6,robert downey jr,1000,2026-12-04T13:10:00Z,The Hollywood Reporter,‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event
+2026-12-04T13:37:44Z,US,7,l.l.bean,500,2026-12-04T13:00:00Z,Yahoo Finance,"L.L.Bean exits entire market, closes all 15 stores after more than 30 years"
+2026-12-04T13:37:44Z,US,8,wlbt weather,500,2026-12-04T13:00:00Z,WLBT,First Alert Forecast: First Alert Weather Days in place as unsettled weather arrives in waves
+2026-12-04T13:37:44Z,US,9,al-khaleej vs al-ittihad,200,2026-12-04T13:00:00Z,شبكة تواصل الإخبارية,Al Khaleej Vs Al Ittihad: En-Nesyri’s 75th-Minute Winner
+2026-12-04T13:37:44Z,US,10,indonesia,200,2026-12-04T13:00:00Z,Reuters,"At least 62 killed in Indonesia's Papua riots since Tuesday, police say"
+2026-12-04T13:37:44Z,GB,1,snooker today,2000,2026-12-04T13:10:00Z,BBC,'I really enjoyed that' - Allen into UK quarter-final
+2026-12-04T13:37:44Z,GB,2,secondary schools league tables,1000,2026-12-04T13:00:00Z,The Times,School league tables 2027: the best UK secondary schools revealed
+2026-12-04T13:37:44Z,GB,3,roberto fernández,200,2026-12-04T13:00:00Z,OneFootball,Se busca delantero: el Manchester United tiene un nuevo nombre en su lista
+2026-12-04T13:37:44Z,GB,4,christine quinn,100,2026-12-04T13:00:00Z,Yahoo Life UK,"Wait, Which Of The Selling Sunset Have Quit The Show And Why?"
+2026-12-04T13:37:44Z,GB,5,vogue williams,500,2026-12-04T12:50:00Z,People.com,JoJo Siwa and Chris Hughes Split After a Year and a Half Together: ‘She Needed to Choose Herself’ (Exclusive Source)
+2026-12-04T13:37:44Z,GB,6,nato,2000,2026-12-04T12:20:00Z,The Economist,"Russia, failing on the front lines, hits Ukraine’s cities instead"
+2026-12-04T13:37:44Z,GB,7,uk ransomware payment ban public sector,500,2026-12-04T12:20:00Z,GOV.UK,Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban
+2026-12-04T13:37:44Z,GB,8,premier league financial charges manchester city,2000,2026-12-04T12:20:00Z,BBC,Man City: Premier League 115 charges case increasingly worrying players
+2026-12-04T13:37:44Z,GB,9,olio,200,2026-12-04T12:20:00Z,Il Sole 24 ORE,"Olio, i frantoiani chiedono lo stop immediato del documento elettronico sulla tracciabilità"
+2026-12-04T13:37:44Z,GB,10,live nation,100,2026-12-04T12:20:00Z,Billboard,The 10 Biggest Live Music Stories of 2026
+2026-12-04T13:37:44Z,CA,1,distillerie,100,2026-12-04T13:20:00Z,,
+2026-12-04T13:37:44Z,CA,2,john bolton,100,2026-12-04T13:20:00Z,CNN,"John Bolton, former Trump national security adviser, to be sentenced for mishandling classified material"
+2026-12-04T13:37:44Z,CA,3,victime,100,2026-12-04T13:20:00Z,Le Monde.fr,"EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : la cérémonie aux Invalides est terminée, une « marche contre le racisme et en hommage à Pengo Bossio Wangi » prévue à 14 heures à Paris"
+2026-12-04T13:37:44Z,CA,4,australian open golf,200,2026-12-04T13:10:00Z,BBC,Australian Open: Round one leader Richard Mansell misses cut as Rory McIlroy improves
+2026-12-04T13:37:44Z,CA,5,revenu canada,100,2026-12-04T13:00:00Z,Le Journal de Montréal,La gestion de la TPS retirée au Québec? Le Canada impose une enquête de crédit aux fonctionnaires québécois
+2026-12-04T13:37:44Z,CA,6,go transit,500,2026-12-04T12:50:00Z,CP24,Significant delays on major GO line amid unplanned track work
+2026-12-04T13:37:44Z,CA,7,le journal de québec,200,2026-12-04T12:20:00Z,98.5 Montréal,Somptueux séjours à l'étranger | Les voyages de Nathalie Roy «viennent alimenter le cynisme
+2026-12-04T13:37:44Z,CA,8,simon edvinsson offer sheet,500,2026-12-04T12:10:00Z,Sportsnet.ca,What NHL can learn from Edvinsson offer sheet as Red Wings match
+2026-12-04T13:37:44Z,CA,9,celine dion,200,2026-12-04T12:00:00Z,BBC,Celine Dion announces first UK concerts for eight years
+2026-12-04T13:37:44Z,CA,10,clima,500,2026-12-04T12:00:00Z,,
+2026-12-04T13:37:44Z,AU,1,satya nadella,100,2026-12-04T13:10:00Z,TradingView,Microsoft faces a critical December 9 deadline
+2026-12-04T13:37:44Z,AU,2,sony playstation,100,2026-12-04T12:40:00Z,PCMag Australia,PS5 Supplies Are So Low Sony Is Accepting Preorders for Refurbished Units
+2026-12-04T13:37:44Z,AU,3,russian nuclear disaster,2000,2026-12-04T12:20:00Z,CNN,"Five killed in incident at secretive Russian nuclear research facility, authorities say"
+2026-12-04T13:37:44Z,AU,4,avengers,100,2026-12-04T12:20:00Z,SMH.com.au,"It’s called Doomsday, but this film could save the Marvel universe"
+2026-12-04T13:37:44Z,AU,5,oecd warning global economic fallout,500,2026-12-04T12:10:00Z,The Guardian,"World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns"
+2026-12-04T13:37:44Z,AU,6,nathan fielder,200,2026-12-04T11:50:00Z,Dazed,How to get into Nathan Fielder
+2026-12-04T13:37:44Z,AU,7,wnbl,100,2026-12-04T11:50:00Z,The Canberra Times,Lynx humbled on home court as Flames flex WNBL muscle
+2026-12-04T13:37:44Z,AU,8,rufus sewell,200,2026-12-04T11:10:00Z,The New York Times,‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy
+2026-12-04T13:37:44Z,AU,9,skydance network ten sale options,500,2026-12-04T11:00:00Z,AFR,Network Ten owner Skydance puts Australian TV broadcaster up for sale
+2026-12-04T13:37:44Z,AU,10,sa vs ban,5000,2026-12-04T10:40:00Z,Cricinfo,"Bangladesh bowl, South Africa make three changes in windy Gqeberha"
+2026-12-04T13:37:44Z,DE,1,1. fc magdeburg,200,2026-12-04T13:20:00Z,BILD,"1. FC Magdeburg: Rekordumsatz von 40 Millionen Euro, Gewinn sinkt"
+2026-12-04T13:37:44Z,DE,2,palhinha,200,2026-12-04T13:20:00Z,G1,Vídeo mostra como ficou a BMW de Palhinha após acidente que matou ídolo do São Paulo no interior de SP
+2026-12-04T13:37:44Z,DE,3,jorge martin,200,2026-12-04T13:20:00Z,SPEEDWEEK.com,Jorge Martin checks in from hospital after Yamaha debut
+2026-12-04T13:37:44Z,DE,4,archäologischer fund,200,2026-12-04T13:20:00Z,FOCUS online,Archäologischer Fund: Knochenkammer in deutscher Konradsburg könnte Adelsgräber enthalten
+2026-12-04T13:37:44Z,DE,5,эстония,500,2026-12-04T13:20:00Z,Meduza,"Эстония предупредила, что НАТО перекроет России выход на Балтику, если та нападет. Кремль назвал это «звеном в цепи оголтелой русофобии»"
+2026-12-04T13:37:44Z,DE,6,franziska van almsick,500,2026-12-04T13:10:00Z,Joyn,"Kinder, aber keine Ehe: So lebt Franziska van Almsick mit ihrer großen Liebe Jürgen"
+2026-12-04T13:37:44Z,DE,7,ordnungsamt,500,2026-12-04T13:00:00Z,WELT,Brandenburg: Mann muss nach Besuch vom Ordnungsamt Deutschlandflagge mit Adler aus Garten entfernen
+2026-12-04T13:37:44Z,DE,8,janina hettich-walz,1000,2026-12-04T13:00:00Z,sportschau.de,Hettich-Walz gelingt Ausrufezeichen in Hochfilzen
+2026-12-04T13:37:44Z,DE,9,möhnesee,200,2026-12-04T13:00:00Z,WELT,43-Jähriger in Möhnesee mit Messer lebensgefährlich verletzt
+2026-12-04T13:37:44Z,DE,10,vitamin d,2000,2026-12-04T12:50:00Z,Apotheken Umschau,Vitamin-D-Wert im Winter: Niedrige Werte sagen wenig über Gesundheitsrisiken
+2026-12-04T13:37:44Z,FR,1,francetv,200,2026-12-04T13:20:00Z,France TV,Les secrets d'une bonne digestion
+2026-12-04T13:37:44Z,FR,2,tunisie,200,2026-12-04T13:20:00Z,Outre-mer La 1ère,"Décès d'une Réunionnaise en Tunisie : plainte contre X, rapatriement du corps et enquête en cours"
+2026-12-04T13:37:44Z,FR,3,brouillard,100,2026-12-04T13:20:00Z,20 Minutes,"Météo : Un épais brouillard s'installe sur une large partie de la France, attention sur la route"
+2026-12-04T13:37:44Z,FR,4,plouisy,100,2026-12-04T13:20:00Z,Ouest-France,"Malgré des pointes à 200 km/h pour échapper aux gendarmes, cet automobiliste est intercepté à Plouisy et son permis est suspendu"
+2026-12-04T13:37:44Z,FR,5,enzo maresca,200,2026-12-04T13:10:00Z,Goal.com,Enzo Maresca admits Manchester City stars could demand January exits over lack of playing time
+2026-12-04T13:37:44Z,FR,6,roger milla,100,2026-12-04T13:10:00Z,L'Équipe,"Le meilleur joueur africain 2026, Achraf Hakimi déjà à l'entraînement avec le PSG"
+2026-12-04T13:37:44Z,FR,7,credit mutuel,2000,2026-12-04T13:00:00Z,Les Echos,Fonds immobiliers : des épargnants portent plainte contre Crédit Mutuel Arkéa et Praemia
+2026-12-04T13:37:44Z,FR,8,contrôle routier,500,2026-12-04T13:00:00Z,Ouest-France,"Sans permis de conduire depuis 1969, sans assurance… Rattrapé « cinquante-sept ans plus tard » par un contrôle routier en Normandie"
+2026-12-04T13:37:44Z,FR,9,playstation plus,200,2026-12-04T13:00:00Z,Yahoo Tech,"Free PS5 & PS4 Multiplayer This Weekend, No PS Plus Required"
+2026-12-04T13:37:44Z,FR,10,maxime grousset,5000,2026-12-04T13:00:00Z,L'Équipe,Maxime Grousset impressionne en demi-finales du 100 m papillon aux Championnat du monde petit bassin
+2026-12-04T13:37:44Z,IT,1,luciano garofano,2000,2026-12-04T13:20:00Z,Corriere della Sera,"Processo ai Ris di Parma, da Cogne a Garlasco: la parabola del reparto e del suo ex capo Garofano, lo Sherlock Holmes degli anni zero"
+2026-12-04T13:37:44Z,IT,2,samsung galaxy s27 ultra,200,2026-12-04T13:20:00Z,HDblog.it,"Samsung Galaxy S27, ecco quanto potrebbero costare in Europa i quattro modelli"
+2026-12-04T13:37:44Z,IT,3,roma bologna,100,2026-12-04T13:20:00Z,AS Roma,I convocati giallorossi per Bologna-Roma
+2026-12-04T13:37:44Z,IT,4,jennifer hudson,500,2026-12-04T12:50:00Z,ANSA,"Londra, l’accensione dell’albero di Natale a Trafalgar Square"
+2026-12-04T13:37:44Z,IT,5,tom holland,200,2026-12-04T12:50:00Z,IMDb,"Zendaya Calls Tom Holland Her ‘Husband’ for First Time Publicly, Reveals Major Rule In Their Relationship"
+2026-12-04T13:37:44Z,IT,6,djed spence,100,2026-12-04T12:50:00Z,Sportmediaset,"Spence padrone della fascia destra: ""Il vostro calcio è molto tattico. Chivu mi vuole più offensivo"""
+2026-12-04T13:37:44Z,IT,7,mario kart world,200,2026-12-04T12:40:00Z,Nintendo Life,"Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes"
+2026-12-04T13:37:44Z,IT,8,ristorazione,100,2026-12-04T12:40:00Z,Il Sole 24 ORE,"I ristoratori europei: materie prime, lavoro e tasse riducono troppo i margini"
+2026-12-04T13:37:44Z,IT,9,sposa,200,2026-12-04T12:30:00Z,Vanity Fair Italia,"Abiti da sposa: il 2027 sarà all'insegna dei ballgown da principessa, dello sfarzo e del massimalismo"
+2026-12-04T13:37:44Z,IT,10,malgioglio,200,2026-12-04T12:30:00Z,La Stampa,"Cristiano Malgioglio: “Come Marilyn oggi non c’è nessuna, e se ci fosse potrei essere solo io”"
+2026-12-04T13:37:44Z,ES,1,gasolina,500,2026-12-04T13:20:00Z,ABC,Los precios de la gasolina y el diésel registran su nivel más bajo desde verano a las puertas del puente
+2026-12-04T13:37:44Z,ES,2,jean-noël barrot,200,2026-12-04T13:20:00Z,Le Monde.fr,Jordan Bardella pris à partie par des manifestants à la Guadeloupe
+2026-12-04T13:37:44Z,ES,3,malí sub-17 - venezuela sub-17,2000,2026-12-04T13:20:00Z,Eurosport,Mali U17 - Venezuela U17 en directo - Mundial Sub 17: Resultados y resúmenes de Fútbol - 04/12/2026
+2026-12-04T13:37:44Z,ES,4,kiefer sutherland,100,2026-12-04T13:20:00Z,EL PAÍS,"Kiefer Sutherland, la estrella que destrozó un árbol de Navidad y salió indemne, cumple 60 sin sentar cabeza"
+2026-12-04T13:37:44Z,ES,5,tv3,1000,2026-12-04T13:10:00Z,,
+2026-12-04T13:37:44Z,ES,6,vitor roque,100,2026-12-04T13:10:00Z,SPORT,"Vitor Roque carga contra Xavi: ""Me dijo que sería como un padre y cuando llegué solo me daba los buenos días"""
+2026-12-04T13:37:44Z,ES,7,sony playstation 5,200,2026-12-04T13:00:00Z,La Vanguardia,¿Pensando en comprar una PS5 solo para jugar a GTA VI? Probamos una reacondicionada para comprobar si merece la pena el ahorro
+2026-12-04T13:37:44Z,ES,8,el estrecho,200,2026-12-04T12:50:00Z,Europa Press,La Guardia Revolucionaria iraní afirma que si EEUU controla el estrecho de Ormuz debería llevar a periodistas
+2026-12-04T13:37:44Z,ES,9,ione belarra,1000,2026-12-04T12:40:00Z,EL PAÍS,"Reacciones tras las elecciones generales 29N, en directo | Belarra anuncia que dejará la dirección de Podemos y convoca una asamblea extraordinaria en marzo"
+2026-12-04T13:37:44Z,ES,10,zamora cf,500,2026-12-04T12:40:00Z,ABC,"El Zamora, rival del Betis en dieciseisavos de final de la Copa del Rey"
+2026-12-04T13:37:44Z,NL,1,eerste divisie,200,2026-12-04T13:20:00Z,De Telegraaf,Valentijn Driessen: niet wijken voor het dreigen met faillissementen in Eerste Divisie
+2026-12-04T13:37:44Z,NL,2,klm schrapt vluchten,100,2026-12-04T13:20:00Z,NU,KLM schrapt rond Kerst tientallen verre vluchten om tekort aan toestellen
+2026-12-04T13:37:44Z,NL,3,vrije training f1,200,2026-12-04T13:10:00Z,AD.nl,Max Verstappen geeft Red Bull goede hoop in strijd om P3 in het WK met snelste tijd in eerste vrije training
+2026-12-04T13:37:44Z,NL,4,omrop fryslân,2000,2026-12-04T13:00:00Z,Omrop Fryslân,Man (37) Noardeast-Fryslân betrokken bij dodelijk ongeluk in Groningen | Fietsster gewond na botsing
+2026-12-04T13:37:44Z,NL,5,sapsan,500,2026-12-04T12:50:00Z,Kyiv Post,"Ukraine to Replace High-Tech US Missiles, Rocket Artillery With Home Grown Systems"
+2026-12-04T13:37:44Z,NL,6,europarcs,200,2026-12-04T12:40:00Z,De Telegraaf,Tweehonderd eigenaren vakantiechalets eisen geld terug van EuroParcs vanwege ’misleiding’ bij de verkoop
+2026-12-04T13:37:44Z,NL,7,dodental,1000,2026-12-04T12:20:00Z,AD.nl,Dodental van Titanic moet 114 jaar na de ramp worden aangepast
+2026-12-04T13:37:44Z,NL,8,stadsverwarming,1000,2026-12-04T12:20:00Z,AD.nl,Gemiddeld huishouden met stadsverwarming betaalt straks bijna 2400 euro per jaar na forse tariefstijging
+2026-12-04T13:37:44Z,NL,9,illegaal vuurwerk,1000,2026-12-04T12:10:00Z,NU,Politie vindt 350 kilo illegaal vuurwerk boven kinderkamer in Hengevelde
+2026-12-04T13:37:44Z,NL,10,ballistische raket,1000,2026-12-04T12:10:00Z,Business AM,Twintig jaar na start van ontwikkeling test Oekraïne zijn eigen ballistische Sapsan-raket op Russische doelen
+2026-12-04T13:37:44Z,BR,1,payroll,200,2026-12-04T13:20:00Z,InfoMoney,"Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta"
+2026-12-04T13:37:44Z,BR,2,stellantis,200,2026-12-04T13:20:00Z,O GLOBO,Stellantis vai enxugar operação em Pernambuco
+2026-12-04T13:37:44Z,BR,3,celina leão,200,2026-12-04T13:10:00Z,ICL Notícias,Janja muda protocolo da posse de Lula e transfere líderes estrangeiros para o Itamaraty
+2026-12-04T13:37:44Z,BR,4,simone mendes minhas memórias,100,2026-12-04T13:10:00Z,Gshow,GiroPop: Simone e Simaria lançam novos projetos na mesma semana; Naiara Azevedo comemora 15 anos de carreira
+2026-12-04T13:37:44Z,BR,5,neom sc,10000,2026-12-04T13:00:00Z,ESPN,"Cavaliers vs. Bulls (Dec 3, 2026) Live Score"
+2026-12-04T13:37:44Z,BR,6,draft5,100,2026-12-04T13:00:00Z,DRAFT5,Vitality bate NAVI e se aproxima dos playoffs do PGL Major Singapore 2026
+2026-12-04T13:37:44Z,BR,7,bruno gomes,2000,2026-12-04T12:50:00Z,ge,"Palmeiras retoma interesse por Danilo, do Botafogo, e coloca Bruno Gomes, do Inter, na mira para 2027"
+2026-12-04T13:37:44Z,BR,8,pedro lourenço,100,2026-12-04T12:50:00Z,Hoje em Dia,Quase 30 lojas do Supermercados BH ficarão fechadas aos domingos; veja lista
+2026-12-04T13:37:44Z,BR,9,guia curitiba,200,2026-12-04T12:40:00Z,Blog Gran Cursos Online,Concurso Curitiba PR: provas de nível superior domingo (6/12)!
+2026-12-04T13:37:44Z,BR,10,novo app caixa,2000,2026-12-04T12:30:00Z,Agência Brasil,Novo aplicativo da Caixa permite consultar saldos esquecidos
+2026-12-04T13:37:44Z,MX,1,neom sports club - al-kholood club,100,2026-12-04T13:20:00Z,BBC,NEOM vs Al Kholood: Saudi Pro League stats & head-to-head
+2026-12-04T13:37:44Z,MX,2,al khaleej - al ittihad,200,2026-12-04T13:00:00Z,BBC,Al Khaleej vs Al Ittihad: Saudi Pro League stats & head-to-head
+2026-12-04T13:37:44Z,MX,3,neom sc,500,2026-12-04T13:00:00Z,ESPN,"Cavaliers vs. Bulls (Dec 3, 2026) Live Score"
+2026-12-04T13:37:44Z,MX,4,malí sub-17 - venezuela sub-17,200,2026-12-04T12:50:00Z,Yahoo,Dónde y cómo ver en vivo y gratis Venezuela vs. Mali hoy: TV y streaming online de los octavos de final del Mundial Sub 17
+2026-12-04T13:37:44Z,MX,5,veracruz,100,2026-12-04T12:30:00Z,Quadratín México,"Con firmeza, seguiré en la ruta de la transformación: Rocío Nahle"
+2026-12-04T13:37:44Z,MX,6,operación enjambre,2000,2026-12-04T12:20:00Z,Reforma,Agrava con Morena extorsión en Valle de Bravo
+2026-12-04T13:37:44Z,MX,7,nasa,100,2026-12-04T12:10:00Z,CNN,Former NASA contractor pleads guilty to stealing wheel from moon rover
+2026-12-04T13:37:44Z,MX,8,gta6,200,2026-12-04T12:00:00Z,VICE,GTA 6 Car Tier List – Best Vehicles Ranked by Class
+2026-12-04T13:37:44Z,MX,9,rusia,200,2026-12-04T11:50:00Z,EL PAÍS,Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso
+2026-12-04T13:37:44Z,MX,10,andré jardine,1000,2026-12-04T11:30:00Z,TUDN,Este es el nombre que será el nuevo presidente en Tigres
+2026-12-04T13:37:44Z,IN,1,crpf,1000,2026-12-04T13:20:00Z,The Hindu,CPI(M) condemns deployment of CRPF on Thirupparankundram hillock
+2026-12-04T13:37:44Z,IN,2,game of the year,200,2026-12-04T13:20:00Z,Apple,Apple reveals the winners of the 2026 App Store Awards
+2026-12-04T13:37:44Z,IN,3,ओला इलेक्ट्रिक,200,2026-12-04T13:20:00Z,AajTak,TVS से Bajaj तक 80% मार्केट में इन कंपनियों का कब्जा... बेच रही सबसे ज्यादा EV
+2026-12-04T13:37:44Z,IN,4,जियो प्लेटफॉर्म्स,200,2026-12-04T13:20:00Z,News18 Hindi,"निवेशक बनेंगे मालामाल! Jio Platforms के शेयर में आएगी 28% की तेजी, HSBC ने दिया ₹1,800 का टारगेट"
+2026-12-04T13:37:44Z,IN,5,nfp data,200,2026-12-04T13:20:00Z,Kitco,Canadian dollar weakens as investors weigh prospects of a hawkish Fed
+2026-12-04T13:37:44Z,IN,6,east bengal vs punjab,5000,2026-12-04T13:10:00Z,Indian Super League | Official Website,Torchbearers eager to win again as Punjab FC arrive at Salt Lake
+2026-12-04T13:37:44Z,IN,7,kerala lottery results,5000,2026-12-04T13:00:00Z,Onmanorama,Kerala lottery Karunya Plus KN-652 result today 03/12/2026: ₹1 cr first prize for PS 629693 | Check complete list
+2026-12-04T13:37:44Z,IN,8,smriti mandhana,200,2026-12-04T13:00:00Z,ICC,Behind the new Women's Champions Trophy winners white jacket | ICC Women's Champions Trophy 2027
+2026-12-04T13:37:44Z,IN,9,cet paper 2026,500,2026-12-04T12:50:00Z,Jagran Josh,RSSB CET 12th Level Answer Key 2026 (OUT) Today LIVE: Download Rajasthan CET Response Sheet and Question Paper PDF at rssb.rajasthan.gov.in
+2026-12-04T13:37:44Z,IN,10,সৃজলা গুহ,200,2026-12-04T12:50:00Z,Sangbad Pratidin,সম্পর্কের কথা জেনেও বিয়ের প্রস্তাব! সৃজলার জন্য ভোট প্রার্থনার পরও জীতুর কীর্তি ফাঁস অভিনেত্রীর
+2026-12-04T13:37:44Z,JP,1,ウォン 円,100,2026-12-04T13:20:00Z,Yahoo!ニュース,「円安」の中、マンジャロブームまで…両替も預金も増える円＝韓国（中央日報日本語版）
+2026-12-04T13:37:44Z,JP,2,鈴木芽吹,200,2026-12-04T13:10:00Z,Yahoo!ニュース,駒大・落合晃、久保凛と走り笑顔「ライバルです」 ともに800メートル日本記録保持者／陸上（サンケイスポーツ）
+2026-12-04T13:37:44Z,JP,3,ストレンジャーシングス,200,2026-12-04T13:10:00Z,Vietnam.vn,カントーのバーのオーナーが、人気ドラマ「ストレンジャー・シングス」のスターを店に迎えた驚きの瞬間を語る。
+2026-12-04T13:37:44Z,JP,4,中国のテレビドラマ,200,2026-12-04T13:10:00Z,Yahoo!ニュース,中国ドラマ「女帝」日本上陸、異能家系に生まれた皇后と将軍の愛を描くロマンス時代劇（映画ナタリー）
+2026-12-04T13:37:44Z,JP,5,パン どろぼう しまむら,500,2026-12-04T13:10:00Z,Yahoo!ニュース,【しまむら】“385円から買える”「パンどろぼう」コラボ新作！冬の寝具など・全5アイテム（LASISA）
+2026-12-04T13:37:44Z,JP,6,名古屋ダイヤモンドドルフィンズ,100,2026-12-04T13:00:00Z,Yahoo!ニュース,名古屋Dのチーム練習に井上大道が参加…『スラムダンク』作者を父に持つ21歳PG（バスケットボールキング）
+2026-12-04T13:37:44Z,JP,7,ポケットモンスター,500,2026-12-04T12:50:00Z,Yahoo!ニュース,ポケモン新番組でサトシ久々に登場へ リコやロイ含め過去の活躍シーン＆エピソード深掘り紹介（オリコン）
+2026-12-04T13:37:44Z,JP,8,グランド スラム 東京 2026,200,2026-12-04T12:50:00Z,全日本柔道連盟,「グランドスラム東京2026」欠場選手について
+2026-12-04T13:37:44Z,JP,9,柳楽優弥,200,2026-12-04T12:50:00Z,,
+2026-12-04T13:37:44Z,JP,10,卓球 世界ランキング,200,2026-12-04T12:50:00Z,Yahoo!ニュース,国際大会準Vの笹尾明日香がトップ100復帰 面手凛も7ランクアップ｜卓球女子世界ランキング（2026年第49週）（Rallys）
+2026-12-04T13:37:44Z,BD,1,samsung galaxy s27 ultra,200,2026-12-04T13:20:00Z,PhoneArena,"Another Galaxy S27 Pro leak, another disappointment"
+2026-12-04T13:37:44Z,BD,2,gold price today kolkata,200,2026-12-04T13:10:00Z,The Economic Times,"MCX gold prices drop 3,500/10g; silver crashes Rs 9,400/kg ahead of US Fed meeting, US nonfarm data. Key l"
+2026-12-04T13:37:44Z,BD,3,neom vs al kholood,2000,2026-12-04T13:10:00Z,ESPN,"Croatia 2-4 Argentina (Dec 3, 2026) Player Stats"
+2026-12-04T13:37:44Z,BD,4,south africa national cricket team vs bangladesh national cricket team,500,2026-12-04T13:10:00Z,Cricbuzz,Bangladesh call-up uncapped Ariful Islam for South Africa T20Is
+2026-12-04T13:37:44Z,BD,5,spotify audio twin,100,2026-12-04T12:50:00Z,Spotify,Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet
+2026-12-04T13:37:44Z,BD,6,দৈনিক যুগান্তর,100,2026-12-04T12:40:00Z,প্রথম আলো,"রাজধানীতে বাড়ছে শীতের আমেজ, সারা দেশে কমতে পারে দিনের তাপমাত্রা"
+2026-12-04T13:37:44Z,BD,7,সরকার,2000,2026-12-04T12:30:00Z,Banglanews24,বিএনপি সরকার দেশ ও জনগণের কল্যাণে কাজ করছে: তথ্য প্রতিমন্ত্রী
+2026-12-04T13:37:44Z,BD,8,al-khaleej vs al-ittihad,500,2026-12-04T12:30:00Z,شبكة تواصل الإخبارية,Al Khaleej Vs Al Ittihad: En-Nesyri’s 75th-Minute Winner
+2026-12-04T13:37:44Z,BD,9,গ্রেফতার,2000,2026-12-04T12:20:00Z,AmaderShomoy.com,আদমদীঘিতে নাশকতা মামলায় কার্যক্রম নিষিদ্ধ ওয়ার্ড আ.লীগ সভাপতি গ্রেফতার
+2026-12-04T13:37:44Z,BD,10,cricbuzz,5000,2026-12-04T12:10:00Z,Cricbuzz,"DEL vs KER, 12th Match, Super League, Group A, Syed Mushtaq Ali Trophy Elite 2026 - Commentary"
