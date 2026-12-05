@@ -2800,3 +2800,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-05T19:37:47Z,BD,8,barcelona vs celta,1000,2026-12-05T19:00:00Z,Tu Futbolero,"Lamine Yamal, baja ante el Celta; Fermín vuelve a la lista"
 2026-12-05T19:37:47Z,BD,9,আজকের আবহাওয়ার খবর,100,2026-12-05T19:00:00Z,Banglanews24,আকাশ আংশিক মেঘলা থাকলেও আবহাওয়া থাকবে শুষ্ক
 2026-12-05T19:37:47Z,BD,10,manchester united f.c. vs coventry city fc standings,5000,2026-12-05T18:50:00Z,BBC,Man Utd 3-1 Coventry: Hosts overcome 95-minute delay to secure much-needed victory
+2026-12-05T20:37:43Z,US,1,tornado watch,50000,2026-12-05T20:20:00Z,WRBL,WEATHER AWARE: Tornado warnings for counties across the Chattahoochee Valley
+2026-12-05T20:37:43Z,US,2,cfp bracket,20000,2026-12-05T20:20:00Z,ESPN,How each conference title game will affect the CFP field
+2026-12-05T20:37:43Z,US,3,nate frazier,1000,2026-12-05T20:20:00Z,Yahoo Sports,Final Injury Updates As Georgia Football Gets Ready for Texas in SEC Championship Game
+2026-12-05T20:37:43Z,US,4,college football bracket,2000,2026-12-05T20:20:00Z,USA Today,CFP rankings live prediction: Committee gives New Mexico hope; did Texas Tech do enough?
+2026-12-05T20:37:43Z,US,5,wake forest quarterback,200,2026-12-05T20:20:00Z,FOX8 WGHP,Wake Forest QB Gio Lopez could be a Heisman finalist
+2026-12-05T20:37:43Z,US,6,marlyne barrett,2000,2026-12-05T20:10:00Z,People.com,"‘Chicago Med’s Marlyne Barrett Dies at 48 After a ‘Brief Illness,’ 2 Years After Entering Remission for Uterine, Ovarian Cancer"
+2026-12-05T20:37:43Z,US,7,marcos alonso,200,2026-12-05T20:10:00Z,Jornada Perfecta,Lucas Boyé se marcha lesionado a los 20 minutos
+2026-12-05T20:37:43Z,US,8,jesse bisiwu,200,2026-12-05T20:10:00Z,Barca Blaugranes,‘He has a second chance’ - Hansi Flick sends message to Jesse Bisiwu after Lamine Yamal injury at Barcelona
+2026-12-05T20:37:43Z,US,9,jadarian price,5000,2026-12-05T20:00:00Z,The Seattle Times,Seahawks lose running back for rest of season
+2026-12-05T20:37:43Z,US,10,lehigh football,1000,2026-12-05T20:00:00Z,Limapagi,Stephen F. Austin Brings 42 Sacks Into Lehigh Playoff Game
+2026-12-05T20:37:43Z,GB,1,man city,10000,2026-12-05T20:20:00Z,Sky Sports,"Brentford vs Man City LIVE! Premier League match updates, news and score"
+2026-12-05T20:37:43Z,GB,2,marlyne barrett,200,2026-12-05T20:20:00Z,Deadline,Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48
+2026-12-05T20:37:43Z,GB,3,c.d. santa clara vs fc porto standings,200,2026-12-05T20:20:00Z,Sportsgambler,"Santa Clara vs Porto Prediction, Betting Tips, Lineups & Odds | 05 Dec 2026"
+2026-12-05T20:37:43Z,GB,4,zooey deschanel,100,2026-12-05T20:20:00Z,IMDb,Zooey Deschanel & Caleb Hearon TIFF World Premiere ‘Trash Mountain’ Acquired By Magnolia Pictures
+2026-12-05T20:37:43Z,GB,5,christine quinn husband,100,2026-12-05T20:20:00Z,Realtor.com,EXCLUSIVE: ‘Selling Sunset’ Star Christine Quinn’s Ex Slashes Half a Million From L.A. Home as She Returns to Netflix
+2026-12-05T20:37:43Z,GB,6,shirley ballas partner,100,2026-12-05T20:20:00Z,Page Six,"Mark Ballas’ mom Shirley, 66, makes red carpet debut with boyfriend Giuseppe Nonnis — who’s younger than her ‘DWTS’ pro son"
+2026-12-05T20:37:43Z,GB,7,lacey turner,5000,2026-12-05T20:10:00Z,Daily Express,'Lacey Turner has one Strictly problem that could cost her the Glitterball'
+2026-12-05T20:37:43Z,GB,8,christmas weather forecast,500,2026-12-05T20:10:00Z,FOX Weather,Early Christmas outlook: How Super El Niño could shape this year’s holiday
+2026-12-05T20:37:43Z,GB,9,chicago,200,2026-12-05T20:10:00Z,FOX 32 Chicago,Here's the salary you need to 'live comfortably' in Chicago: study
+2026-12-05T20:37:43Z,GB,10,zebre vs munster,100,2026-12-05T20:10:00Z,RTE.ie,URC: Irish provinces name teams for Round 6
+2026-12-05T20:37:43Z,CA,1,marlyne barrett,200,2026-12-05T20:30:00Z,People.com,"‘Chicago Med’s Marlyne Barrett Dies at 48 After a ‘Brief Illness,’ 2 Years After Entering Remission for Uterine, Ovarian Cancer"
+2026-12-05T20:37:43Z,CA,2,jadarian price,200,2026-12-05T20:30:00Z,Sportsnet.ca,Report: Seahawks RB Jadarian Price out for season after tearing ACL in practice
+2026-12-05T20:37:43Z,CA,3,reinbacher,200,2026-12-05T20:30:00Z,Sportsnet.ca,"Canadiens' Reinbacher asserting himself, building confidence with each game"
+2026-12-05T20:37:43Z,CA,4,lane hutson,200,2026-12-05T20:30:00Z,FantasyPros,Lane Hutson tallies assist Wednesday against Lightning
+2026-12-05T20:37:43Z,CA,5,habs score,200,2026-12-05T20:30:00Z,CTV News,"Canadiens fall to injury-riddled Lightning at home, extending winless skid to six games"
+2026-12-05T20:37:43Z,CA,6,los angeles,200,2026-12-05T20:30:00Z,CNN,Storm pushes into the Southwest after battering Southern California
+2026-12-05T20:37:43Z,CA,7,nottingham forest vs brighton & hove albion f.c. standings,1000,2026-12-05T20:20:00Z,BBC,Nottingham Forest 0-0 Brighton & Hove Albion: Both spurn chances in goalless Premier League draw
+2026-12-05T20:37:43Z,CA,8,truck parade victoria,100,2026-12-05T20:20:00Z,CHEK News,"VicPD warn of traffic disruptions, temporary closures, CCTV cameras for two annual events this weekend"
+2026-12-05T20:37:43Z,CA,9,usa vs mexico,200,2026-12-05T20:10:00Z,Concacaf | Official Website,"USA, Mexico clash in W Championship Third-Place match"
+2026-12-05T20:37:43Z,CA,10,texas vs georgia,1000,2026-12-05T20:10:00Z,DAZN,NCAA football on DAZN: Championship week is upon us | DAZN News Canada
+2026-12-05T20:37:43Z,AU,1,elina svitolina,100,2026-12-05T20:10:00Z,The Guardian,Elina Svitolina’s car-crash interview laid bare the strain of playing through war
+2026-12-05T20:37:43Z,AU,2,ian machado garry,100,2026-12-05T20:00:00Z,ESPN,Ian Machado Garry confident he can beat Islam Makhachev in future bouts
+2026-12-05T20:37:43Z,AU,3,england vs ukraine,100,2026-12-05T19:50:00Z,The Guardian,England qualify for 2027 Women’s World Cup with cruise past Ukraine
+2026-12-05T20:37:43Z,AU,4,fortnite server status,500,2026-12-05T19:40:00Z,Beinsure,Fortnite server outage raises concerns over gaming infrastructure capacity
+2026-12-05T20:37:43Z,AU,5,travis head,500,2026-12-05T19:40:00Z,The Australian,Leading with Head in future may also need major change of heart
+2026-12-05T20:37:43Z,AU,6,barcelona vs celta,5000,2026-12-05T19:30:00Z,ESPN,"Nebraska vs. Creighton (6 Dec, 2026) Live Score"
+2026-12-05T20:37:43Z,AU,7,brentford vs man city,1000,2026-12-05T19:30:00Z,Sky Sports,Keith Andrews exclusive interview: How fearless Brentford are disrupting the Premier League's elite
+2026-12-05T20:37:43Z,AU,8,tabloid,200,2026-12-05T19:20:00Z,Columbia Journalism Review,In Praise of Tabloids
+2026-12-05T20:37:43Z,AU,9,drake,100,2026-12-05T19:00:00Z,Rolling Stone,Drake to Headline Fortnite’s ‘Out of Time’ Live Event
+2026-12-05T20:37:43Z,AU,10,hero world challenge,100,2026-12-05T19:00:00Z,ABC News & Headlines – Australian Broadcasting Corporation,"Tiger Woods last, Scottie Scheffler first at Hero World Challenge"
+2026-12-05T20:37:43Z,DE,1,برينتفورد ضد مان سيتي,200,2026-12-05T20:20:00Z,صحيفة اخبارنا,تشكيل مانشستر سيتي أمام برينتفورد.. هالاند يقود الهجوم
+2026-12-05T20:37:43Z,DE,2,herbert,200,2026-12-05T20:20:00Z,NFL.com,"NFL Network: Justin Herbert clears concussion protocol, will start for Chargers vs. Buccaneers"
+2026-12-05T20:37:43Z,DE,3,yaroslav amosov,200,2026-12-05T20:20:00Z,Bloody Elbow,Ian Machado Garry picked to lose by submission as top-5 welterweight predicts UFC Saudi Arabia shock
+2026-12-05T20:37:43Z,DE,4,wetten dass kritik,200,2026-12-05T20:20:00Z,T-Online,"""Seine Übergriffigkeiten waren noch viel schlimmer"": Experte rechnet mit ZDF-Show ab"
+2026-12-05T20:37:43Z,DE,5,ministerpräsidentenwahl sachsen anhalt,500,2026-12-05T20:20:00Z,BILD,Exklusiv-Umfrage: So denkt Deutschland über einen AfD-Ministerpräsidenten
+2026-12-05T20:37:43Z,DE,6,elijah wood,100,2026-12-05T20:20:00Z,Reuters Connect,Licensable picture: CCXP 2026 In Sao Paulo
+2026-12-05T20:37:43Z,DE,7,lottozahlen samstag ziehung,20000,2026-12-05T20:10:00Z,STERN.de,"Lottozahlen heute: Die Gewinnzahlen von Samstag, 5. Dezember 2026"
+2026-12-05T20:37:43Z,DE,8,ian garry,200,2026-12-05T20:10:00Z,Demokratis.co.id,Schaub Links Garry Fight to Makhachev Retirement Speculation
+2026-12-05T20:37:43Z,DE,9,monaco – angers,200,2026-12-05T20:10:00Z,L'Équipe,Un aller-retour pour rien à Saint-Nazaire : l'avant-match d'Angers contrarié en amont de la rencontre à Monaco
+2026-12-05T20:37:43Z,DE,10,rebecca ferguson,200,2026-12-05T20:00:00Z,Yahoo,The Magic Faraway Tree Arrives on HBO Max in the U.S.: What Parents Should Know
+2026-12-05T20:37:43Z,FR,1,liga nos,500,2026-12-05T20:20:00Z,L'Équipe,"DIRECT. Santa Clara - FC Porto, Liga Portugal Betclic (ex Liga Nos) : match en direct"
+2026-12-05T20:37:43Z,FR,2,برشلونة ضد سلتا فيغو,200,2026-12-05T20:20:00Z,صحيفة اخبارنا,أديمي أساسيا في تشكيل برشلونة أمام سيلتا فيجو بغياب يامال للإصابة ورافينيا على مقاعد البدلاء
+2026-12-05T20:37:43Z,FR,3,trinity netflix,200,2026-12-05T20:20:00Z,The Telegraph,Jed Mercurio’s new nuclear thriller is utterly preposterous
+2026-12-05T20:37:43Z,FR,4,marcos alonso,200,2026-12-05T20:20:00Z,Yahoo,Polémica en Barcelona – Celta por un penal no cobrado a Karim Adeyemi
+2026-12-05T20:37:43Z,FR,5,yoann gillet,200,2026-12-05T20:20:00Z,Le Monde.fr,"Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire"
+2026-12-05T20:37:43Z,FR,6,braga – arouca,200,2026-12-05T20:10:00Z,Vietnam.vn,Previsão para SC Braga x Arouca: Um jogo emocionante na disputa pelo título.
+2026-12-05T20:37:43Z,FR,7,napoli - lecce,200,2026-12-05T20:10:00Z,La Gazzetta dello Sport,"LIVE Napoli-Lecce 0-1: segna Rrahmani, ma è fuorigioco"
+2026-12-05T20:37:43Z,FR,8,un noel sans fin,200,2026-12-05T20:10:00Z,L'Union,Films de Noël : voici les 10 films à regarder sur Netflix pendant les fêtes en 2026
+2026-12-05T20:37:43Z,FR,9,w9,200,2026-12-05T20:00:00Z,Ozap,"Audiences access 20h : Après son record de la veille sur W9, Cyril Hanouna a-t-il maintenu son avance sur Yann Barthès et ""Quotidien"" sur TMC ?"
+2026-12-05T20:37:43Z,FR,10,beaufort,200,2026-12-05T20:00:00Z,WRAL,"Beaufort police: Doctor killed, suspect dead in medical center shooting"
+2026-12-05T20:37:43Z,IT,1,taiwan,200,2026-12-05T20:20:00Z,CNBC,TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
+2026-12-05T20:37:43Z,IT,2,mattia faraoni,100,2026-12-05T20:20:00Z,DAZN,Faraoni-Stoica III: orario e dove vederlo in TV e streaming
+2026-12-05T20:37:43Z,IT,3,globo,200,2026-12-05T20:10:00Z,Folha de S.Paulo,Mônica Bergamo: Míriam Leitão deixa a Globo após 31 anos e diz que sai 'com pesar'
+2026-12-05T20:37:43Z,IT,4,otello,100,2026-12-05T20:10:00Z,Corriere della Sera,"La «Primina» della Scala: dieci minuti di applausi dagli under 30 per l'Otello, tra riflessioni sull'Ucraina e i femminicidi"
+2026-12-05T20:37:43Z,IT,5,michela ponzani,500,2026-12-05T20:00:00Z,Il Fatto Quotidiano,L'Elefante torna stasera su Rai 3 con Peter Gomez
+2026-12-05T20:37:43Z,IT,6,rosy bindi,1000,2026-12-05T19:50:00Z,La Stampa,"Bindi contro Veltroni, la resa dei conti vent’anni dopo"
+2026-12-05T20:37:43Z,IT,7,scott mctominay,500,2026-12-05T19:50:00Z,Football Italia,Napoli join Juventus in race for Aston Villa’s Abraham
+2026-12-05T20:37:43Z,IT,8,brentford vs man city,500,2026-12-05T19:50:00Z,BBC,"Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head"
+2026-12-05T20:37:43Z,IT,9,missione salvare il natale,200,2026-12-05T19:50:00Z,,
+2026-12-05T20:37:43Z,IT,10,lens - le havre,200,2026-12-05T19:50:00Z,OneFootball,"Valérien Ismaël : « Le RC Lens, une période mémorable de ma carrière de joueur »"
+2026-12-05T20:37:43Z,ES,1,meteo di domani,200,2026-12-05T20:30:00Z,UniversiNet Magazine,"Neve a Roma, quando potrebbe arrivare? Le previsioni per l’inverno 2026-2027 e le nevicate storiche"
+2026-12-05T20:37:43Z,ES,2,iago aspas,200,2026-12-05T20:20:00Z,SPORT,"A Iago Aspas le gusta ""el cine para adultos"" de Dani Olmo"
+2026-12-05T20:37:43Z,ES,3,vremea de mâine,500,2026-12-05T20:20:00Z,,
+2026-12-05T20:37:43Z,ES,4,ian garry,100,2026-12-05T20:20:00Z,Demokratis.co.id,Schaub Links Garry Fight to Makhachev Retirement Speculation
+2026-12-05T20:37:43Z,ES,5,brooks nader,100,2026-12-05T20:20:00Z,People.com,Brooks Nader Was Left ‘Black and Blue’ for 6 Weeks After Painfully Dissolving Her Lip Filler
+2026-12-05T20:37:43Z,ES,6,fortnite evento final,1000,2026-12-05T20:10:00Z,La Vanguardia,El rapero Drake ofrecerá un concierto virtual en el videojuego Fortnite
+2026-12-05T20:37:43Z,ES,7,jesse bisiwu,200,2026-12-05T20:10:00Z,MARCA,Flick aprieta a Jesse Bisiwu
+2026-12-05T20:37:43Z,ES,8,барселона – сельта,200,2026-12-05T20:10:00Z,Sport24.ru,«Барселона» — «Сельта». Трансляция: смотреть онлайн
+2026-12-05T20:37:43Z,ES,9,времето утре,100,2026-12-05T20:10:00Z,,
+2026-12-05T20:37:43Z,ES,10,tiempo mañana,100000,2026-12-05T20:00:00Z,Diario Sur,¿A qué hora empezarán las lluvias y probables tormentas el domingo en la provincia de Málaga?
+2026-12-05T20:37:43Z,NL,1,fortuna,200,2026-12-05T20:20:00Z,AD.nl,"LIVE eredivisie | Sterk presterend Fortuna in eigen huis tegenover PEC, dat al zes competitieduels niet verloor"
+2026-12-05T20:37:43Z,NL,2,till death do us part serie,100,2026-12-05T20:20:00Z,TVgids.nl,Filip Berg moet op zijn tellen passen in Till Death Do Us Part
+2026-12-05T20:37:43Z,NL,3,ian garry,100,2026-12-05T20:20:00Z,Demokratis.co.id,Schaub Links Garry Fight to Makhachev Retirement Speculation
+2026-12-05T20:37:43Z,NL,4,nick schilder,200,2026-12-05T20:00:00Z,NU,Nick Schilder zet zich met huiskamerconcerten in voor Brandwondenstichting
+2026-12-05T20:37:43Z,NL,5,yaroslav amosov,200,2026-12-05T20:00:00Z,Bloody Elbow,Ian Machado Garry picked to lose by submission as top-5 welterweight predicts UFC Saudi Arabia shock
+2026-12-05T20:37:43Z,NL,6,gks katowice – legia warszawa,100,2026-12-05T19:50:00Z,Przegląd Sportowy,GKS Katowice - Legia Warszawa: relacja na żywo. PKO BP Ekstraklasa LIVE
+2026-12-05T20:37:43Z,NL,7,levan chokheli,100,2026-12-05T19:50:00Z,www.cagepress.com,Levan Chokheli Defeats Islam Dulatov By Split Decision At UFC Fight Night 295
+2026-12-05T20:37:43Z,NL,8,برشلونة ضد سلتا فيغو,500,2026-12-05T19:40:00Z,صحيفة اخبارنا,مشاهدة مباراة برشلونة وسيلتا فيجو barcelona vs celta vigo علي قناة beIN SPORTS 3 في الدوري الإسباني
+2026-12-05T20:37:43Z,NL,9,luke riley,200,2026-12-05T19:40:00Z,UFC.com,Gabriel Santos | Powered By Positivity
+2026-12-05T20:37:43Z,NL,10,napoli - lecce,200,2026-12-05T19:40:00Z,La Gazzetta dello Sport,LIVE al 45' Napoli-Lecce 0-1: decide Geubbels. McTominay sbaglia un rigore. Fischi del Maradona
+2026-12-05T20:37:43Z,BR,1,manchester city,2000,2026-12-05T20:20:00Z,Sky Sports,"Brentford vs Man City LIVE! Premier League match updates, news and score"
+2026-12-05T20:37:43Z,BR,2,braga x arouca,200,2026-12-05T20:20:00Z,RTP,FC Porto pode igualar o seu melhor arranque de sempre
+2026-12-05T20:37:43Z,BR,3,ron perlman,200,2026-12-05T20:20:00Z,BBC,Trump renames California forest for John Wayne days after airport name change
+2026-12-05T20:37:43Z,BR,4,napoli fc,200,2026-12-05T20:10:00Z,Yahoo Sports,"Manna: ‘Napoli a long way off positions we want, Lang must concentrate’"
+2026-12-05T20:37:43Z,BR,5,gabriel jesus,200,2026-12-05T20:10:00Z,Gazeta Esportiva,Gabriel Jesus relembra título da Copa do Brasil pelo Palmeiras após 11 anos: “Início de uma era”
+2026-12-05T20:37:43Z,BR,6,marcos alonso,200,2026-12-05T20:00:00Z,Jornada Perfecta,Lucas Boyé se marcha lesionado a los 20 minutos
+2026-12-05T20:37:43Z,BR,7,classificações de eintracht frankfurt x werder bremen,1000,2026-12-05T20:00:00Z,BBC,Eintracht Frankfurt vs Werder Bremen: German Bundesliga stats & head-to-head
+2026-12-05T20:37:43Z,BR,8,yamal,100,2026-12-05T20:00:00Z,UOL,"Yamal quer voltar contra o Espanyol, mas Flick prevê retorno só em 2027"
+2026-12-05T20:37:43Z,BR,9,fms,100,2026-12-05T20:00:00Z,ge,Luta de Popó x irmãos gêmeos: onde assistir e horários do FMS 9
+2026-12-05T20:37:43Z,BR,10,gta 6 pc,1000,2026-12-05T19:50:00Z,VEJA,Vai ter GTA 6 para PC? Grupo de pirataria desafia Rockstar com versão não oficial
+2026-12-05T20:37:43Z,MX,1,texas vs georgia,100,2026-12-05T20:30:00Z,cwibc.co.id,ESPN Brings Kirby Smart and Steve Sarkisian Together Before SEC Final
+2026-12-05T20:37:43Z,MX,2,riqueza,100,2026-12-05T20:30:00Z,La Jornada,México SA
+2026-12-05T20:37:43Z,MX,3,cruz azul vs toluca boletos,500,2026-12-05T20:30:00Z,Reforma,Va Cruz Azul por la remontada; Toluca a hacer una proeza
+2026-12-05T20:37:43Z,MX,4,knotfest,100,2026-12-05T20:30:00Z,Time Out México,Las bandas del Knotfest 2026 y por qué verlas
+2026-12-05T20:37:43Z,MX,5,posiciones de clube desportivo santa clara contra fc porto,5000,2026-12-05T20:20:00Z,ESPN,"Devils vs. Penguins (Dec 5, 2026) Live Score"
+2026-12-05T20:37:43Z,MX,6,jesse bisiwu,200,2026-12-05T20:20:00Z,Barca Blaugranes,‘He has a second chance’ - Hansi Flick sends message to Jesse Bisiwu after Lamine Yamal injury at Barcelona
+2026-12-05T20:37:43Z,MX,7,paris fc - le mans football club,100,2026-12-05T20:20:00Z,Báo Nghệ An,"Paris FC - Le Mans en direct : Le Paris FC domine la possession, mais aucun but pour l'instant."
+2026-12-05T20:37:43Z,MX,8,city,200,2026-12-05T20:10:00Z,ESPN México,"Manchester, en riesgo de no tener club de Premier por primera vez en 125 años"
+2026-12-05T20:37:43Z,MX,9,porto fc,100,2026-12-05T20:10:00Z,Sports Mole,"Preview: Santa Clara vs Porto - prediction, team news, lineups"
+2026-12-05T20:37:43Z,MX,10,diego cocca,100,2026-12-05T20:10:00Z,Mediotiempo,¿Vuelve al Volcán? Diego Cocca es uno de los candidatos para tomar las riendas de Tigres
+2026-12-05T20:37:43Z,IN,1,marcos alonso,200,2026-12-05T20:00:00Z,Jornada Perfecta,Lucas Boyé se marcha lesionado a los 20 minutos
+2026-12-05T20:37:43Z,IN,2,jesse bisiwu,200,2026-12-05T20:00:00Z,Barca Blaugranes,‘He has a second chance’ - Hansi Flick sends message to Jesse Bisiwu after Lamine Yamal injury at Barcelona
+2026-12-05T20:37:43Z,IN,3,sooraj barjatya,100,2026-12-05T20:00:00Z,NDTV,"Sooraj Barjatya Believes Salman Khan Is ""Lonely, Ends Up Getting Hurt"""
+2026-12-05T20:37:43Z,IN,4,dexter,100,2026-12-05T19:50:00Z,BBC,Benjamin Day murdered Maria Saceanu in attack copying Dexter TV show
+2026-12-05T20:37:43Z,IN,5,luke riley,500,2026-12-05T19:40:00Z,UFC.com,Gabriel Santos | Powered By Positivity
+2026-12-05T20:37:43Z,IN,6,pio esposito,200,2026-12-05T19:40:00Z,La Gazzetta dello Sport,"Frosinone-Inter è follia! Chivu sotto 4-1, super Pio entra e fa 4-4. E Spence sfiora il ribaltone al 95'!"
+2026-12-05T20:37:43Z,IN,7,fc barcelona vs rc celta de vigo lineups,500,2026-12-05T19:30:00Z,FC Barcelona,The squad to face Celta
+2026-12-05T20:37:43Z,IN,8,fortnite,100,2026-12-05T19:30:00Z,Epic Games,Out of Time Chapter Finale Event | December 5
+2026-12-05T20:37:43Z,IN,9,kim kardashian,100,2026-12-05T19:30:00Z,Page Six,Kim Kardashian has Princess Diana’s revenge dress auction bookmarked
+2026-12-05T20:37:43Z,IN,10,napoli vs lecce,1000,2026-12-05T19:20:00Z,La Gazzetta dello Sport,"LIVE Napoli-Lecce 0-1: segna Rrahmani, ma è fuorigioco"
+2026-12-05T20:37:43Z,JP,1,雨,100,2026-12-05T20:20:00Z,新华网客户端,本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换
+2026-12-05T20:37:43Z,JP,2,雨雲レーダー,1000,2026-12-05T20:10:00Z,,
+2026-12-05T20:37:43Z,JP,3,武井壮,100,2026-12-05T20:10:00Z,,
+2026-12-05T20:37:43Z,JP,4,坂本勇人,100,2026-12-05T20:10:00Z,読売巨人軍公式サイト,坂本選手が「スカパー！ドラマティック・サヨナラ賞 年間大賞」
+2026-12-05T20:37:43Z,JP,5,新田原基地航空祭 2026,200,2026-12-05T20:10:00Z,福井新聞社,新田原航空祭2026、ブルーインパルスやF15の飛行時間一覧 6日に展示飛行、天気は
+2026-12-05T20:37:43Z,JP,6,barcelona vs celta,200,2026-12-05T20:00:00Z,EL PAÍS,"Barcelona - Celta, en directo, el partido de LaLiga en vivo | El Celta resiste al dominio azulgrana en el comienzo"
+2026-12-05T20:37:43Z,JP,7,ブレントフォード 対 マンc,500,2026-12-05T19:50:00Z,Sky Sports,"Brentford vs Man City LIVE! Premier League match updates, news and score"
+2026-12-05T20:37:43Z,JP,8,岡山 天気,200,2026-12-05T19:40:00Z,Yahoo!ニュース,【岡山・香川のお天気】週末以降は「冬の長雨に」。“山茶花梅雨”って…？光岡香洋気象予報士が解説（OHK岡山放送）
+2026-12-05T20:37:43Z,JP,9,バルセロナ 対 セルタ,1000,2026-12-05T19:30:00Z,DAZN,【12月6日】バルセロナvsセルタのテレビ放送・ネット配信予定・視聴方法｜ラ・リーガ第15節
+2026-12-05T20:37:43Z,JP,10,防府読売マラソン,100,2026-12-05T19:30:00Z,Yahoo!ニュース,防府読売マラソン招待選手の丸山竜也「後半まで力をためて勝負」…安藤友香「楽しみな気持ち」（読売新聞オンライン）
+2026-12-05T20:37:43Z,BD,1,monaco vs angers,200,2026-12-05T20:00:00Z,Sports Mole,"Preview: Monaco vs Angers - prediction, team news, lineups"
+2026-12-05T20:37:43Z,BD,2,carlos romero,100,2026-12-05T19:50:00Z,El Diario Vasco,Posible falta previa en el primer gol del Villarreal
+2026-12-05T20:37:43Z,BD,3,abu dhabi knight riders vs gulf giants standings,200,2026-12-05T19:40:00Z,Arab News,Klaasen’s unbeaten 59 seals Gulf Giants’ 6-wicket win over Knight Riders
+2026-12-05T20:37:43Z,BD,4,brentford vs man city,5000,2026-12-05T19:30:00Z,Sky Sports,"Brentford vs Man City LIVE! Premier League match updates, news and score"
+2026-12-05T20:37:43Z,BD,5,napoli vs lecce,500,2026-12-05T19:30:00Z,La Gazzetta dello Sport,LIVE al 45' Napoli-Lecce 0-1: decide Geubbels. McTominay sbaglia un rigore. Fischi del Maradona
+2026-12-05T20:37:43Z,BD,6,luis henrique,200,2026-12-05T19:20:00Z,ge,Luís Henrique celebra retorno à Inter de Milão após mais de um mês afastado por lesão
+2026-12-05T20:37:43Z,BD,7,lautaro martínez,100,2026-12-05T19:20:00Z,Olé,"En un partidazo, el Inter de Lautaro empató ¡4-4! con el Frosinone :: Olé - ole.com.ar"
+2026-12-05T20:37:43Z,BD,8,az vs psv,200,2026-12-05T19:10:00Z,VoetbalPrimeur,Flinke domper voor PSV: Mijnans valt na vroege treffer al snel uit met blessure
+2026-12-05T20:37:43Z,BD,9,আজকের স্বর্ণের দাম,500,2026-12-05T19:10:00Z,Banglanews24,সকালে বেড়ে দুপুরে কমলো সোনার দাম
+2026-12-05T20:37:43Z,BD,10,barcelona vs celta,20000,2026-12-05T19:00:00Z,EL PAÍS,"Barcelona - Celta, en directo, el partido de LaLiga en vivo"
