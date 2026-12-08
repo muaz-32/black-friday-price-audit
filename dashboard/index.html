@@ -372,8 +372,29 @@ function loadProducts(store) {
     const text = gzipped
       ? await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text()
       : new TextDecoder().decode(bytes);
-    return JSON.parse(text);
+    const d = JSON.parse(text);
+    return d.v === 2 ? { runs: d.runs, products: decodeProducts(d) } : d;
   }));
+}
+// The handle Shopify usually derives from a title; the same rule as slug() in build.py.
+const slug = (t) => t.replace(/[A-Z]/g, (c) => c.toLowerCase()).replace(/[^a-z0-9_]+/g, "-").replace(/^-+|-+$/g, "");
+// Undoes encode_products in build.py: columns back to one row per product.
+function decodeProducts(d) {
+  const s = d.scale, get = s ? (v) => v / s : (v) => v, out = [];
+  let i = 0, id = 0;
+  for (let k = 0; k < d.t.length; k++) {
+    id += d.id[k];
+    const h = d.h ? d.h[k] : 0, ev = [];
+    let run = 0;
+    for (let j = 0; j < d.n[k]; j++, i++) {
+      run += d.r[i];
+      if (d.p[i] == null) { ev.push([run, null]); continue; }
+      const hi = s ? (d.x[i] ? get(d.p[i] + d.x[i]) : null) : d.x[i];
+      ev.push([run, get(d.p[i]), hi, d.c[i] == null ? null : get(d.c[i])]);
+    }
+    out.push([id, d.t[k], h === "" ? slug(d.t[k]) : h || "", ev]);
+  }
+  return out;
 }
 // p: [id, title, handle, [[run index, lowest, highest or null, "was" or null], ...]]
 function productStats(p) {

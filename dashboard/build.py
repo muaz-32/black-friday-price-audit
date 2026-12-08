@@ -223,11 +223,100 @@ ORDER BY kind, score, store, product_id  -- ties broken the same way every time
 """
 
 
-def build_products(state: Path, out: Path) -> dict | None:
+_ASCII_LOWER = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz")
+
+
+def slug(title: str) -> str:
+    """The handle Shopify usually derives from a title; index.html has the same rule.
+
+    ASCII-only on purpose, so that Python and every browser agree exactly.
+    """
+    return re.sub(r"[^a-z0-9_]+", "-", title.translate(_ASCII_LOWER)).strip("-")
+
+
+def _scale(values: list[float]) -> int | None:
+    """The smallest power of ten that makes every price a whole number, or None."""
+    for scale in (100, 1000, 10000):
+        if all(round(v * scale) / scale == v for v in values):
+            return scale
+    return None
+
+
+def encode_products(runs: list[str], products: list, keep_handles: bool) -> dict:
+    """A store's products as columns, which gzip packs far tighter than one list per product.
+
+    Format 2 (decode_products and index.html undo it exactly):
+      id  product ids, each as the difference from the one before (ids ascend)
+      t   titles
+      h   handles, only when the store's links need them (not WooCommerce):
+          "" means slug(title), 0 means none
+      n   number of records per product
+      r   run index of each record, as the difference from the product's last one
+      p   lowest price * scale, or null where the product was removed
+      x   (highest - lowest) * scale, 0 if the same
+      c   "was" price * scale, or null
+    Prices are stored as is (scale null) if no scale makes them whole numbers;
+    x is then the highest price itself, or null if the same.
+    """
+    prices = [v for _, _, _, ev in products for e in ev for v in e[1:] if v is not None]
+    scale = _scale(prices)
+    put = (lambda v: round(v * scale)) if scale else (lambda v: v)
+    ids, t, h, n, r, p, x, c = [], [], [], [], [], [], [], []
+    prev = 0
+    for pid, title, handle, ev in products:
+        ids.append(pid - prev)
+        prev = pid
+        t.append(title)
+        h.append("" if handle and handle == slug(title) else handle or 0)
+        n.append(len(ev))
+        last = 0
+        for e in ev:
+            r.append(e[0] - last)
+            last = e[0]
+            if e[1] is None:
+                p.append(None), x.append(0), c.append(None)
+            else:
+                p.append(put(e[1]))
+                if scale:
+                    x.append(0 if e[2] is None else put(e[2]) - put(e[1]))
+                else:  # a float difference would not add back exactly
+                    x.append(e[2])
+                c.append(None if e[3] is None else put(e[3]))
+    out = {"v": 2, "runs": runs, "scale": scale, "id": ids, "t": t, "n": n, "r": r, "p": p, "x": x, "c": c}
+    if keep_handles:
+        out["h"] = h
+    return out
+
+
+def decode_products(d: dict) -> list:
+    """Format 2 back to [id, title, handle, [[run, lowest, highest or None, "was" or None] or [run, None]]]."""
+    scale = d["scale"]
+    get = (lambda v: v / scale) if scale else (lambda v: v)
+    products, i, pid = [], 0, 0
+    for k, title in enumerate(d["t"]):
+        pid += d["id"][k]
+        h = d["h"][k] if "h" in d else ""
+        handle = slug(title) if h == "" and "h" in d else (h or "")
+        ev, run = [], 0
+        for _ in range(d["n"][k]):
+            run += d["r"][i]
+            if d["p"][i] is None:
+                ev.append([run, None])
+            else:
+                hi = (get(d["p"][i] + d["x"][i]) if d["x"][i] else None) if scale else d["x"][i]
+                ev.append([run, get(d["p"][i]), hi, None if d["c"][i] is None else get(d["c"][i])])
+            i += 1
+        products.append([pid, title, handle, ev])
+    return products
+
+
+def build_products(state: Path, out: Path, woocommerce: set[str] = frozenset()) -> dict | None:
     """Per-store product files and the lists of biggest moves, from the newest state files.
 
     Product row: [id, title, handle, [[run index, lowest price, highest price or
     null if the same, compare-at or null], ...]]; a removal is [run index, null].
+    Written as columns (encode_products); WooCommerce stores get no handles,
+    since their links use the product id.
     """
     history = sorted(state.glob("product-history-*.parquet"))
     info = sorted(state.glob("product-info-*.parquet"))
@@ -238,10 +327,10 @@ def build_products(state: Path, out: Path) -> dict | None:
     # A database that spills to disk: joining and sorting 36 million history rows
     # with 31 million titles in memory made the runner stop answering (26 Nov).
     with workdb.connect(state) as db:
-        return _build_products(db, history, info, out)
+        return _build_products(db, history, info, out, woocommerce)
 
 
-def _build_products(db, history: list[Path], info: list[Path], out: Path) -> dict:
+def _build_products(db, history: list[Path], info: list[Path], out: Path, woocommerce: set[str]) -> dict:
     db.execute(f"CREATE VIEW history AS SELECT * FROM read_parquet('{history[-1]}')")
     db.execute(f"CREATE VIEW info AS SELECT * FROM read_parquet('{info[-1]}')")
     runs = [r for (r,) in db.execute("SELECT DISTINCT run_id FROM history ORDER BY 1").fetchall()]
@@ -263,9 +352,15 @@ def _build_products(db, history: list[Path], info: list[Path], out: Path) -> dic
 
     def flush() -> None:
         if store is not None:
-            # Gzipped: the site has a 1 GB limit and these files shrink about 6x;
-            # the page unpacks them with the browser's DecompressionStream.
-            body = json.dumps({"runs": runs, "products": products}, separators=(",", ":")).encode()
+            # Columns, then gzip: the site has a 1 GB limit (the list-per-product
+            # files reached 974 MB on 8 Dec); the page unpacks them with the
+            # browser's DecompressionStream. Each file is checked to decode exactly.
+            keep = store not in woocommerce
+            encoded = encode_products(runs, products, keep)
+            expect = products if keep else [[a, b, "", e] for a, b, _, e in products]
+            if decode_products(encoded) != expect:
+                raise SystemExit(f"products of {store} do not decode to what was encoded")
+            body = json.dumps(encoded, separators=(",", ":"), ensure_ascii=False).encode()
             (directory / f"{store}.json.gz").write_bytes(gzip.compress(body, 9, mtime=0))
             counts[store] = len(products)
 
@@ -335,7 +430,9 @@ def main() -> int:
     prices, details = build_prices(args.summary, args.stores)
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "data").mkdir(exist_ok=True)
-    products = build_products(args.state, args.out)
+    with args.stores.open(newline="") as f:
+        woocommerce = {r["domain"] for r in csv.DictReader(f) if r.get("platform") == "woocommerce"}
+    products = build_products(args.state, args.out, woocommerce)
     # The store table goes in a file of its own, as columns rather than one
     # object per store: the page shows its charts from overview.json first and
     # fills the tables when this arrives (11 MB in one file made the first view
