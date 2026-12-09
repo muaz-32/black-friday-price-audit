@@ -107,7 +107,7 @@ No new collection. The addendum uses the registered snapshots and these fields, 
 
 The text comes from the full catalogs in the data releases. Each product takes its text from the first full catalog in the Black Friday window (`catalog-20261127T001722Z`), or from the latest earlier full catalog if it is absent there.
 
-**Taxonomy.** The Google Product Taxonomy (English, `taxonomy-with-ids.en-US.txt`), in its current version at filing, stored in the repository with its SHA-256 hash [ ]. Levels 1 (21 categories, such as "Apparel & Accessories") and 2 (such as "Clothing") are used in the analyses. Five extra labels are added for items that are not goods:
+**Taxonomy.** The Google Product Taxonomy (English, `taxonomy-with-ids.en-US.txt`), in its current version at filing (version 2021-09-21, downloaded on 2026-12-09 from `https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt`), stored in the repository as `research/categories/taxonomy-with-ids.en-US.txt` with SHA-256 `30039729880ec5ac4851de088ad228a6898aa253f0de5d5ebea5bb1437478fce`. Levels 1 (21 categories, such as "Apparel & Accessories") and 2 (such as "Clothing") are used in the analyses. Five extra labels are added for items that are not goods:
 
 - gift cards and vouchers;
 - shipping protection, insurance and warranties;
@@ -117,7 +117,7 @@ The text comes from the full catalogs in the data releases. Each product takes i
 
 **Classifier.**
 
-- **Model:** the multilingual sentence-embedding model `intfloat/multilingual-e5-small`, at a revision pinned in the code [ ]. It runs locally on CPU and is free.
+- **Model:** the multilingual sentence-embedding model `intfloat/multilingual-e5-small`, at revision `614241f622f53c4eeff9890bdc4f31cfecc418b3` (the model repository's newest commit on 2026-12-09, dated 2026-04-02), pinned in the code. It runs locally on CPU and is free.
 - **Input text:** the product's title, store product type, up to 10 tags and vendor, joined in a fixed template. Tags that look like campaign or system codes (no letters, or a single token with digits and capitals, such as `BF26VIP`) are dropped.
 - **Assignment:** each product goes to the taxonomy node, up to level 3, whose path text is most similar to the product text by cosine similarity. That node is then rolled up to its level 1 and level 2.
 - **Unclassified:** a product below the similarity threshold is "unclassified".
