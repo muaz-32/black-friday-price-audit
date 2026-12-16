@@ -1679,3 +1679,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-16T11:38:02Z,BD,8,cameron bancroft,200,2026-12-16T09:50:00Z,BBC,Australia v New Zealand: Cameron Bancroft in contention for first Test in Perth
 2026-12-16T11:38:02Z,BD,9,sam konstas,200,2026-12-16T09:50:00Z,Cricbuzz,"SYT vs ADS, 3rd Match, Big Bash League 2026-27 - Commentary"
 2026-12-16T11:38:02Z,BD,10,mark chapman,200,2026-12-16T09:50:00Z,cricket.com.au,Strikers hunt top prize as 'brilliant' Stokes headlines BBL|16 recruits
+2026-12-16T12:37:47Z,US,1,tesla autopilot,100,2026-12-16T12:20:00Z,BBC,Tesla's self-driving system approved for whole of EU
+2026-12-16T12:37:47Z,US,2,weather miami,200,2026-12-16T12:10:00Z,WPBF,Rain lingers into early Wednesday before turning much cooler
+2026-12-16T12:37:47Z,US,3,weather this week,100,2026-12-16T12:10:00Z,ESPN,"NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing"
+2026-12-16T12:37:47Z,US,4,new covid variant symptoms,500,2026-12-16T12:10:00Z,The Independent,A new Covid variant is spreading. Here’s what we know about ‘perijove’
+2026-12-16T12:37:47Z,US,5,who won love island australia season 8,200,2026-12-16T12:00:00Z,Nine.com.au,Love Island Australia Finale LIVE: Every dramatic moment before the 2026 winners are crowned
+2026-12-16T12:37:47Z,US,6,live cricket,100,2026-12-16T12:00:00Z,Cricbuzz,"Cricket match player highlights | GUJ vs SAUR, Group B, Vijay Hazare Trophy Elite 2026-27"
+2026-12-16T12:37:47Z,US,7,weather,100000,2026-12-16T11:50:00Z,WCAX,Town-by-town snowfall forecast for Vermont and the North Country Wednesday
+2026-12-16T12:37:47Z,US,8,clima,20000,2026-12-16T11:50:00Z,Minuto30,Clima en Medellín este martes 15 de diciembre: neblina al amanecer y sol el resto del día
+2026-12-16T12:37:47Z,US,9,boston weather,500,2026-12-16T11:50:00Z,The Boston Globe,Here’s how this incredible December warmth stacks up against past years
+2026-12-16T12:37:47Z,US,10,wcpo,100,2026-12-16T11:50:00Z,WCPO 9 Cincinnati,Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky
+2026-12-16T12:37:47Z,GB,1,what are the symptoms and severity of the new perijove covid variant?,200,2026-12-16T12:20:00Z,The Independent,A new Covid variant is spreading. Here’s what we know about ‘perijove’
+2026-12-16T12:37:47Z,GB,2,st james park,200,2026-12-16T12:10:00Z,Sky Sports,Newcastle United have revealed plans to explore building a new 'world-class' stadium to replace St James' Park
+2026-12-16T12:37:47Z,GB,3,louise haigh,1000,2026-12-16T11:50:00Z,BBC,Louise Haigh about to face Alex Burghart at Deputy Prime Minister's Questions
+2026-12-16T12:37:47Z,GB,4,sky news live,100,2026-12-16T11:30:00Z,Reuters,EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war
+2026-12-16T12:37:47Z,GB,5,grand theft auto vi,10000,2026-12-16T11:20:00Z,GameSpot,The Meteorites In GTA 6 May Hold The Secret To Immortality
+2026-12-16T12:37:47Z,GB,6,icc,500,2026-12-16T11:20:00Z,Cricinfo,"Kohli, Rathnayake and Kusal progress in ODI rankings for batters"
+2026-12-16T12:37:47Z,GB,7,ipswich town f.c.,200,2026-12-16T11:20:00Z,BBC,Ipswich Town: Gary O'Neil's side are in the relegation zone after nine winless games
+2026-12-16T12:37:47Z,GB,8,ofgem rate rise ev drivers,5000,2026-12-16T11:10:00Z,The Telegraph,Families face paying billions for wasted grid upgrades as heat pumps lag
+2026-12-16T12:37:47Z,GB,9,britain inflation rate news,200,2026-12-16T11:10:00Z,BBC,Latest UK inflation figures released
+2026-12-16T12:37:47Z,GB,10,sonny baker,500,2026-12-16T10:50:00Z,The Times of India,"Sonny Baker scripts history, leaves Sam Curran and Ben Stokes behind to become IPL's costliest English pl"
+2026-12-16T12:37:47Z,CA,1,toronto,100,2026-12-16T12:10:00Z,Toronto Star,Cousin recounts fatal shooting of U.S. tourist on Queen Street: ‘He took his last breaths in my hands’
+2026-12-16T12:37:47Z,CA,2,weather montreal,500,2026-12-16T12:00:00Z,CTV News,Montreal to see ‘significant snow accumulations’ later this week
+2026-12-16T12:37:47Z,CA,3,ipl auction 2027 auction,200,2026-12-16T11:50:00Z,Cricinfo,"MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history"
+2026-12-16T12:37:47Z,CA,4,kevin o'leary,10000,2026-12-16T11:40:00Z,Fortune,"Kevin O'Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-square-foot one"
+2026-12-16T12:37:47Z,CA,5,porter airlines,200,2026-12-16T11:40:00Z,CBC,Porter Airlines pilots issue 72-hour strike notice ahead of peak holiday travel season
+2026-12-16T12:37:47Z,CA,6,الطقس,100,2026-12-16T11:40:00Z,ARABNEWS24.CA,الطقس اليوم والليلة وتحذير شديد بشأن البرد
+2026-12-16T12:37:47Z,CA,7,meteo media,100,2026-12-16T11:40:00Z,Radio-Canada,Records de chaleur et pluies importantes en Mauricie
+2026-12-16T12:37:47Z,CA,8,weather,10000,2026-12-16T11:30:00Z,CBC,"Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026"
+2026-12-16T12:37:47Z,CA,9,clima,500,2026-12-16T11:30:00Z,Minuto30,Clima en Medellín para el viernes 11 de diciembre: neblina al amanecer y aguaceros en la tarde
+2026-12-16T12:37:47Z,CA,10,tiempo,200,2026-12-16T11:30:00Z,20 Minutos,"La previsión de la Aemet para Navidad: lluvias y nevadas antes de Nochebuena, que registrará hasta 20ºC en el Mediterráneo"
+2026-12-16T12:37:47Z,AU,1,secret wars movie,100,2026-12-16T11:50:00Z,Variety,Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027
+2026-12-16T12:37:47Z,AU,2,grand theft auto vi,1000,2026-12-16T11:40:00Z,NoobFeed,Grand Theft Auto 6 Guide | How to Complete AudaCity Stunts Optional Mission
+2026-12-16T12:37:47Z,AU,3,christmas day weather forecast,2000,2026-12-16T11:40:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Christmas Day weather forecast for each Australian city
+2026-12-16T12:37:47Z,AU,4,doomsday cast,200,2026-12-16T11:20:00Z,Bustle,The ‘Doomsday’ Cast Has Been Secretly Method Dressing & You Didn’t Even Know
+2026-12-16T12:37:47Z,AU,5,britney spears,100,2026-12-16T11:20:00Z,News.com.au,JT breaks silence on bombshell Britney claim
+2026-12-16T12:37:47Z,AU,6,nbl,2000,2026-12-16T11:10:00Z,NBL Australia,"NBL Now: Sixers' shake-up, player power & big-time battles"
+2026-12-16T12:37:47Z,AU,7,sonny baker,500,2026-12-16T10:40:00Z,IPL,What a welcome to TATA IPL! Sonny Baker lands INR 24 CR bid with DC
+2026-12-16T12:37:47Z,AU,8,how many post credit scenes in doomsday,200,2026-12-16T10:30:00Z,IMDb,Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide
+2026-12-16T12:37:47Z,AU,9,doomsday post credit scene,2000,2026-12-16T10:20:00Z,CULTR,Avengers: Doomsday Ending and Post-Credits Scene Explained
+2026-12-16T12:37:47Z,AU,10,cricbuzz,500,2026-12-16T10:20:00Z,BCCI,Team India Head Coach Amol Muzumdar Previews the SA v IND ODIs
+2026-12-16T12:37:47Z,DE,1,ndr mecklenburg-vorpommern,200,2026-12-16T12:20:00Z,NDR.de,Motocrosser zerstören Weizenacker bei Staven
+2026-12-16T12:37:47Z,DE,2,oliver baumann,100,2026-12-16T12:20:00Z,T-Online,"Baumann über Nagelsmanns Neuer-Entscheidung: ""Ich wusste zu dem Zeitpunkt von nichts"""
+2026-12-16T12:37:47Z,DE,3,jörg pilawa,1000,2026-12-16T12:10:00Z,Joyn,"""Das 1% Quiz""-Moderator Jörg Pilawa ist vierfacher Vater: Die Mütter seiner Kinder im Überblick"
+2026-12-16T12:37:47Z,DE,4,sinisa mihajlovic,200,2026-12-16T12:10:00Z,Adnkronos,"""Sceglierei sempre di essere tua figlia"": la commovente lettera di Virigina Mihajlovic a quattro anni dalla morte del papà Sinisa"
+2026-12-16T12:37:47Z,DE,5,adrian sutil,200,2026-12-16T12:10:00Z,SZ.de,Schwerer Betrug mit Luxusautos: Ex-Formel-1-Fahrer Sutil vor Gericht - Panorama - SZ.de
+2026-12-16T12:37:47Z,DE,6,sven-sören christophersen,200,2026-12-16T12:10:00Z,T-Online,Not-OP bei ZDF-Experte: Ex-Handball-Nationalspieler bangt um Augenlicht
+2026-12-16T12:37:47Z,DE,7,ameisen,100,2026-12-16T12:10:00Z,Spiegel,Flughafen in São Paulo: Deutscher wollte mit 949 Ameisennestern im Gepäck nach Hause fliegen
+2026-12-16T12:37:47Z,DE,8,pirna,100,2026-12-16T12:10:00Z,Sächsische Zeitung,"Pirna kauft neue Kehrmaschinen, erster Großeinsatz zu Neujahr"
+2026-12-16T12:37:47Z,DE,9,unfruchtbarkeit,200,2026-12-16T12:00:00Z,FAZ,Wie Spermien-Qualität und Lebenserwartung zusammenhängen: Ist Unfruchtbarkeit ein Frühwarnsignal für Männer?
+2026-12-16T12:37:47Z,DE,10,sebastian bialecki,100,2026-12-16T12:00:00Z,懂球帝,Białecki and Herberg open Polish campaign at World Darts Championship
+2026-12-16T12:37:47Z,FR,1,cachou,500,2026-12-16T12:20:00Z,franceinfo,"Les lignes de production ""sont en train d'être remontées près de Béziers"", annonce le repreneur de la marque Cachou Lajaunie"
+2026-12-16T12:37:47Z,FR,2,essilorluxottica,100,2026-12-16T12:20:00Z,Boursorama,L'Oréal et EssilorLuxottica se rapprochent d'un accord sur Armani
+2026-12-16T12:37:47Z,FR,3,la france a un incroyable talent demi-finale,100,2026-12-16T12:20:00Z,M6+,La France a un incroyable talent : Épisode 10 - 3e quart de finale - Partie 2 09-12-2026
+2026-12-16T12:37:47Z,FR,4,économie,500,2026-12-16T12:10:00Z,L'Express,"Pourquoi l’IA donne de l’espoir pour la croissance française, par l’économiste Antoine Levy"
+2026-12-16T12:37:47Z,FR,5,youssef hajdi,200,2026-12-16T12:10:00Z,20 Minutes,En images. Le casting de la saison 16 de « Danse avec les stars » se dévoil…
+2026-12-16T12:37:47Z,FR,6,pierre ekwah,100,2026-12-16T12:10:00Z,Poteaux Carrés,Nos prêtés ne sont pas prêts (7) !
+2026-12-16T12:37:47Z,FR,7,courant-jet,10000,2026-12-16T12:00:00Z,La Chaîne Météo,Un courant-jet à 300 km/h : vers une tempête en France ce week-end ?
+2026-12-16T12:37:47Z,FR,8,fff,2000,2026-12-16T12:00:00Z,L'Équipe,Un duo qui « ne s'aime pas » : quel bilan pour Clément Turpin et Aurélien Drouet lors de leurs sept matches arbitrés ensemble ?
+2026-12-16T12:37:47Z,FR,9,ici,2000,2026-12-16T12:00:00Z,Le Figaro,«Les casseurs rêvent de rejouer le chaos du 17 octobre» : les forces de l’ordre sur le qui-vive à l’approche d’un week-end à hauts risques
+2026-12-16T12:37:47Z,FR,10,etang de thau,200,2026-12-16T12:00:00Z,Orange Actualités,"Étang de Thau : la préfecture maintient l'interdiction de pêche et de vente de coquillages, les conchyliculteurs en colère"
+2026-12-16T12:37:47Z,IT,1,omar favaro,200,2026-12-16T12:20:00Z,La Stampa,Minacciò la ex: “Finisci su una sedia a rotelle”. I pm: “Condannate Omar Favaro a 7 anni”
+2026-12-16T12:37:47Z,IT,2,fuochi d'artificio,100,2026-12-16T12:20:00Z,Polizia,"Botti illegali: sequestrati 1.850 chili di materiale esplodente, denunciate 8 persone"
+2026-12-16T12:37:47Z,IT,3,claudio ranieri,500,2026-12-16T12:10:00Z,Il Fatto Quotidiano,"Napoli, l'ultima idea di De Laurentiis è Claudio Ranieri: primi contatti. Il possibile ruolo e la situazione Allegri"
+2026-12-16T12:37:47Z,IT,4,antonio conte,200,2026-12-16T12:10:00Z,Virgilio,"Conte, nuovo messaggio d’amore alla Juve: “Mi ha cambiato la vita”. Ma Elkann pensa a Pioli per il post Spalletti"
+2026-12-16T12:37:47Z,IT,5,jorge mendes,100,2026-12-16T12:10:00Z,A Bola,"Jorge Mendes: «Rodrigo Mora é puro talento, pode tornar-se num fenómeno»"
+2026-12-16T12:37:47Z,IT,6,harry & meghan,1000,2026-12-16T12:00:00Z,BBC,Harry and Meghan share Christmas card with Archie and Lilibet at their home
+2026-12-16T12:37:47Z,IT,7,ozzano monferrato,2000,2026-12-16T11:50:00Z,ANSA,"Travolto da materiale in casa, muore un bimbo di 8 anni"
+2026-12-16T12:37:47Z,IT,8,gleison bremer,500,2026-12-16T11:50:00Z,ANSA,"Serie A, Bremer: 'Difficile trovare le parole, ma lotterò ancora per la Juve'"
+2026-12-16T12:37:47Z,IT,9,lorenzo bonicelli,200,2026-12-16T11:50:00Z,Corriere Milano,Il ginnasta Lorenzo Bonicelli lascia l'ospedale dopo 510 giorni dall'incidente con gli anelli. «Ora sono pronto a ripartire»
+2026-12-16T12:37:47Z,IT,10,patricio gabarrón,100,2026-12-16T11:50:00Z,La Gazzetta dello Sport,"Patric: ""Lazio mia, ho dovuto lasciarti. Il 2020 un incubo tra il Covid e la depressione nascosta a tutti"""
+2026-12-16T12:37:47Z,ES,1,mackenzie scott,200,2026-12-16T12:20:00Z,The New York Times,MacKenzie Scott Gives Record $1 Billion to Feeding America
+2026-12-16T12:37:47Z,ES,2,josé félix tezanos,200,2026-12-16T12:20:00Z,La Razón,Un juzgado abre diligencias contra Tezanos tras una denuncia por irregularidades en el CIS
+2026-12-16T12:37:47Z,ES,3,empleado,200,2026-12-16T12:20:00Z,Idealista,Declarado improcedente el despido de un empleado que teletrabajó durante años y al que se le obligó a volver a la oficina
+2026-12-16T12:37:47Z,ES,4,salomé pradas,200,2026-12-16T12:10:00Z,EL PAÍS,La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsejera Pradas
+2026-12-16T12:37:47Z,ES,5,granca live fest 2027,500,2026-12-16T12:00:00Z,Canarias7,"El Granca Live Fest 2027 anuncia su cartel con Pitbull, Morat, Bad Gyal y Luis Fonsi"
+2026-12-16T12:37:47Z,ES,6,david uclés,500,2026-12-16T11:50:00Z,elDiario.es,"David Uclés denuncia amenazas de muerte: ""No tengo nada de miedo a defender los valores democráticos"""
+2026-12-16T12:37:47Z,ES,7,playstation 5,500,2026-12-16T11:40:00Z,IGN España,PlayStation 5 se actualiza a una nueva versión: estas son las novedades
+2026-12-16T12:37:47Z,ES,8,villamanín,200,2026-12-16T11:40:00Z,La Vanguardia,"‘El Gordo de Villamanín’, cuando lo peor que te puede pasar es que te toque la lotería"
+2026-12-16T12:37:47Z,ES,9,diario sur,200,2026-12-16T11:40:00Z,Diario Sur,Los tribunales tumban la Torre del Puerto de Málaga
+2026-12-16T12:37:47Z,ES,10,santillana del mar,200,2026-12-16T11:30:00Z,El Mundo,La administración de Santillana del Mar (Cantabria) vende por error 203 décimos de lotería de Navidad que una asociación ha distribuido en papeletas
+2026-12-16T12:37:47Z,NL,1,kerstkaart meghan harry,200,2026-12-16T12:20:00Z,NU,Achterklapupdates | Harry en Meghan delen kerstkaart met nieuwe foto
+2026-12-16T12:37:47Z,NL,2,boeing,100,2026-12-16T12:20:00Z,Boeing,Boeing delivers first 737-7 to airline
+2026-12-16T12:37:47Z,NL,3,skiën,500,2026-12-16T12:10:00Z,SoesterCourant.nl,Jeugd kan komen skiën in De Basis in Soesterberg
+2026-12-16T12:37:47Z,NL,4,oekraïne oorlog,1000,2026-12-16T12:10:00Z,NU,Trump tot onvrede van bondgenoten ook na G20 stevig in kamp-Poetin
+2026-12-16T12:37:47Z,NL,5,taiwan,200,2026-12-16T12:10:00Z,Bloomberg.com,Taiwan Stocks Bounce Back on Suspected Buying by Government Fund
+2026-12-16T12:37:47Z,NL,6,inez weski,100,2026-12-16T12:10:00Z,Het Advocatenblad,Dekenbezwaar tegen Weski niet-ontvankelijk
+2026-12-16T12:37:47Z,NL,7,martien meiland,500,2026-12-16T12:00:00Z,De Telegraaf,Film Chateau Moordland hemeltergend slecht: Martien Meiland overduidelijk niet voor acteur in de wieg gelegd
+2026-12-16T12:37:47Z,NL,8,gastón ávila,100,2026-12-16T12:00:00Z,FCUpdate.nl,'Ajax zet in op vertrek Gastón Ávila en nadert overeenkomst over transfer'
+2026-12-16T12:37:47Z,NL,9,maarten van rossem,1000,2026-12-16T11:50:00Z,AD.nl,Doodsbedreigingen voor Maarten van Rossem na uitspraken over Thierry Baudet
+2026-12-16T12:37:47Z,NL,10,steven berghuis,200,2026-12-16T11:50:00Z,AD.nl,Goed nieuws voor Ajax: viertal keert terug voor beslissend duel in Europa
+2026-12-16T12:37:47Z,BR,1,embraer,100,2026-12-16T12:20:00Z,Valor Econômico,Embraer entrega 1º C-390 Millennium à Coreia do Sul dentro do prazo
+2026-12-16T12:37:47Z,BR,2,situação de inundação próxima ao rio uruguai,500,2026-12-16T11:50:00Z,,
+2026-12-16T12:37:47Z,BR,3,bia haddad,100,2026-12-16T11:50:00Z,ge,"Bia Haddad anuncia Larri Passos, ex-técnico de Guga Kuerten, como novo treinador para 2027"
+2026-12-16T12:37:47Z,BR,4,deslizamento de terra,500,2026-12-16T11:40:00Z,G1,Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná
+2026-12-16T12:37:47Z,BR,5,unisa,100,2026-12-16T11:40:00Z,Portal ABC do ABC,Cursos gratuitos da Unisa abrem inscrições nesta terça
+2026-12-16T12:37:47Z,BR,6,rafael nadal,200,2026-12-16T11:30:00Z,Terra,"Rafael Nadal, de 40 anos: 'Não tenho interesse em que meus filhos saibam quem era o pai deles por ele ter jogado tênis. Quero ser um pai normal, comum'"
+2026-12-16T12:37:47Z,BR,7,presidente do supremo tribunal federal do brasil,2000,2026-12-16T11:30:00Z,,
+2026-12-16T12:37:47Z,BR,8,edital trt mt,1000,2026-12-16T11:20:00Z,Qconcursos Folha Dirigida,Concurso TRT MT publica edital com salários de até R$16 mil
+2026-12-16T12:37:47Z,BR,9,kashima antlers,100,2026-12-16T11:20:00Z,懂球帝,Cerezo Osaka x Machida Zelvia (1-2): Machida Zelvia vira o jogo
+2026-12-16T12:37:47Z,BR,10,portland trail blazers x denver nuggets,500,2026-12-16T10:50:00Z,Rádio Itatiaia,Portland Trail Blazers x Denver Nuggets: horário e onde assistir ao vivo pela NBA
+2026-12-16T12:37:47Z,MX,1,infobae,100,2026-12-16T12:30:00Z,Yahoo,Sudamérica podría tener hasta ocho selecciones en el Mundial 2030
+2026-12-16T12:37:47Z,MX,2,clima monclova,200,2026-12-16T12:10:00Z,eltiempomx.com,Clima en Coahuila: pronostican cielo soleado y temperaturas de hasta 16 °C
+2026-12-16T12:37:47Z,MX,3,pronostico del tiempo,200,2026-12-16T12:00:00Z,Milenio,Clima en Guadalajara hoy: pronóstico del tiempo para este miércoles 16 de diciembre
+2026-12-16T12:37:47Z,MX,4,temperatura,200,2026-12-16T12:00:00Z,El Dictamen,Dos frentes fríos consecutivos azotarán a Veracruz esta semana
+2026-12-16T12:37:47Z,MX,5,météo,100,2026-12-16T12:00:00Z,20 Minutes,Prévisions météo du mercredi 16 décembre 2026 à Lyon
+2026-12-16T12:37:47Z,MX,6,clima monterrey,1000,2026-12-16T11:50:00Z,El Informador,Clima en Monterrey hoy: el pronóstico para el martes 15 de diciembre de 2026
+2026-12-16T12:37:47Z,MX,7,clima durango,100,2026-12-16T11:50:00Z,MILENIO,¿Cómo afectará el nuevo frente frío 12? AQUÍ el clima para este domingo en Coahuila y Durango
+2026-12-16T12:37:47Z,MX,8,temperatura gomez palacio,100,2026-12-16T11:50:00Z,El Siglo de Torreón,Bajas temperaturas llevan a ocho personas al albergue en Gómez Palacio
+2026-12-16T12:37:47Z,MX,9,tiempo de hoy,200,2026-12-16T11:50:00Z,La Opinión,Pronóstico del tiempo en Dallas para este miércoles 16 de diciembre
+2026-12-16T12:37:47Z,MX,10,clima merida,100,2026-12-16T11:50:00Z,Quadratín México,Lluvia desvía 10 vuelos de Cancún
+2026-12-16T12:37:47Z,IN,1,microsoft,1000,2026-12-16T12:20:00Z,Investor's Business Daily,Microsoft Stock Called Oversold After Service Outages
+2026-12-16T12:37:47Z,IN,2,सांसद,200,2026-12-16T12:20:00Z,,
+2026-12-16T12:37:47Z,IN,3,స్టాక్ మార్కెట్,200,2026-12-16T12:20:00Z,Eenadu,Stock market: సెన్సెక్స్‌ 923 పాయింట్లు పతనం.. కారణాలు ఇవే
+2026-12-16T12:37:47Z,IN,4,રોહિત શર્મા,1000,2026-12-16T12:20:00Z,Divya Bhaskar,"ટીમ ઈન્ડિયા બેટિંગ કરશે, શ્રીલંકાએ ટૉસ જીતીને બોલિંગ લીધી: સિરાજને પ્લેઇંગ-11માં તક, સુંદર પણ ટીમમાં સામેલ"
+2026-12-16T12:37:47Z,IN,5,आंधी,200,2026-12-16T12:20:00Z,Dainik Bhaskar,घरों की छतों के ऊपर से गुजर रहे तार: ग्रामीणों ने विभाग से तार हटाने या व्यवस्थित करने की मांग की
+2026-12-16T12:37:47Z,IN,6,jammu and kashmir,500,2026-12-16T12:20:00Z,Rediff.com,Will J&K Get Its First Hindu Chief Minister?
+2026-12-16T12:37:47Z,IN,7,ravindra jadeja,5000,2026-12-16T12:10:00Z,Cricbuzz,"India vs Sri Lanka: On IPL Auction day, India have a series to save in Bengaluru"
+2026-12-16T12:37:47Z,IN,8,केएल राहुल,500,2026-12-16T12:10:00Z,AajTak,"केएल राहुल बने दिल्ली कैपिटल्स के नए कप्तान, अक्षर पटेल की जगह संभालेंगे कमान"
+2026-12-16T12:37:47Z,IN,9,ரோகித் சர்மா,200,2026-12-16T12:10:00Z,myKhel tamil,IND vs SL: ரோகித் சர்மா உலக சாதனை.. சர்வதேச கிரிக்கெட்டில் யாரும் செய்யாத ரெக்கார்ட்
+2026-12-16T12:37:47Z,IN,10,ipl 2027 start date,200,2026-12-16T12:10:00Z,Cricbuzz,IPL 2027 to begin on March 27
+2026-12-16T12:37:47Z,JP,1,ナンバーズ4 速報,200,2026-12-16T12:20:00Z,福井新聞社,"第7137回ナンバーズ3,4の当選番号速報 12月16日の抽選結果"
+2026-12-16T12:37:47Z,JP,2,ラヴィット,200,2026-12-16T12:20:00Z,Yahoo!ニュース,明日のラヴィット！＞12月17日のスタジオゲスト＆番組内容が公開（MANTANWEB）
+2026-12-16T12:37:47Z,JP,3,長崎ヴェルカ,200,2026-12-16T12:20:00Z,Yahoo!ニュース,長崎ヴェルカが５連勝、滋賀との２戦目は第１Ｑから流れつかむ…ジャレル・ブラントリー選手が後半１４得点（読売新聞オンライン）
+2026-12-16T12:37:47Z,JP,4,大村グランプリ,200,2026-12-16T12:20:00Z,Yahoo!ニュース,【グランプリ】2026年艇界の顔・峰竜太「3億円のためだけに今節は走ります！」ただひとり希代の強者に与えられた記録更新への挑戦権 （中日スポーツ）
+2026-12-16T12:37:47Z,JP,5,上田と女が吠える夜,500,2026-12-16T12:10:00Z,,
+2026-12-16T12:37:47Z,JP,6,浅田舞,5000,2026-12-16T12:00:00Z,Yahoo!ニュース,鈴木明子、交際3か月で焦って結婚も…「分からないことが多すぎた」と離婚 元カレの放った“嫌み”にスタジオ驚愕（ENCOUNT）
+2026-12-16T12:37:47Z,JP,7,劇場 版 薬屋 の ひとりごと 亡 妃 の 秘宝,500,2026-12-16T12:00:00Z,Yahoo!ニュース,米津玄師 多忙を極める中でも引き受けたかった仕事「関わらせてもらえるのであれば願ってもないこと」（スポニチアネックス）
+2026-12-16T12:37:47Z,JP,8,飯田信用金庫,200,2026-12-16T12:00:00Z,Yahoo!ニュース,20代男性職員、複数顧客の定期積立の掛け金・16万5000円を着服「自らの生活費や借金返済に使っていた…」長野・飯田信用金庫、11月に問題発覚、すでに職員を懲戒解雇（ＳＢＣ信越放送）
+2026-12-16T12:37:47Z,JP,9,トヨタ ランドクルーザー 250,100,2026-12-16T12:00:00Z,ベストカーWeb,【ガチでトヨタがパジェロを潰しに来た?】わずか4万6200円差! ランクル250VXと新型パジェロGSR、約680万円で買うならどっち？
+2026-12-16T12:37:47Z,JP,10,ガンバ大阪 試合,100,2026-12-16T12:00:00Z,Yahoo!ニュース,【G大阪】ニューヒーロー誕生！19歳・當野泰生が初スタメン・初アシストで降格圏脱出…加地亮が絶賛した「度胸」と「遊び心」【KICK OFF!KANSAI】
+2026-12-16T12:37:47Z,BD,1,adelaide strikers vs sydney thunder standings,2000,2026-12-16T12:30:00Z,cricket.com.au,"Warner, Bancroft blast half-tons in loss to red-hot Strikers"
+2026-12-16T12:37:47Z,BD,2,বম,500,2026-12-16T12:30:00Z,bdnews24.com,কেএনএফের ব্যাংক ডাকাতি: জামিনে মুক্তি পেলেন ৩ জন
+2026-12-16T12:37:47Z,BD,3,nahid rana ipl,200,2026-12-16T12:20:00Z,NDTV Sports,"IPL 2027 Auction LIVE Updates: Nahid Rana Becomes Most Expensive Bangladesh Player In IPL, Teams Spend Over Rs 200 Crore"
+2026-12-16T12:37:47Z,BD,4,জেলা প্রশাসক,200,2026-12-16T12:10:00Z,কালের কণ্ঠ,ষড়যন্ত্রকারীদের দাঁতভাঙা জবাব দেওয়া হবে : স্বরাষ্ট্রমন্ত্রী
+2026-12-16T12:37:47Z,BD,5,tarique rahman,2000,2026-12-16T12:10:00Z,The Daily Star,"PM Tarique, Opposition Leader Shafiqur exchange greetings at National Martyrs’ Memorial"
+2026-12-16T12:37:47Z,BD,6,জাহ্নবী কাপুর,100,2026-12-16T11:50:00Z,Anandabazar Patrika,"‘ওর এই লড়াইটা আমি দেখেছি’, নতুন সফর শুরু জাহ্নবীর! প্রেমিকাকে প্রকাশ্যে কী কী বললেন শিখর?"
+2026-12-16T12:37:47Z,BD,7,redmi note 18 pro max,200,2026-12-16T11:40:00Z,GSMArena.com,"Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news"
+2026-12-16T12:37:47Z,BD,8,kl rahul,200,2026-12-16T11:40:00Z,The Times of India,"250 international matches! KL Rahul joins Virat Kohli, Rohit Sharma in elite list of Indian greats"
+2026-12-16T12:37:47Z,BD,9,17,100,2026-12-16T11:40:00Z,Prep Baseball,Most Viewed Profiles (2026): #17 Dominic Pellegrin
+2026-12-16T12:37:47Z,BD,10,ইন্ডিয়ান প্রিমিয়ার লিগ,200,2026-12-16T11:30:00Z,bdnews24.com,"আইপিএল নিলামে থাকবে না বাংলাদেশের কেউ, ভালো লাগেনি তামিমের"
