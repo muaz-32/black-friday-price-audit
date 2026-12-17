@@ -841,3 +841,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-17T05:37:52Z,BD,8,jersey vs canada,500,2026-12-17T03:50:00Z,ICC,ICC Cricket World Cup Qualifier Play-off 2026: Day 9 wrap
 2026-12-17T05:37:52Z,BD,9,মামলা,100,2026-12-17T03:50:00Z,Banglanews24,ডিএমপির অভিযানে ২৪ ঘণ্টায় গ্রেপ্তার ৪২৭
 2026-12-17T05:37:52Z,BD,10,gemini titanium,500,2026-12-17T03:10:00Z,blog.google,Advancing frontier cyber defense with Gemini Titanium
+2026-12-17T06:37:45Z,US,1,spacex launch,500,2026-12-17T06:20:00Z,Spaceflight Now,Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force
+2026-12-17T06:37:45Z,US,2,covid test,200,2026-12-17T06:20:00Z,The New York Times,"Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?"
+2026-12-17T06:37:45Z,US,3,xqc,200,2026-12-17T06:20:00Z,X,xQc Dons Motion Capture Suit for AI Ping Pong Game
+2026-12-17T06:37:45Z,US,4,sara duterte impeachment update,200,2026-12-17T06:10:00Z,BBC,Sara Duterte impeachment vote: Will she survive?
+2026-12-17T06:37:45Z,US,5,insurance,2000,2026-12-17T06:00:00Z,WSJ,Exclusive | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe
+2026-12-17T06:37:45Z,US,6,mitch marner,200,2026-12-17T06:00:00Z,Heavy.com,"Maple Leafs Doomed To Repeat ""Unrecoverable Move""?"
+2026-12-17T06:37:45Z,US,7,jonah hill,200,2026-12-17T06:00:00Z,Yahoo,Fans Concerned About Jonah Hill's Health After Recent Photo Shows Dramatic Transformation
+2026-12-17T06:37:45Z,US,8,portos,200,2026-12-17T06:00:00Z,Corpo de Bombeiros do Paraná,4º Workshop de Prevenção e Salvamento Aquático (Operação Verão 2026/2027)
+2026-12-17T06:37:45Z,US,9,sentry,100,2026-12-17T06:00:00Z,AIPT,‘The Sentry: Lost in the Void’ is visually and emotionally stirring
+2026-12-17T06:37:45Z,US,10,andrew garfield,500,2026-12-17T05:50:00Z,People.com,Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder
+2026-12-17T06:37:45Z,GB,1,met office weather,100,2026-12-17T06:20:00Z,BBC,"UK to have warmest year ever in 2026, Met Office says"
+2026-12-17T06:37:45Z,GB,2,the hunger games,100,2026-12-17T06:00:00Z,Collider,Blockbuster Hunger Games Sequel Racks Up 354 Million Minutes on Streaming
+2026-12-17T06:37:45Z,GB,3,sky news uk,100,2026-12-17T05:50:00Z,BBC,Free bus travel for 16 and 17-year-olds in England and cheaper long-distance trains in PM's 10-year plan
+2026-12-17T06:37:45Z,GB,4,bbc cricket,200,2026-12-17T05:20:00Z,BBC,Afghanistan Premier League: Afghan players could be barred from English competitions
+2026-12-17T06:37:45Z,GB,5,energy,200,2026-12-17T05:10:00Z,Sky News,"Half of UK homes to spend 10% of income on energy next year, analysis suggests"
+2026-12-17T06:37:45Z,GB,6,cnn,200,2026-12-17T05:10:00Z,CNN,Trump’s angry comments about corruption betray a major GOP problem
+2026-12-17T06:37:45Z,GB,7,mason greenwood,100,2026-12-17T04:50:00Z,Goal.com,'He didn’t give a damn!' - Medhi Benatia slams 'humanly' lacking Mason Greenwood in scathing Marseille rant
+2026-12-17T06:37:45Z,GB,8,claude ai,100,2026-12-17T04:40:00Z,Digital Trends,Claude secretly overruled a human and Anthropic’s safety systems never noticed
+2026-12-17T06:37:45Z,GB,9,trump,200,2026-12-17T04:00:00Z,The Guardian,Trump vetoes law requiring release of more Epstein files minutes before deadline
+2026-12-17T06:37:45Z,GB,10,bulls vs jazz,100,2026-12-17T03:20:00Z,NBC Sports,Tre Jones gets 11 assists in 17 minutes in win
+2026-12-17T06:37:45Z,CA,1,fox news,100,2026-12-17T06:30:00Z,Fox News,US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'
+2026-12-17T06:37:45Z,CA,2,mitch marner,100,2026-12-17T06:00:00Z,NewsBreak: Local News & Alerts,"Podcaster Exposes Alleged Toronto Human Trafficking Bust With NBA & NHL Players Involved, Names 2 Big-Time Superstars That Have Everyone In Shock [VIDEO]"
+2026-12-17T06:37:45Z,CA,3,sara duterte impeachment update,200,2026-12-17T05:30:00Z,BBC,Sara Duterte impeachment vote: Will she survive?
+2026-12-17T06:37:45Z,CA,4,vanessa kirby,200,2026-12-17T05:20:00Z,GamesRadar+,Avengers: Doomsday's final scene dropped a major character change you may have missed
+2026-12-17T06:37:45Z,CA,5,trump veto,2000,2026-12-17T05:10:00Z,CNN,Trump vetoes new Epstein files bill ahead of midnight deadline
+2026-12-17T06:37:45Z,CA,6,trey lyles,200,2026-12-17T05:10:00Z,NBC Sports,Trey Lyles drops season-high 21 points vs. Lakers
+2026-12-17T06:37:45Z,CA,7,kirill kudryavtsev,100,2026-12-17T05:00:00Z,Sportsnet.ca,"Once overlooked on draft day, Canucks' Kudryavtsev showing he belongs"
+2026-12-17T06:37:45Z,CA,8,survivor 52,100,2026-12-17T04:50:00Z,Entertainment Weekly,‘Survivor 52’ trailer reveals contestants and clues for next season
+2026-12-17T06:37:45Z,CA,9,nicolas roy,1000,2026-12-17T04:40:00Z,TSN,Islanders G Varlamov ejected after slashing Avs’ Kadri
+2026-12-17T06:37:45Z,CA,10,nba trades,200,2026-12-17T04:30:00Z,NBA.com,USA vs. World Returns for 2027 All-Star
+2026-12-17T06:37:45Z,AU,1,rachin ravindra,500,2026-12-17T06:00:00Z,IPL,From INR 75L to 7.2 Crore: James Coles is a Royal
+2026-12-17T06:37:45Z,AU,2,daryl mitchell,200,2026-12-17T06:00:00Z,Cricinfo,"Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer"
+2026-12-17T06:37:45Z,AU,3,townsville airport,100,2026-12-17T05:50:00Z,SMH.com.au,Delivery vehicle nearly struck by landing Jetstar plane
+2026-12-17T06:37:45Z,AU,4,amp economist australia unemployment warning,100,2026-12-17T05:50:00Z,AFR,Australia may be on cusp of recession as ‘horrific’ growth data emerges
+2026-12-17T06:37:45Z,AU,5,michael clarke,5000,2026-12-17T05:40:00Z,SMH.com.au,‘Cannot get my head around that’: MacGill stunned by 19-year drought Swepson is set to end
+2026-12-17T06:37:45Z,AU,6,charles iii,200,2026-12-17T05:40:00Z,News24,Why Harry and Meghan were spotted 2km from King’s pre-Christmas lunch after snub
+2026-12-17T06:37:45Z,AU,7,trump veto,200,2026-12-17T05:30:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Breaking: Trump vetoes legislation requiring release of Epstein files
+2026-12-17T06:37:45Z,AU,8,trey lyles,100,2026-12-17T05:30:00Z,ESPN,Trey Lyles makes a big block at the rim
+2026-12-17T06:37:45Z,AU,9,arrest,1000,2026-12-17T05:20:00Z,ABC News & Headlines – Australian Broadcasting Corporation,"Boy, 17, arrested in counterterrorism operation in Tasmania"
+2026-12-17T06:37:45Z,AU,10,takata,2000,2026-12-17T05:20:00Z,PerthNow,"‘RISK OF DEATH’: Car giant recalls more than 90,000 Aussie cars"
+2026-12-17T06:37:45Z,DE,1,sacha boey,100,2026-12-17T06:20:00Z,n-tv.de,Boey wechselt die Berateragentur – und bald auch den Klub?
+2026-12-17T06:37:45Z,DE,2,amed sportif faaliyetler,100,2026-12-17T06:20:00Z,NTVSpor,"Seyirci ortalaması en yüksek takımlar! Bursaspor ve Amedspor da listede, 'Dört büyükler' kaçıncı?"
+2026-12-17T06:37:45Z,DE,3,maxton hall -- die welt zwischen uns,100,2026-12-17T06:20:00Z,WELT,"„Als müsste ich mein Gehirn ausschalten, um die Sendung genießen zu können“"
+2026-12-17T06:37:45Z,DE,4,thunder – kings,100,2026-12-17T06:20:00Z,NBA.com,The Oklahoma City Thunder dominated the paint to secure victory.
+2026-12-17T06:37:45Z,DE,5,neues banksy-werk,100,2026-12-17T06:10:00Z,DIE ZEIT,Street Art: Banksy bekennt sich zu neuem Wandbild in Wales
+2026-12-17T06:37:45Z,DE,6,dimitri van den bergh,100,2026-12-17T06:10:00Z,HLN,“Het gaat niet best met me”: openhartige Dimitri Van den Bergh stelt dat “een van zijn grootste passies aan diggelen ligt” nu hij niet langer prof is
+2026-12-17T06:37:45Z,DE,7,mikrobiom,100,2026-12-17T06:10:00Z,Spektrum der Wissenschaft,Darm-Hirn-Achse: Wie Darmbakterien auf das Gehirn wirken
+2026-12-17T06:37:45Z,DE,8,ezb zinsentscheid,100,2026-12-17T06:10:00Z,n-tv.de,07:11 Warum 2027 ein gutes Jahr für Aktien werden dürfte
+2026-12-17T06:37:45Z,DE,9,golden knights – sharks,100,2026-12-17T06:10:00Z,San Jose Hockey Now,Sharks Win! History-Making 4-3 Shootout Victory
+2026-12-17T06:37:45Z,DE,10,clemens fritz,100,2026-12-17T06:10:00Z,Transfermarkt,Agu-Deal bei Werder Bremen auf Eis – Muss „auf ein gutes Fitnesslevel“ kommen
+2026-12-17T06:37:45Z,FR,1,derlon andre,100,2026-12-17T06:20:00Z,La Voix du Nord,Le dernier horloger de Bruay-la-Buissière liquide ses montres vintage à moitié prix avant sa retraite
+2026-12-17T06:37:45Z,FR,2,maroc,200,2026-12-17T06:20:00Z,BFM,"Pour la première fois de son histoire, le Maroc va ouvrir une ambassade en Israël: un rapprochement orchestré par Mohammed VI mais qui ne plaît pas beaucoup à sa population"
+2026-12-17T06:37:45Z,FR,3,ios,100,2026-12-17T06:10:00Z,WSJ,Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.
+2026-12-17T06:37:45Z,FR,4,bonifacio,100,2026-12-17T06:10:00Z,Mer et Marine,Dispositif de recherche engagé après la disparition d’un plongeur de la Marine nationale au large de Bonifacio
+2026-12-17T06:37:45Z,FR,5,hava durumu,200,2026-12-17T06:00:00Z,Habertürk,Meteoroloji'den kuvvetli yağış ve rüzgar uyarısı
+2026-12-17T06:37:45Z,FR,6,погода,500,2026-12-17T06:00:00Z,новости Кашарского района,Народные приметы и поверья на 17 декабря 2026 года
+2026-12-17T06:37:45Z,FR,7,alès,100,2026-12-17T06:00:00Z,Le Dauphiné Libéré,Rumilly. Il est l’heure de voter pour la plus belle vitrine de Noël
+2026-12-17T06:37:45Z,FR,8,tadej pogačar,100,2026-12-17T06:00:00Z,ladepeche.fr,"Tadej Pogacar : ""Je n'ai rien contre lui, mais..."" Un ancien coéquipier du Slovène évoque la difficulté de se trouver sur la même épreuve que lui"
+2026-12-17T06:37:45Z,FR,9,marion rousse,100,2026-12-17T06:00:00Z,Purepeople,"""Je veux l'éloigner pour plusieurs raisons"" : Marion Rousse a fait un choix pour préserver Nino, 5 ans, né de son histoire avec Julian Alaphilippe"
+2026-12-17T06:37:45Z,FR,10,meteo nimes,100,2026-12-17T06:00:00Z,Ouest-France,Météo. Quel temps fera-t-il à Nîmes et ses environs le jeudi 17 décembre 2026 ?
+2026-12-17T06:37:45Z,IT,1,l'oroscopo di branko,200,2026-12-17T06:20:00Z,Corriere della Sera,L'oroscopo settimanale a cura di Paolo Fox (14-20 dicembre)
+2026-12-17T06:37:45Z,IT,2,previdenza dedicata forze di polizia ultime notizie,2000,2026-12-17T06:20:00Z,la Repubblica,"Pensioni delle divise, Crosetto accusa i sindacati. Ma ammette: “Risorse del governo insufficienti”"
+2026-12-17T06:37:45Z,IT,3,bulls - jazz,100,2026-12-17T06:20:00Z,Oddschecker,Polymarket Promo Code: Get a $25 Bonus on Utah Jazz at Chicago Bulls
+2026-12-17T06:37:45Z,IT,4,curtea constituțională a româniei,100,2026-12-17T06:20:00Z,Curtea Constituțională a României (CCR),"COMUNICAT DE PRESĂ III, 16 decembrie 2026"
+2026-12-17T06:37:45Z,IT,5,marco antonelli,500,2026-12-17T06:10:00Z,Open,"Il padre di Kimi Antonelli a processo, il vigile investito dopo gli «alt» e il «disguido» prima del Gp di Imola"
+2026-12-17T06:37:45Z,IT,6,rockets - bucks,100,2026-12-17T06:10:00Z,RotoWire,Alperen Sengun News: Available to play
+2026-12-17T06:37:45Z,IT,7,meteo milano,500,2026-12-17T06:00:00Z,Mediaset Infinity,Meteo.it: Tg Meteo Regionale Lombardia Video
+2026-12-17T06:37:45Z,IT,8,pelicans - knicks,100,2026-12-17T06:00:00Z,DAZN,The New York Knicks run into old neighbor in their trip to New Orleans
+2026-12-17T06:37:45Z,IT,9,marvel avengers doomsday,2000,2026-12-17T05:50:00Z,Variety,'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service
+2026-12-17T06:37:45Z,IT,10,raggiro,100,2026-12-17T05:50:00Z,Il Gazzettino,"Truffatore telefona al parroco, ma lui sventa il raggiro. «Ci sono cascato solo una volta»"
+2026-12-17T06:37:45Z,ES,1,iphone,200,2026-12-17T06:20:00Z,WBAL-TV,Some iPhone owners could be owed $95: Time is running out to claim your payout
+2026-12-17T06:37:45Z,ES,2,sam altman,100,2026-12-17T06:20:00Z,People.com,Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive)
+2026-12-17T06:37:45Z,ES,3,eltiempo,100,2026-12-17T06:20:00Z,El Mundo,"""Me dejaron ciego de un ojo y me partieron dos costillas, pero hay cicatrices que duelen más"": las estremecedoras torturas de los presos políticos indultados en Venezuela"
+2026-12-17T06:37:45Z,ES,4,rockets - bucks,100,2026-12-17T06:20:00Z,MARCA,Rockets - Bucks LIVE. NBA latest updates
+2026-12-17T06:37:45Z,ES,5,tiempo pamplona,100,2026-12-17T06:20:00Z,El Confidencial,"Pronóstico de AEMET para Pamplona hoy, jueves 17 de diciembre: ¿qué tiempo hará?"
+2026-12-17T06:37:45Z,ES,6,fiscalía europea,20000,2026-12-17T06:10:00Z,EL PAÍS,La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara
+2026-12-17T06:37:45Z,ES,7,sueños de libertad,200,2026-12-17T06:10:00Z,Antena 3,¡Begoña pilla a Gabriel y Beatriz besándose! Por fin tiene una prueba para inculpar a su marido de adulterio
+2026-12-17T06:37:45Z,ES,8,天气,100,2026-12-17T06:10:00Z,大河财立方,新一轮大暴雪、特大暴雪来袭！多条高速、铁路将受影响
+2026-12-17T06:37:45Z,ES,9,airbnb,100,2026-12-17T06:10:00Z,Chron,Airbnb turns on 'anti-party' tech in Houston ahead of New Year's Eve
+2026-12-17T06:37:45Z,ES,10,batalla campal,200,2026-12-17T06:00:00Z,Diario de Pontevedra,Un entierro en Pontevedra acaba en una batalla campal entre clanes gitanos rivales
+2026-12-17T06:37:45Z,NL,1,cnn,100,2026-12-17T06:10:00Z,CNN,Trump’s angry comments about corruption betray a major GOP problem
+2026-12-17T06:37:45Z,NL,2,vliegdekschip,200,2026-12-17T06:00:00Z,Business AM,Verenigde Staten moderniseren vliegdekschip USS Abraham Lincoln na lange missie om het tot 2039 operationeel te houden
+2026-12-17T06:37:45Z,NL,3,winter vol liefde,200,2026-12-17T06:00:00Z,AD.nl,Dit zijn de B&B-eigenaren van het nieuwe seizoen Winter Vol Liefde
+2026-12-17T06:37:45Z,NL,4,f1 nieuws,2000,2026-12-17T05:50:00Z,RacingNews365,"Lambiase wijst omslagpunt aan: ""Toen heb ik Verstappen flink de les gelezen"""
+2026-12-17T06:37:45Z,NL,5,alexander merkx,100,2026-12-17T05:50:00Z,AD.nl,Brabantse darter krijgt haatreacties van gokkers na vroege exit: ‘30 jaar? Je ziet eruit als 60! Ga een andere sport doen’
+2026-12-17T06:37:45Z,NL,6,utrecht,200,2026-12-17T05:40:00Z,De Telegraaf,Steekincident bij Utrecht Centraal: gewonde zoekt hulp in station
+2026-12-17T06:37:45Z,NL,7,hava durumu,100,2026-12-17T05:30:00Z,Habertürk,Meteoroloji'den kuvvetli yağış ve rüzgar uyarısı
+2026-12-17T06:37:45Z,NL,8,geld,500,2026-12-17T05:20:00Z,AD.nl,"Daniël knipte sterren voor veel geld, nu doet hij gratis daklozen en arme kinderen: ‘Maakt mij niet uit of je vol luizen zit’"
+2026-12-17T06:37:45Z,NL,9,jordi cruijff,500,2026-12-17T05:20:00Z,Voetbalzone,'Jordi Cruijff gaat speler van Ajax met bijna 9 miljoen euro verlies verkopen'
+2026-12-17T06:37:45Z,NL,10,viaduct,1000,2026-12-17T04:40:00Z,AD.nl,Wéér een vrachtauto vast onder het beruchte viaduct
+2026-12-17T06:37:45Z,BR,1,weather tomorrow,100,2026-12-17T05:40:00Z,WIFR,"Loves Park, IDOT prepare plows ahead of first expected snowfall"
+2026-12-17T06:37:45Z,BR,2,fontes,100,2026-12-17T05:10:00Z,O GLOBO,"Em audiência sigilosa, CEO da Nvidia admite ter mantido relações sexuais com mais mulheres estrangeiras"
+2026-12-17T06:37:45Z,BR,3,austin reaves,200,2026-12-17T05:00:00Z,cwibc.co.id,Austin Reaves Emerges as Lakers Star Without Doncic
+2026-12-17T06:37:45Z,BR,4,lamelo ball,200,2026-12-17T04:50:00Z,NBA.com,LaMelo Ball dishes a career-high 17 assists vs. Lakers
+2026-12-17T06:37:45Z,BR,5,victor von doom,100,2026-12-17T04:40:00Z,The New York Times,‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow
+2026-12-17T06:37:45Z,BR,6,nsa,100,2026-12-17T04:30:00Z,Yahoo Finance,Cybersecurity experts say don't panic about recent AI announcements
+2026-12-17T06:37:45Z,BR,7,endometriose,100,2026-12-17T04:30:00Z,Folha PE,Cirurgia robótica amplia possibilidades de tratamento para endometriose e preserva fertilidade
+2026-12-17T06:37:45Z,BR,8,ayo dosunmu,200,2026-12-17T04:20:00Z,CBS Sports,76ers' Labaron Philon: Questionable with illness
+2026-12-17T06:37:45Z,BR,9,chicago bulls,100,2026-12-17T03:50:00Z,SLC Dunk,Recap: Jazz were a complete no-show at the bullfight
+2026-12-17T06:37:45Z,BR,10,shiloh jolie,2000,2026-12-17T03:40:00Z,People.com,"Angelina Jolie and Brad Pitt’s Daughter Shiloh, 20, Makes Her First Public Comments Ever in Plea for Privacy"
+2026-12-17T06:37:45Z,MX,1,perijove covid sintomas,200,2026-12-17T06:10:00Z,Récord,"COVID-19 en México ¿Cuáles son los síntomas de Perijove, la variante PJ.2.1?"
+2026-12-17T06:37:45Z,MX,2,patrick stewart,200,2026-12-17T06:00:00Z,People.com,Seth MacFarlane Reflects on Patrick Stewart’s Posthumous Role in ‘Ted’ Animated Series (Exclusive)
+2026-12-17T06:37:45Z,MX,3,lmp,200,2026-12-17T05:50:00Z,LMP.mx,Inicio explosivo ante Venados
+2026-12-17T06:37:45Z,MX,4,chris hemsworth,200,2026-12-17T05:40:00Z,E! News,"What Chris Hemsworth Really Thinks About Working With Daughter India, 14, in Avengers: Doomsday"
+2026-12-17T06:37:45Z,MX,5,florence pugh,200,2026-12-17T05:30:00Z,ELLE,Florence Pugh’s Midnight Galaxy Nails Are the Polished Way to Wear Sparkly Nails This Holiday Season
+2026-12-17T06:37:45Z,MX,6,naranjeros de hermosillo,100,2026-12-17T05:30:00Z,PLAYERS of Life,Amstel Ultra estrena Palco 85 en el Estadio Fernando Valenzuela
+2026-12-17T06:37:45Z,MX,7,dune 1,100,2026-12-17T05:30:00Z,CNN,"Timothée Chalamet, Jason Momoa and Anya Taylor-Joy on the lessons of ‘Dune’"
+2026-12-17T06:37:45Z,MX,8,battleworld,200,2026-12-17T05:20:00Z,Space,'Avengers: Doomsday': What is Battleworld?
+2026-12-17T06:37:45Z,MX,9,sol de zamora,200,2026-12-17T04:50:00Z,El Sol de México,"Despiden con homenaje a Mario Arturo Rodríguez, el cerrajero que dejó huella en el corazón de Zamora"
+2026-12-17T06:37:45Z,MX,10,namor,200,2026-12-17T04:30:00Z,Excélsior,¿Por qué quieren shippear a Sue Storm y Namor? La historia de Marvel en cómics
+2026-12-17T06:37:45Z,IN,1,qwen 4,200,2026-12-17T06:20:00Z,36氪,刚刚，谷歌全新模型Gemini Titanium上线
+2026-12-17T06:37:45Z,IN,2,टाटा स्टील,200,2026-12-17T06:20:00Z,AajTak,"Stock Market Crash: क्रैश हुआ शेयर बाजार... दनादन ट्रेड डील, फिर भी मूड खराब, ये है बड़ी वजह"
+2026-12-17T06:37:45Z,IN,3,சம்பளம்,1000,2026-12-17T06:10:00Z,,
+2026-12-17T06:37:45Z,IN,4,silver prices india december 17,200,2026-12-17T06:10:00Z,ThePrint,"Gold extends slide to 5th session, falls Rs 500; silver remains steady"
+2026-12-17T06:37:45Z,IN,5,appl containers ipo,200,2026-12-17T06:10:00Z,The Economic Times,"APPL Containers' Rs 307-crore IPO opens today. Check company financials, price band and other key details"
+2026-12-17T06:37:45Z,IN,6,ಸೀರೆ,200,2026-12-17T05:50:00Z,vijaykarnataka.com,ಭಾರೀ ಟ್ರೆಂಡಿಂಗ್‌ನಲ್ಲಿರುವ 7 ತರಹದ ಡ್ಯುಯಲ್-ಟೋನ್ ಸೀರೆ ಬಣ್ಣಗಳು
+2026-12-17T06:37:45Z,IN,7,വിരാട് കോഹ്ലി,200,2026-12-17T05:40:00Z,myKhel malayalam,"ചിന്നസ്വാമിയിൽ കോഹ്‌ലിയും രോഹിത്തും അവസാനമായി ഇറങ്ങുന്നുവോ? ആരാധകരുടെ ആവേശം, സത്യം ഇതാണ്"
+2026-12-17T06:37:45Z,IN,8,छत्तीसगढ़ न्यूज़,1000,2026-12-17T05:30:00Z,BBC,छत्तीसगढ़ विधानसभा में तोड़फोड़: आदिवासी नेताओं को क्यों सता रही है आंदोलन कुचले जाने की आशंका?
+2026-12-17T06:37:45Z,IN,9,ಭಾರತ ಕ್ರಿಕೆಟ್ ನಿಯಂತ್ರಣ ಮಂಡಳಿ,200,2026-12-17T05:30:00Z,Asianet News Kannada,"ಹಣ ಸಿಗುತ್ತಾ? ಇಲ್ವಾ? ಅಂತಾ ನೋಡಿಕೊಳ್ಳಿ, IPL ಬಿಟ್ಟು PSL ಸೇರಿದ ಆಟಗಾರರಿಗೆ ಮೈಕೆಲ್‌ ಕ್ಲಾರ್ಕ್‌ ಎಚ್ಚರಿಕೆ"
+2026-12-17T06:37:45Z,IN,10,एनवीडिया,200,2026-12-17T05:30:00Z,AajTak,"Nvidia Chips Theft: अमेरिका में दो भारतीय गिरफ्तार, चोरी के ट्रक में करोड़ों के एनवीडिया के चिप, FBI करेगी जांच"
+2026-12-17T06:37:45Z,JP,1,田嶋幸三,200,2026-12-17T06:20:00Z,Yahoo!ニュース,FIFA会長選立候補の田嶋幸三氏 複数の関係者から“撤退勧告”受ける「惨敗したら恥ずかしいぞ」（スポニチアネックス）
+2026-12-17T06:37:45Z,JP,2,心肺停止,1000,2026-12-17T06:20:00Z,,
+2026-12-17T06:37:45Z,JP,3,鴨場,500,2026-12-17T06:10:00Z,Yahoo!ニュース,愛子さまローズピンクのジャケット姿で大使らをおもてなし 新浜鴨場で「鴨場接遇」（FNNプライムオンライン（フジテレビ系））
+2026-12-17T06:37:45Z,JP,4,あさイチ,500,2026-12-17T06:10:00Z,Yahoo!ニュース,「佐藤仁美痩せすぎじゃない？」年下俳優との離婚から3年、生放送出演姿が話題に「体調壊さなきゃ良いけど」「ダイエット成功後もずっと維持しているのはすごい！」（西スポWEB OTTO!）
+2026-12-17T06:37:45Z,JP,5,ニュースto,200,2026-12-17T06:10:00Z,Yahoo!ニュース,「義父母が他界するまで…」ずっと続く年末年始の帰省ブルー、着いたらすぐ家事、帰るまで家事…帰省の気疲れの原因についてライフコーチ三凛さとし氏「嫁の役割を手放すことに罪悪感ある人も」（大手小町（読売新聞））
+2026-12-17T06:37:45Z,JP,6,窓 新海誠,200,2026-12-17T06:10:00Z,Yahoo!ニュース,新海誠監督、５年ぶり新作は「窓」 ヒロインは監督娘と同学年の15歳・稲垣来泉
+2026-12-17T06:37:45Z,JP,7,マテウス・モラエス,100,2026-12-17T06:10:00Z,Yahoo!ニュース,J助っ人「日本での生活はとても快適」 27戦11発3Aで首位牽引…母国報道で明かす「すっかり馴染んだ」（FOOTBALL ZONE）
+2026-12-17T06:37:45Z,JP,8,ブラッサム 視聴 率,2000,2026-12-17T06:00:00Z,Yahoo!ニュース,【12月18日のブラッサム】第60話 昭和２年、馬込村の珠は大きなはさみで自分の髪の毛を大胆に切り落とす（デイリースポーツ）
+2026-12-17T06:37:45Z,JP,9,日立の樹,100,2026-12-17T06:00:00Z,Yahoo!ニュース,「この木なんの木♪」歌声も木も消える 日立CM、半世紀超の転機
+2026-12-17T06:37:45Z,JP,10,堀田賢慎,100,2026-12-17T05:40:00Z,Yahoo!ニュース,平均145キロでも打てない…巨人25歳、セ界最強の「7.9」 突如現れた救世主、躍進呼んだ“魔球”の正体（Full-Count）
+2026-12-17T06:37:45Z,BD,1,avengers doomsday movie,500,2026-12-17T06:30:00Z,Variety,'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service
+2026-12-17T06:37:45Z,BD,2,central provident fund,200,2026-12-17T06:20:00Z,Singapore Business Review,"MediSave Basic Healthcare Sum to rise to $83,000 in 2027"
+2026-12-17T06:37:45Z,BD,3,অবকাশ,100,2026-12-17T06:20:00Z,Dainik Shiksha,"সাত বছরে শিক্ষাপ্রতিষ্ঠানে ছুটি ৮৫ থেকে ৬৭ দিন, ২০২৭ খ্রিষ্টাব্দে কী থাকছে?"
+2026-12-17T06:37:45Z,BD,4,mitchell starc,100,2026-12-17T06:00:00Z,The Times of India,"Mitchell Starc scripts Test history, equals James Anderson's world record with another first-over strike"
+2026-12-17T06:37:45Z,BD,5,fc,100,2026-12-17T05:10:00Z,The Austin Chronicle,DON’T USE
+2026-12-17T06:37:45Z,BD,6,honor tablet x10 note,200,2026-12-17T04:30:00Z,Android Central,An affordable wide phone? The Honor X10 Note goes on sale soon in China with rumored entry-level specs
+2026-12-17T06:37:45Z,BD,7,শেখ মুজিবুর রহমান,500,2026-12-17T04:30:00Z,bd-pratidin.com,‘মুক্তিযুদ্ধের প্রকৃত ইতিহাস জাতির সামনে তুলে ধরতে হবে’
+2026-12-17T06:37:45Z,BD,8,dse,200,2026-12-17T04:30:00Z,dotdotnews,2026年DSE報告出爐：逾2.1萬人達大學門檻 有重考生英文「1變5」
+2026-12-17T06:37:45Z,BD,9,dhaka stock exchange,200,2026-12-17T04:30:00Z,The Business Standard,Building a stock market Bangladesh can trust
+2026-12-17T06:37:45Z,BD,10,arosa sc vs atlético madrid stats,200,2026-12-17T04:20:00Z,ESPN,Arosa vs. Atlético Madrid - Game Highlights
