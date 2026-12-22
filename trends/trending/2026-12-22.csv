@@ -2800,3 +2800,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-22T19:38:05Z,BD,8,আবহাওয়া বার্তা,100,2026-12-22T16:40:00Z,Ntvbd,ঘন কুয়াশা ও শীতের তীব্রতা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল
 2026-12-22T19:38:05Z,BD,9,চাকরিতে প্রবেশের বয়সসীমা ৩৫,500,2026-12-22T16:30:00Z,The Daily Ittefaq,"সরকারি চাকরিতে বয়সসীমা ৩৫ করার দাবি, প্রতিমন্ত্রীর সঙ্গে বৈঠকে ‘কোনো সিদ্ধান্ত নেওয়া হয়নি’"
 2026-12-22T19:38:05Z,BD,10,tilak varma,200,2026-12-22T16:00:00Z,The Times of India,People always remember Virat bhai's knocks against Pakistan... they will remember mine too: Tilak Varma |
+2026-12-22T20:38:23Z,US,1,sporting vs estoril,500,2026-12-22T20:10:00Z,A Bola,Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa
+2026-12-22T20:38:23Z,US,2,robinhood,5000,2026-12-22T20:10:00Z,Yahoo Finance,"Musk, SpaceX begin donating $20 billion to Trump Accounts for children"
+2026-12-22T20:38:23Z,US,3,cedar park,500,2026-12-22T20:10:00Z,KVUE,Police investigating 'potential active threat' at H-E-B in Cedar Park
+2026-12-22T20:38:23Z,US,4,supercopa de italia,200,2026-12-22T20:10:00Z,Infobae,Inter de Milán vs Lazio: a que hora y dónde ver en vivo hoy desde México el partido de la Serie A
+2026-12-22T20:38:23Z,US,5,seven year tennis doping ban,200,2026-12-22T20:00:00Z,The New York Times,"Tennis player suspended for seven years after taking banned substance, tampering with investigation"
+2026-12-22T20:38:23Z,US,6,spcx,10000,2026-12-22T19:50:00Z,CNBC,SpaceX recovers Starship’s booster and spacecraft for the first time in test flight
+2026-12-22T20:38:23Z,US,7,brian wright football,1000,2026-12-22T19:40:00Z,Montana State University Athletics,Brian Wright Named Montana State Head Football Coach
+2026-12-22T20:38:23Z,US,8,connor mcdavid,500,2026-12-22T19:40:00Z,Sportsnet.ca,Connor McDavid and wife Lauren announce they're expecting first child
+2026-12-22T20:38:23Z,US,9,lubbock weather,200,2026-12-22T19:30:00Z,KCBD,Former candidate for Lubbock County commissioner charged with murder after Slaton shooting
+2026-12-22T20:38:23Z,US,10,inter - lazio,5000,2026-12-22T19:20:00Z,La Gazzetta dello Sport,"LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'"
+2026-12-22T20:38:23Z,GB,1,prince harry meghan,200,2026-12-22T20:20:00Z,People.com,Meghan Markle Reunites with Close Friends in California After Months in England: ‘Montecito Is Still Home’ (Exclusive)
+2026-12-22T20:38:23Z,GB,2,freedom of dudley jude bellingham,2000,2026-12-22T20:20:00Z,BBC,Jude Bellingham receives freedom of Dudley at Black Country Living Museum
+2026-12-22T20:38:23Z,GB,3,gary anderson,5000,2026-12-22T20:10:00Z,Sky Sports,Michael Smith: Former world darts champion targets another title tilt ahead of Gary Anderson second-round clash
+2026-12-22T20:38:23Z,GB,4,uk snow forecast,1000,2026-12-22T20:10:00Z,BBC,UK weather: Met Office ice warning as snow forecast for Christmas week
+2026-12-22T20:38:23Z,GB,5,pam ferris,200,2026-12-22T20:10:00Z,Daily Express,Call The Midwife star unrecognisable as Adrian Mole's gran in new BBC role
+2026-12-22T20:38:23Z,GB,6,david mitchell,200,2026-12-22T20:10:00Z,The Boston Globe,"New and streaming TV: ‘Ludwig’ and ‘The Other Bennet Sister’ drop Christmas specials, and more"
+2026-12-22T20:38:23Z,GB,7,oliver savell,2000,2026-12-22T20:00:00Z,BBC,Actor 'giddy' at seeing himself in Adrian Mole
+2026-12-22T20:38:23Z,GB,8,sporting vs estoril,500,2026-12-22T20:00:00Z,A Bola,Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa
+2026-12-22T20:38:23Z,GB,9,avengers doomsday audience scores drop,100,2026-12-22T20:00:00Z,BBC,Avengers Doomsday: Reviews pan Marvel's hyped reunion
+2026-12-22T20:38:23Z,GB,10,jumanji open world,200,2026-12-22T20:00:00Z,The Guardian,Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle
+2026-12-22T20:38:23Z,CA,1,sporting vs estoril,200,2026-12-22T20:30:00Z,A Bola,Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa
+2026-12-22T20:38:23Z,CA,2,earthquake,100,2026-12-22T20:30:00Z,Thunder Bay News - TBNewsWatch.com,'Loud boom' was caused by a low-level earthquake
+2026-12-22T20:38:23Z,CA,3,connor mcdavid wife,2000,2026-12-22T20:20:00Z,CTV News,McBaby on the way: Connor McDavid and wife Lauren expecting 1st child
+2026-12-22T20:38:23Z,CA,4,spacex stock,200,2026-12-22T20:20:00Z,MS NOW,Opinion | Elon Musk is ending a disastrous year with a $20 billion gesture
+2026-12-22T20:38:23Z,CA,5,barnet vs leicester city,100,2026-12-22T19:50:00Z,BBC,Barnet vs Leicester City: EFL Trophy stats & head-to-head
+2026-12-22T20:38:23Z,CA,6,inter – lazio,500,2026-12-22T19:40:00Z,DAZN,Quanto incassa chi vince la Supercoppa Italiana: bottino assicurato per Inter e Lazio
+2026-12-22T20:38:23Z,CA,7,jerry o'connell,200,2026-12-22T19:40:00Z,Page Six,Jerry O’Connell reveals why his famous friends are fleeing Hollywood in droves
+2026-12-22T20:38:23Z,CA,8,lucy guo,100,2026-12-22T19:40:00Z,Fortune,"Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox"
+2026-12-22T20:38:23Z,CA,9,inter vs lazio,2000,2026-12-22T19:30:00Z,Yahoo,Eto'o spirit! Lautaro channels Inter legend's winning motto ahead of blockbuster Lazio final
+2026-12-22T20:38:23Z,CA,10,cr belouizdad – js kabylie,200,2026-12-22T19:30:00Z,Algerie360,CR Bélouizdad – JS Kabylie : à quelle heure et sur quelle chaine voir le choc ?
+2026-12-22T20:38:23Z,AU,1,one nation victoria,200,2026-12-22T20:20:00Z,The Guardian,The six bills Jess Wilson wants passed in Victoria before Christmas
+2026-12-22T20:38:23Z,AU,2,liverpool f.c.,100,2026-12-22T19:50:00Z,Goal.com,Pay €55 million or send Araujo back: Barcelona shut the door on Liverpool talks
+2026-12-22T20:38:23Z,AU,3,天氣,100,2026-12-22T19:40:00Z,Yahoo新聞,入冬最強冷空氣要來了！突「升格寒流」 粉專：這3天比往年低4至6度
+2026-12-22T20:38:23Z,AU,4,thời tiết,200,2026-12-22T19:40:00Z,Báo Dân trí,Miền Bắc sắp đón thêm đợt không khí lạnh cường độ mạnh
+2026-12-22T20:38:23Z,AU,5,inter vs lazio,500,2026-12-22T19:30:00Z,Goal.com,Eto'o spirit! Lautaro channels Inter legend's winning motto ahead of blockbuster Lazio final
+2026-12-22T20:38:23Z,AU,6,spacex,500,2026-12-22T19:30:00Z,Space,SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'
+2026-12-22T20:38:23Z,AU,7,weather,50000,2026-12-22T19:20:00Z,ABC News & Headlines – Australian Broadcasting Corporation,Catastrophic fire warnings as heatwave sweeps across south-east Australia
+2026-12-22T20:38:23Z,AU,8,날씨,500,2026-12-22T19:20:00Z,연합뉴스,동지 아침 전국 대부분 영하권…낮에 추위 다소 누그러져
+2026-12-22T20:38:23Z,AU,9,x,100,2026-12-22T18:50:00Z,Lifehacker,X Is Down for Everyone
+2026-12-22T20:38:23Z,AU,10,tax,2000,2026-12-22T18:40:00Z,The Australian,"How retiree couples can earn over $315,000 a year tax-free via super"
+2026-12-22T20:38:23Z,DE,1,sporting – estoril,200,2026-12-22T20:20:00Z,A Bola,Paulo Fonseca muda quase meia equipa: o onze do Sporting para o Estoril
+2026-12-22T20:38:23Z,DE,2,germany,200,2026-12-22T20:20:00Z,dw.com,"Merz rejects joint federal-state working group on banning AfD, says states can act alone"
+2026-12-22T20:38:23Z,DE,3,inter mailand,200,2026-12-22T20:20:00Z,Kicker,Liveticker | Inter Mailand - Lazio Rom : | Finale | Supercoppa 2026
+2026-12-22T20:38:23Z,DE,4,michael smith,5000,2026-12-22T20:10:00Z,Sky Sports,Michael Smith: Former world darts champion targets another title tilt ahead of Gary Anderson second-round clash
+2026-12-22T20:38:23Z,DE,5,stirb langsam,200,2026-12-22T20:10:00Z,Musikexpress,„Stirb langsam“ im TV 2026: Alle Sendetermine und Streaming-Infos
+2026-12-22T20:38:23Z,DE,6,space x aktie,500,2026-12-22T20:00:00Z,DIE ZEIT,»Trump-Konten«: Musk und SpaceX übertragen Millionen Kindern je zwei SpaceX-Aktien
+2026-12-22T20:38:23Z,DE,7,weather tomorrow,5000,2026-12-22T19:50:00Z,The New York Times,Storms Threaten to Upend Christmas Travel With Snow and Rain
+2026-12-22T20:38:23Z,DE,8,dezember,1000,2026-12-22T19:50:00Z,MOPO,Horoskop morgen: So stehen die Sterne für Sie am Mittwoch
+2026-12-22T20:38:23Z,DE,9,sam kerr,200,2026-12-22T19:50:00Z,BBC,Sam Kerr transfer: Chelsea's record scorer returns on permanent deal
+2026-12-22T20:38:23Z,DE,10,david otto,100,2026-12-22T19:50:00Z,Kicker,Drittliga-Toptorjäger Otto berichtet von Absprache mit Berater
+2026-12-22T20:38:23Z,FR,1,accident mortel allier,200,2026-12-22T20:20:00Z,La Montagne,Collision frontale entre un poids lourd et une voiture sur la RN7 à la Ferté-Hauterive : les deux blessés sont décédés
+2026-12-22T20:38:23Z,FR,2,rendez vous en terre inconnue,100,2026-12-22T20:20:00Z,Ozap,"""On s'est séparé au milieu du tournage"" : On sait enfin pourquoi le premier numéro de ""Rendez-vous en terre inconnue"" avec Gérard Jugnot n'a jamais été diffusé"
+2026-12-22T20:38:23Z,FR,3,prodiges,200,2026-12-22T20:20:00Z,Programme TV Ouest-France,"Prodiges, 2e demi-finale S13 mardi 22 décembre 2026 sur France 2 : résumé et diffusions"
+2026-12-22T20:38:23Z,FR,4,remco evenepoel,100,2026-12-22T20:20:00Z,L'Équipe,Remco Evenepoel devrait opter pour Paris-Nice en guise de préparation pour Milan-San Remo
+2026-12-22T20:38:23Z,FR,5,loterie espagnole,200,2026-12-22T20:10:00Z,RTL Info,Le Père Noël est passé en avance dans cette petite ville : des centaines d’habitants deviennent millionnaires
+2026-12-22T20:38:23Z,FR,6,fraude bancaire,200,2026-12-22T20:10:00Z,Hassan KOHEN,"Compte bancaire bloqué pour suspicion de fraude : votre compte est-il signalé au fichier de la Banque de France, et comment en sortir"
+2026-12-22T20:38:23Z,FR,7,emily blunt,200,2026-12-22T20:10:00Z,IMDb,"Janusz Kamiński on the visual ‘poetry’ of Steven Spielberg’s ‘Disclosure Day,’ from the boxcar sequence to the alien reveal"
+2026-12-22T20:38:23Z,FR,8,évaluation - star academy,500,2026-12-22T20:10:00Z,TF1+,Star Academy 2026 - Quotidienne 72 du 22 décembre 2026
+2026-12-22T20:38:23Z,FR,9,keno,10000,2026-12-22T20:00:00Z,lanouvellerepublique.fr,"""Le Français en question, vous l’avez devant vous"" : les premiers mots des gagnants deux-sévriens de l’EuroMillions"
+2026-12-22T20:38:23Z,FR,10,sporting – estoril,1000,2026-12-22T20:00:00Z,A Bola,Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa
+2026-12-22T20:38:23Z,IT,1,raiplay,2000,2026-12-22T20:20:00Z,RaiPlay,Hanno ucciso l'Uomo Ragno - La leggendaria storia degli 883
+2026-12-22T20:38:23Z,IT,2,mandas,500,2026-12-22T20:20:00Z,Calciomercato,"Mercato portieri: l'Inter studia Mandas della Lazio, la Juventus incontra l'agente di Palmisani"
+2026-12-22T20:38:23Z,IT,3,virtus bologna,500,2026-12-22T20:20:00Z,Sky Sport,Ettore Messina entra nella Hall Of Fame della Virtus Bologna. VIDEO
+2026-12-22T20:38:23Z,IT,4,mussolini,200,2026-12-22T20:20:00Z,AP News,"In the lands of Hitler, Mussolini and Franco, the far right is rising again"
+2026-12-22T20:38:23Z,IT,5,ivan provedel,200,2026-12-22T20:20:00Z,Sky Sport,"Supercoppa, Inter: gioca Provedel, dubbio Thuram-Esposito"
+2026-12-22T20:38:23Z,IT,6,villa amore film,100,2026-12-22T20:20:00Z,Rai.it,"""Villa Amore"""
+2026-12-22T20:38:23Z,IT,7,diogo leite,200,2026-12-22T20:10:00Z,La Gazzetta dello Sport,"Lazio, stop per Doekhi: in Supercoppa gioca Leite"
+2026-12-22T20:38:23Z,IT,8,intossicazione,200,2026-12-22T20:10:00Z,ANSA,"Accende braciere in casa, donna muore intossicata dal monossido"
+2026-12-22T20:38:23Z,IT,9,nuno tavares,200,2026-12-22T20:10:00Z,懂球帝,Pio Esposito e Gennaro Gattuso se reencontram na Supercopa após superar drama em Zenica
+2026-12-22T20:38:23Z,IT,10,canale5,200,2026-12-22T20:10:00Z,Mediaset Infinity,"Nel bene e nel male, Gabriel Garko sul set della nuova serie di Canale 5"
+2026-12-22T20:38:23Z,ES,1,barça basket,500,2026-12-22T20:30:00Z,SPORT,Match ball para Sekulic ante el ASVEL
+2026-12-22T20:38:23Z,ES,2,letizia ortiz,2000,2026-12-22T20:20:00Z,ABC,De la Reina Letizia a Carmen Lomana: los famosos que han tenido suerte con la Lotería de Navidad y cuánto dinero se han llevado
+2026-12-22T20:38:23Z,ES,3,ronald araújo,200,2026-12-22T20:20:00Z,MARCA,Sin rebajas por Araujo
+2026-12-22T20:38:23Z,ES,4,boiro,100,2026-12-22T20:00:00Z,La Voz de Galicia,La Guardia Civil desmantela en un local de hostelería de Boiro un punto de venta de drogas y tabaco de contrabando
+2026-12-22T20:38:23Z,ES,5,inter,500,2026-12-22T19:50:00Z,MARCA,"Inter de Milán - Lazio, en directo | Última hora de la Supercoppa de Italia hoy en vivo"
+2026-12-22T20:38:23Z,ES,6,inter vs lazio,500,2026-12-22T19:50:00Z,Diario AS,"Inter Milan vs Lazio: score, stats, goals & updates | Italian Super Cup"
+2026-12-22T20:38:23Z,ES,7,spacex,500,2026-12-22T19:50:00Z,BBC,Elon Musk's SpaceX live: SpaceX completes capture of upper part of starship
+2026-12-22T20:38:23Z,ES,8,inter - lazio,5000,2026-12-22T19:30:00Z,La Gazzetta dello Sport,"LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'"
+2026-12-22T20:38:23Z,ES,9,bayern - olympiacos,200,2026-12-22T19:30:00Z,Eurohoops,Olympiacos captain Kostas Papanikolaou out again for Munich trip
+2026-12-22T20:38:23Z,ES,10,braga fc,200,2026-12-22T19:20:00Z,OneFootball,42 years ago: FC Porto beat SC Braga 3-2 with a Fernando hat-trick
+2026-12-22T20:38:23Z,NL,1,inter vs lazio,100,2026-12-22T20:20:00Z,Reuters Connect,Licensable picture: Supercoppa Italiana - Final - Inter Milan v Lazio
+2026-12-22T20:38:23Z,NL,2,gary anderson,1000,2026-12-22T20:10:00Z,The Sun,World Darts Championship LIVE RESULTS: Anderson vs Smith and Van Veen in action
+2026-12-22T20:38:23Z,NL,3,kick,200,2026-12-22T20:10:00Z,Semafor,Exclusive / Sen. Joni Ernst’s final mission: Replace the US defense secretary
+2026-12-22T20:38:23Z,NL,4,prijzengeld wk darts 2027,2000,2026-12-22T19:50:00Z,BN DeStem,"Speelschema WK darts | Drie Nederlanders al bij laatste 32, bekijk hier het resterende programma van tweede ronde"
+2026-12-22T20:38:23Z,NL,5,het waren 2 fantastische dagen,100,2026-12-22T19:50:00Z,RTL.nl,Rob Goossens keek met ongemak naar persoonlijk gesprek met Jet de Nijs in Het Waren 2 Fantastische Dagen
+2026-12-22T20:38:23Z,NL,6,weather tomorrow,2000,2026-12-22T19:40:00Z,CNN,Strong winter storm threatens Christmas travel for millions
+2026-12-22T20:38:23Z,NL,7,oorlog oekraïne rusland,500,2026-12-22T19:40:00Z,NU,Oekraïne | Zelensky belt met Trump en meldt 'stappen voorwaarts' rond raketten
+2026-12-22T20:38:23Z,NL,8,timon wellenreuther,1000,2026-12-22T19:30:00Z,FR12.nl,Wellenreuther verklaart vertrek: ''Dat is wat ik hier dit seizoen niet kon doen''
+2026-12-22T20:38:23Z,NL,9,inter - lazio,2000,2026-12-22T19:20:00Z,La Gazzetta dello Sport,"LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'"
+2026-12-22T20:38:23Z,NL,10,viaplay,500,2026-12-22T19:20:00Z,De Telegraaf,"Ziggo groeit weer met ESPN, wil kabelaar straks ook Formule 1 weer in pakket?"
+2026-12-22T20:38:23Z,BR,1,ramses ii,200,2026-12-22T20:20:00Z,The New York Times,"Video: Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt"
+2026-12-22T20:38:23Z,BR,2,passageiro,200,2026-12-22T20:20:00Z,Notícias ao Minuto Brasil,"Passageiro recusa ativar o ""modo avião"" e atrasa viagem em cerca de 21h"
+2026-12-22T20:38:23Z,BR,3,mansfield town,100,2026-12-22T20:20:00Z,Sports & Betting News - bet365,"How to watch Mansfield Town v Leyton Orient: Live stream, TV channel, kick-off time and head-to-head stats"
+2026-12-22T20:38:23Z,BR,4,descoberta,100,2026-12-22T20:20:00Z,G1,7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva
+2026-12-22T20:38:23Z,BR,5,inter milan,500,2026-12-22T20:10:00Z,Goal.com,Inter boss Cristian Chivu dismisses Hakan Calhanoglu dependency fears ahead of Supercoppa Italiana showdown with Lazio
+2026-12-22T20:38:23Z,BR,6,ut,100,2026-12-22T20:10:00Z,Sportsgambler,"UT Martin vs Davidson Prediction, Picks & Odds | 22 Dec 2026"
+2026-12-22T20:38:23Z,BR,7,sandra annenberg,1000,2026-12-22T20:00:00Z,G1,Sandra Annenberg revela que retirou tumor ósseo descoberto após queda; entenda o que é condrossarcoma
+2026-12-22T20:38:23Z,BR,8,lazio,2000,2026-12-22T20:00:00Z,La Gazzetta dello Sport,"LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'"
+2026-12-22T20:38:23Z,BR,9,internazionale,200,2026-12-22T20:00:00Z,Internazionale,Le foto dell’anno (Foto)
+2026-12-22T20:38:23Z,BR,10,sporting x estoril,2000,2026-12-22T19:50:00Z,A Bola,Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa
+2026-12-22T20:38:23Z,MX,1,inter milan,500,2026-12-22T20:20:00Z,Reuters Connect,Licensable picture: Supercoppa Italiana - Final - Inter Milan v Lazio
+2026-12-22T20:38:23Z,MX,2,simu liu,100,2026-12-22T20:20:00Z,Inc.com,"Robert Downey Jr. Walked Right Past His 'Avengers' Co-Star. At Your Holiday Party This Year, Don't Make the Same Mistake"
+2026-12-22T20:38:23Z,MX,3,ivonne montero,500,2026-12-22T20:00:00Z,TV Azteca,Ivonne Montero comparte PREOCUPANTE noticia tras quedar en cuarto lugar de La Granja VIP
+2026-12-22T20:38:23Z,MX,4,xbox game pass,2000,2026-12-22T19:50:00Z,The Verge,"Xbox is down, stopping users from signing in and playing games"
+2026-12-22T20:38:23Z,MX,5,el español,100,2026-12-22T19:50:00Z,Reforma,Liderará PP ambas Cámaras del Congreso tras acuerdo con Vox
+2026-12-22T20:38:23Z,MX,6,sporting cp,100,2026-12-22T19:50:00Z,Sports Mole,"Preview: Sporting Lisbon vs Estoril Praia - prediction, team news, lineups"
+2026-12-22T20:38:23Z,MX,7,claudia sheinbaum,2000,2026-12-22T19:30:00Z,Gob MX,México expresa indignación por fallecimiento de connacional bajo custodia migratoria en Estados Unidos y solicita investigación exhaustiva
+2026-12-22T20:38:23Z,MX,8,inter - lazio,10000,2026-12-22T19:20:00Z,La Gazzetta dello Sport,"Più soldi a chi vince, è cambiato tutto: Inter e Lazio, quanto paga portarsi a casa la Supercoppa"
+2026-12-22T20:38:23Z,MX,9,braga,200,2026-12-22T19:20:00Z,Público,“Seguro quase à Marcelo” distribui beijos e tira fotos em visita de hora e meia a presépio
+2026-12-22T20:38:23Z,MX,10,se cayo xbox live,200,2026-12-22T19:20:00Z,La Jornada,Xbox Live sufre una caída global
+2026-12-22T20:38:23Z,IN,1,fabrizio romano,100,2026-12-22T20:10:00Z,TEAMtalk,Liverpool accelerate huge £59m January transfer as FSG green light double sale
+2026-12-22T20:38:23Z,IN,2,meta ai,200,2026-12-22T20:10:00Z,TechCrunch,"Have your Muse talk to my Muse, and we’ll get something on the calendar"
+2026-12-22T20:38:23Z,IN,3,cap,100,2026-12-22T20:10:00Z,ESPN,Wetzel: Does college sports need protecting? This year's CFP says otherwise
+2026-12-22T20:38:23Z,IN,4,ಕ್ರಿಸ್ಮಸ್,100,2026-12-22T20:00:00Z,Prajavani,Christmas celebration order: ಕ್ರಿಸ್‌ಮಸ್‌ ಆಚರಣೆ: ಪೋಷಕರ ಅನುಮತಿ ಕಡ್ಡಾಯ ಆದೇಶ ರದ್ದು
+2026-12-22T20:38:23Z,IN,5,క్రిస్మస్,100,2026-12-22T19:50:00Z,Eenadu,Vijayawada: క్రిస్మస్‌ వేడుకల్లో సీఎం చంద్రబాబు
+2026-12-22T20:38:23Z,IN,6,kiss,100,2026-12-22T19:50:00Z,BBC,Luis Rubiales sexual assault conviction upheld by Spain's Supreme Court
+2026-12-22T20:38:23Z,IN,7,jumanji open world,200,2026-12-22T19:40:00Z,The Guardian,Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle
+2026-12-22T20:38:23Z,IN,8,dawood ibrahim karachi,200,2026-12-22T19:30:00Z,Loksatta,"दाऊद इब्राहिम कराचीत जिवंत, पण हालचालींवर मर्यादा; नातेवाइकांचा मोठा दावा"
+2026-12-22T20:38:23Z,IN,9,timothee chalamet,100,2026-12-22T19:30:00Z,NDTV,Kylie Jenner Turns Up The Heat In A Leather Gucci Mini Dress At SNL After-Party With Timothee Chalamet
+2026-12-22T20:38:23Z,IN,10,inter vs lazio,2000,2026-12-22T19:20:00Z,Goal.com,Lazio director mocks league leadership ahead of Super Cup: 'We're tenants and hope they don't evict us!'
+2026-12-22T20:38:23Z,JP,1,スペースx,200,2026-12-22T20:20:00Z,日本経済新聞,スペースX、世界最大ロケット「スターシップ」発射 初の完全回収へ
+2026-12-22T20:38:23Z,JP,2,日曜劇場,500,2026-12-22T20:10:00Z,TVer,VIVANTチンギス「映画大ヒット記念！ベキとの運命の物語」
+2026-12-22T20:38:23Z,JP,3,福岡 県議会,5000,2026-12-22T20:10:00Z,毎日新聞,福岡県議会の資料紛失「そもそもなかった」？ 思い込みで通報か
+2026-12-22T20:38:23Z,JP,4,klasemen persijap vs persija jakarta,500,2026-12-22T20:10:00Z,BeritaSatu.com,"Persija Unggul 1-0 atas Persijap, Laga Terhenti akibat Petir"
+2026-12-22T20:38:23Z,JP,5,インテル 対 ラツィオ,200,2026-12-22T20:00:00Z,DAZN,【拡張現実データフィード】インテル vs ラツィオ をライブ 中継 | DAZN JP
+2026-12-22T20:38:23Z,JP,6,みずほ銀行,10000,2026-12-22T20:00:00Z,日本経済新聞,銀行アプリ不正操作で預金被害、全銀協指針は「顧客過失なければ補償」
+2026-12-22T20:38:23Z,JP,7,s&p500,200,2026-12-22T20:00:00Z,Business Insider Japan,S&P500・オルカン 最新情報。22日も続伸、アルファベットやメタへの買い戻しが続く
+2026-12-22T20:38:23Z,JP,8,アナウンサー,100,2026-12-22T20:00:00Z,Yahoo!ニュース,好きな女性アナランキング》TBSがTOP3独占で“一強時代”に突入か、他局が抱える深刻すぎる課題（週刊女性PRIME
+2026-12-22T20:38:23Z,JP,9,日本中央競馬会,200,2026-12-22T19:10:00Z,Yahoo!ニュース,約1億円を私的流用 JRA職員処分
+2026-12-22T20:38:23Z,JP,10,facebook,100,2026-12-22T18:40:00Z,The New York Times,India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts
+2026-12-22T20:38:23Z,BD,1,inter vs lazio,5000,2026-12-22T19:10:00Z,Telecom Asia Sport,Inter vs Lazio Prediction: Expect an exciting final
+2026-12-22T20:38:23Z,BD,2,barnet vs leicester city,500,2026-12-22T19:10:00Z,news.bet365.com,Barnet v Leicester City confirmed lineups and team news
+2026-12-22T20:38:23Z,BD,3,nadine de klerk,100,2026-12-22T17:50:00Z,thenational.co.za,Richa Ghosh says non-striker's end is the best view as Harmanpreet Kaur shines against South Africa
+2026-12-22T20:38:23Z,BD,4,turkish cup,100,2026-12-22T17:20:00Z,ABC Haber,Türkiye Kupası'nda 5. tur hakemleri ve futbolumuzun gerçekleri
+2026-12-22T20:38:23Z,BD,5,neymar,200,2026-12-22T16:50:00Z,beIN SPORTS,Neymar y el Santos jugarán la Copa Libertadores
+2026-12-22T20:38:23Z,BD,6,sheikh hasina bangladesh,5000,2026-12-22T16:40:00Z,Reuters,Bangladesh tightens security ahead of Hasina's possible return
+2026-12-22T20:38:23Z,BD,7,আবহাওয়া বার্তা,100,2026-12-22T16:40:00Z,Ntvbd,শীত ও ঘন কুয়াশা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল
+2026-12-22T20:38:23Z,BD,8,চাকরিতে প্রবেশের বয়সসীমা ৩৫,500,2026-12-22T16:30:00Z,The Daily Ittefaq,"সরকারি চাকরিতে বয়সসীমা ৩৫ করার দাবি, প্রতিমন্ত্রীর সঙ্গে বৈঠকে ‘কোনো সিদ্ধান্ত নেওয়া হয়নি’"
+2026-12-22T20:38:23Z,BD,9,tilak varma,200,2026-12-22T16:00:00Z,The Times of India,People always remember Virat bhai's knocks against Pakistan... they will remember mine too: Tilak Varma |
+2026-12-22T20:38:23Z,BD,10,fabrizio romano,100,2026-12-22T16:00:00Z,TUTTOmercatoWEB,"Liverpool, interesse per Lamine Camara: possibile assalto già a gennaio"
