@@ -841,3 +841,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-23T05:38:17Z,BD,8,catherine pollard united nations,1000,2026-12-23T00:50:00Z,Security Council Report,Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General*
 2026-12-23T05:38:17Z,BD,9,samsung exynos 2700,1000,2026-12-23T00:40:00Z,GSMArena.com,Samsung's Exynos Modem 2700 is bringing AI to Galaxy S27 connectivity - GSMArena.com news
 2026-12-23T05:38:17Z,BD,10,gpt ada openai,200,2026-12-23T00:40:00Z,Prothom Alo English,OpenAI offers select firms access to powerful internal AI models days after agents go off-script
+2026-12-23T06:38:13Z,US,1,apple security flaw,2000,2026-12-23T06:20:00Z,Reuters,Apple says security flaw exploited in 'extremely sophisticated attack'
+2026-12-23T06:38:13Z,US,2,jack,500,2026-12-23T06:20:00Z,CNN,Hegseth summoned to testify before Congress on Iran war
+2026-12-23T06:38:13Z,US,3,silksong steelslayer,200,2026-12-23T06:00:00Z,Nintendo Life,"Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027"
+2026-12-23T06:38:13Z,US,4,morez johnson jr.,500,2026-12-23T06:00:00Z,Yahoo Sports,"Mavericks Fans May Be Worried About Morez Johnson Jr., But Dusty May Isn't"
+2026-12-23T06:38:13Z,US,5,ralph fiennes,200,2026-12-23T05:50:00Z,UPI.com,In photos: Ralph Fiennes turns 64: 25 images of the award-winning actor - All Photos
+2026-12-23T06:38:13Z,US,6,rosalia,200,2026-12-23T05:40:00Z,Variety,Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender
+2026-12-23T06:38:13Z,US,7,ky3 weather,500000,2026-12-23T05:30:00Z,CNN,"Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up"
+2026-12-23T06:38:13Z,US,8,rick,2000,2026-12-23T05:30:00Z,ESPN,"Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates"
+2026-12-23T06:38:13Z,US,9,will smith,200,2026-12-23T05:30:00Z,ScreenRant,Apple TV's 3-Part Sci-Fi Epic Redeems Will Smith's $353 Million Movie
+2026-12-23T06:38:13Z,US,10,smiths,200,2026-12-23T05:30:00Z,FOX Carolina News,"‘Cousin Eddie’ Smith of Alex Murdaugh case dies, law firm says"
+2026-12-23T06:38:13Z,GB,1,morrisons,10000,2026-12-23T06:00:00Z,The Independent,Tesco is giving away free carrots to ‘keep a Christmas tradition alive’
+2026-12-23T06:38:13Z,GB,2,sigourney weaver,200,2026-12-23T06:00:00Z,Euronews.com,Sigourney Weaver set to become British citizen before Christmas
+2026-12-23T06:38:13Z,GB,3,lily collins,100,2026-12-23T04:50:00Z,Reuters,'Emily in Paris' star Lily Collins credits show for her move to Europe
+2026-12-23T06:38:13Z,GB,4,bruce willis,200,2026-12-23T04:40:00Z,TMZ,Rumer Willis Claims Ex-Husband is Bleeding Her Dry In Custody Battle
+2026-12-23T06:38:13Z,GB,5,warriors vs mavericks,500,2026-12-23T03:50:00Z,Sportsgambler,"Dallas Mavericks vs Golden State Warriors Prediction, Picks & Odds | NBA Tuesday"
+2026-12-23T06:38:13Z,GB,6,news,1000,2026-12-23T03:20:00Z,BBC,Mistletoe claims world record for its super-sized genome
+2026-12-23T06:38:13Z,GB,7,chris hemsworth,100,2026-12-23T03:10:00Z,Variety,Chris Hemsworth Speaks Out After Thor's Death in Avengers: Doomsday
+2026-12-23T06:38:13Z,GB,8,betway,200,2026-12-23T02:40:00Z,Kent Online,‘I was told I had won £14k - but it was quickly taken away’
+2026-12-23T06:38:13Z,GB,9,google ai,200,2026-12-23T02:40:00Z,The Verge,Google admits AI search is making ‘far fewer people’ visit websites
+2026-12-23T06:38:13Z,GB,10,patrick stewart,200,2026-12-23T02:30:00Z,The Guardian,Letter: Sir Patrick Stewart obituary
+2026-12-23T06:38:13Z,CA,1,brandin podziemski,100,2026-12-23T06:20:00Z,The Mercury News,Meet the men behind Podziemski’s breakout Warriors season
+2026-12-23T06:38:13Z,CA,2,is there a post credit scene in doomsday,100,2026-12-23T06:20:00Z,BBC,Avengers: Doomsday post-credits scene added to all screenings after outcry
+2026-12-23T06:38:13Z,CA,3,cooper flagg,200,2026-12-23T05:50:00Z,Yahoo,Eastern Conference Contender Named as Kings G LaVine's Preferred Buyout Landing Spot
+2026-12-23T06:38:13Z,CA,4,noël,1000,2026-12-23T05:20:00Z,Journal de Québec,C'est la folie pour les bûches de Noël: un dessert traditionnel qui gagne du terrain
+2026-12-23T06:38:13Z,CA,5,gsw,100,2026-12-23T05:20:00Z,NBA.com,"Toronto Raptors vs Washington Wizards Dec 22, 2026 Play-by-Play"
+2026-12-23T06:38:13Z,CA,6,lotto max draw,200,2026-12-23T05:10:00Z,CTV News,The $80M Lotto Max jackpot draw is tonight
+2026-12-23T06:38:13Z,CA,7,eric winter the rookie,500,2026-12-23T05:00:00Z,Entertainment Weekly,‘The Rookie’ showrunner previews season 9’s new faces and Chenford’s road to the altar (exclusive)
+2026-12-23T06:38:13Z,CA,8,goldeneyes,200,2026-12-23T04:30:00Z,Professional Women's Hockey League (PWHL),DEC. 22: BOSTON AT VANCOUVER PREGAME PRIMER
+2026-12-23T06:38:13Z,CA,9,corey lewandowski,100,2026-12-23T04:30:00Z,The New York Times,Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government
+2026-12-23T06:38:13Z,CA,10,bankruptcy,500,2026-12-23T04:10:00Z,TheStreet,Beloved pizza chain files Chapter 11 bankruptcy to cut high debt
+2026-12-23T06:38:13Z,AU,1,meteorite,100,2026-12-23T06:20:00Z,Popular Mechanics,Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.
+2026-12-23T06:38:13Z,AU,2,ford,100,2026-12-23T06:10:00Z,CBS News,Ford sued by families of college students who died due to carbon monoxide leak in Bronco vehicle
+2026-12-23T06:38:13Z,AU,3,artex,500,2026-12-23T06:00:00Z,Cloudflare Blog,Lessons from the front lines: Defending against AI-powered cyber attacks
+2026-12-23T06:38:13Z,AU,4,zaccharie risacher,100,2026-12-23T06:00:00Z,Hoops Rumors,"Mavericks Notes: Risacher, Lively, Irving, Flagg, May"
+2026-12-23T06:38:13Z,AU,5,brandin podziemski,100,2026-12-23T05:50:00Z,NBC Sports Bay Area & California,Warriors' Yaxel Lendeborg lauds Brandin Podziemski as a ‘natural-born leader'
+2026-12-23T06:38:13Z,AU,6,naji marshall,100,2026-12-23T05:50:00Z,NBC Sports,Aday Mara turns in 16/7/6/1/2 line vs. Detroit
+2026-12-23T06:38:13Z,AU,7,yaxel lendeborg,100,2026-12-23T05:20:00Z,The Mercury News,Warriors want Lendeborg to ‘just hoop’ — and his game in Milwaukee shows why
+2026-12-23T06:38:13Z,AU,8,sydney weather forecast,100,2026-12-23T05:10:00Z,The Daily Telegraph,Weather report for Southern
+2026-12-23T06:38:13Z,AU,9,power outage near me,1000,2026-12-23T05:00:00Z,BBC,Severe weather threatens busy US holiday travel
+2026-12-23T06:38:13Z,AU,10,rockstar games gta vi,200,2026-12-23T04:50:00Z,IGN,Rockstar Reveals Why [SPOILER] Was a Perfect Character to Bring Back in GTA 6
+2026-12-23T06:38:13Z,DE,1,международный валютный фонд,100,2026-12-23T06:20:00Z,URA.RU,МВФ вынес приговор Украине
+2026-12-23T06:38:13Z,DE,2,fall rebecca reusch,2000,2026-12-23T06:10:00Z,BILD,Neue Details im Fall Rebecca Reusch! Geheime Spur zur Tankstelle
+2026-12-23T06:38:13Z,DE,3,francis onyeka,100,2026-12-23T06:10:00Z,懂球帝,Newly promoted SV Elversberg climb to seventh in Bundesliga as Francis Onyeka and young stars shine
+2026-12-23T06:38:13Z,DE,4,elina switolina,100,2026-12-23T06:10:00Z,SPORT1,Tennis-Traumpaar getrennt: Svitolina nennt Details
+2026-12-23T06:38:13Z,DE,5,btc-echo,200,2026-12-23T06:00:00Z,BTC-ECHO,Bitcoin-Prognose bis Ende 2027: Diesen BTC-Kurs erwarten die Experten
+2026-12-23T06:38:13Z,DE,6,edeka,500,2026-12-23T06:00:00Z,WDR,Supermärkte drei Tage zu: Diese Öffnungszeiten musst du an Weihnachten beachten
+2026-12-23T06:38:13Z,DE,7,bam margera,100,2026-12-23T06:00:00Z,TMZ,Bam Margera Arrested At Florida Gas Station
+2026-12-23T06:38:13Z,DE,8,travel visa,100,2026-12-23T05:50:00Z,Reuters,"Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa"
+2026-12-23T06:38:13Z,DE,9,euskirchen,500,2026-12-23T05:40:00Z,WDR,Großeinsatz auf A1: Polizei sucht flüchtigen Fahrer – der saß betrunken auf dem Beifahrersitz
+2026-12-23T06:38:13Z,DE,10,öffnungszeiten,200,2026-12-23T05:40:00Z,Augsburger Allgemeine,Christkindlmarkt München 2026: Öffnungszeiten und Programm am Marienplatz
+2026-12-23T06:38:13Z,FR,1,thierry cotillard,200,2026-12-23T06:20:00Z,RMC,"Shrinkflation/Boycotter les marques : ""Le boulot des équipes est de lui dire ""on n'en veut pas"""", explique Thierry Cotillard"
+2026-12-23T06:38:13Z,FR,2,lévrier,100,2026-12-23T06:20:00Z,Sud Ouest,"« Chaque témoignage peut être déterminant » : un lévrier rescapé d’Espagne s’échappe d’une aire d’autoroute en Gironde, les bénévoles lancent un appel pour le retrouver"
+2026-12-23T06:38:13Z,FR,3,zaccharie risacher,200,2026-12-23T06:10:00Z,Hoops Rumors,"Mavericks Notes: Risacher, Lively, Irving, Flagg, May"
+2026-12-23T06:38:13Z,FR,4,football club des girondins de bordeaux,100,2026-12-23T06:10:00Z,L'Équipe,Benoît Trémoulinas raconte les coulisses de son retour à Bordeaux : « Je n'ai pas envie d'arriver en mode guinguette »
+2026-12-23T06:38:13Z,FR,5,julian bugier,200,2026-12-23T06:00:00Z,Toutelatele,"Mélanie Taravant remplace Julian Bugier, les premiers résultats d’audience sont sans appel"
+2026-12-23T06:38:13Z,FR,6,guillaume cizeron,200,2026-12-23T06:00:00Z,L'Équipe,"Laurence Fournier Beaudry et Guillaume Cizeron annoncés aux Championnats d'Europe, Kevin Aymoz sélectionné"
+2026-12-23T06:38:13Z,FR,7,tout le monde veut prendre sa place tout le monde veut prendre sa place,200,2026-12-23T06:00:00Z,Télé-Loisirs,"Cyril Féraud retrouve six anciens candidats de Tout le monde veut prendre sa place pour un numéro très spécial : ""Je suis un peu ému de vous revoir"" (VIDEO)"
+2026-12-23T06:38:13Z,FR,8,états-unis,1000,2026-12-23T05:50:00Z,Le Monde.fr,"Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente"
+2026-12-23T06:38:13Z,FR,9,horoscope 2027,200,2026-12-23T05:40:00Z,Midi Libre,"Horoscope 2027 : vous êtes Taureau ? Amour, argent, santé, travail… Voici ce qui vous attend pour l’année à venir selon notre voyante"
+2026-12-23T06:38:13Z,FR,10,paul el kharrat,500,2026-12-23T05:40:00Z,Yahoo Actualités,Danse avec les Stars : un célèbre champion des 12 coups de midi recalé au casting
+2026-12-23T06:38:13Z,IT,1,arena,100,2026-12-23T06:20:00Z,Il Gazzettino,Reyer fa causa al Comune per la maxi concessione dell'Arena al Bosco dello Sport: «Diritti e bolli troppo alti»
+2026-12-23T06:38:13Z,IT,2,ansa news,1000,2026-12-23T06:20:00Z,BimbiSanieBelli,Contagi Covid in aumento prima delle feste: come si comporta la variante PJ.2.1
+2026-12-23T06:38:13Z,IT,3,patrice evra,100,2026-12-23T06:10:00Z,TUTTOmercatoWEB,"""Non è più grande del Manchester United"": l'ex Evra caccia via Bruno Fernandes a gennaio"
+2026-12-23T06:38:13Z,IT,4,tutto per la mia famiglia serie turca,2000,2026-12-23T06:00:00Z,Mediaset Infinity,"Tutto per la mia famiglia, quando inizia la terza stagione: anticipazioni"
+2026-12-23T06:38:13Z,IT,5,spagna,500,2026-12-23T06:00:00Z,BiciDaStrada,Pogačar sul Coll de Rates denunciato per contromano: noi ciclisti possiamo pretendere rispetto se non lo diamo?
+2026-12-23T06:38:13Z,IT,6,ceto medio,200,2026-12-23T05:50:00Z,L'Eurispes,"Ceto medio, chi ne fa parte e che cosa cambia con il taglio dell’Irpef"
+2026-12-23T06:38:13Z,IT,7,ponte sullo stretto di messina,200,2026-12-23T05:40:00Z,Automoto.it,"Ponte sullo Stretto, l'incognita treni sui cavi d'acciaio: lo studio che può allungare i test fino a 3 anni"
+2026-12-23T06:38:13Z,IT,8,aleksander čeferin,100,2026-12-23T05:40:00Z,Yahoo Sports,Ceferin questions Russia’s sporting exile
+2026-12-23T06:38:13Z,IT,9,tgcom,200,2026-12-23T05:30:00Z,Tgcom24,"Martina Colombari: ""La mia prima volta fu con Alberto Tomba, domiva nella mia cameretta a Riccione"""
+2026-12-23T06:38:13Z,IT,10,comozero,200,2026-12-23T05:20:00Z,ComoZero,"Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c'è chi vuole salvarli"
+2026-12-23T06:38:13Z,ES,1,víctor manuel,500,2026-12-23T06:30:00Z,El Mundo,"Víctor Manuel: ""No llamaré estúpido a nadie que haya votado a Abascal"""
+2026-12-23T06:38:13Z,ES,2,huelga aeropuerto barcelona,100,2026-12-23T06:10:00Z,EL PAÍS,Los trabajadores de los controles de seguridad del aeropuerto de Barcelona desconvocan la huelga
+2026-12-23T06:38:13Z,ES,3,ciberataque,2000,2026-12-23T05:30:00Z,INCIBE,INCIBE recuerda cómo reforzar la ciberseguridad ante los recientes ciberataques
+2026-12-23T06:38:13Z,ES,4,playstation store,200,2026-12-23T05:30:00Z,VidaExtra,PlayStation Store arranca sus Rebajas de enero con miles de descuentos y estos nueve juegazos de PS5 y PS4 por menos de 10 euros
+2026-12-23T06:38:13Z,ES,5,basket zaragoza,200,2026-12-23T05:20:00Z,Basket Zaragoza |,La fuerza del grupo nos da otra victoria
+2026-12-23T06:38:13Z,ES,6,xavier garcía albiol,500,2026-12-23T05:00:00Z,EL PAÍS,Una respuesta necesaria
+2026-12-23T06:38:13Z,ES,7,aday mara,200,2026-12-23T05:00:00Z,Diario AS,"Aday cumple; Oklahoma, no"
+2026-12-23T06:38:13Z,ES,8,sarah santaolalla,1000,2026-12-23T04:50:00Z,El Correo,La Séptima rectifica una información emitida en el programa de Sarah Santaolalla
+2026-12-23T06:38:13Z,ES,9,muere clint eastwood,500,2026-12-23T04:50:00Z,Cadena SER,"Muere a los 96 años Clint Eastwood, la leyenda del western que cambió la industria cinematográfica"
+2026-12-23T06:38:13Z,ES,10,hola,1000,2026-12-23T04:30:00Z,HOLA,"Blanca Romero nos habla de su ruptura con Quique Sánchez Flores: ""La última vez que hablé con él fue el día antes de ir a televisión. O hay boda o no le veo en mi vida"""
+2026-12-23T06:38:13Z,NL,1,micron technology,100,2026-12-23T06:20:00Z,Seeking Alpha,Micron: The Beginning Of The End (NASDAQ:MU)
+2026-12-23T06:38:13Z,NL,2,vliegdekschip,100,2026-12-23T06:20:00Z,Business AM,Nieuw Chinees supervliegdekschip lijkt in vrijwel alle opzichten te kunnen wedijveren met de Amerikaanse USS Gerald R. Ford
+2026-12-23T06:38:13Z,NL,3,clint eastwood overleden,500,2026-12-23T06:10:00Z,AD.nl,Acteur en regisseur Clint Eastwood op 96-jarige leeftijd overleden
+2026-12-23T06:38:13Z,NL,4,peter bosz,2000,2026-12-23T05:40:00Z,AD.nl,"LIVE eredivisie | PSV na bevrijdende goal op zoek naar meer in eigen huis, PEC krijgt kans via Van Hooijdonk"
+2026-12-23T06:38:13Z,NL,5,koning,500,2026-12-23T05:40:00Z,AD.nl,Koning houdt kersttoespraak in Blauwe Salon in Huis ten Bosch
+2026-12-23T06:38:13Z,NL,6,nieuwe trainer feyenoord,1000,2026-12-23T05:40:00Z,Rijnmond,Wie haalt Rigaux naar Feyenoord? Zijn verleden bij Club Brugge biedt aanknopingspunten
+2026-12-23T06:38:13Z,NL,7,boer zoekt vrouw,500,2026-12-23T05:20:00Z,kliknieuwsveghel.nl,Wel of geen liefde voor Tessa uit Boer zoekt Vrouw?
+2026-12-23T06:38:13Z,NL,8,thom van bergen,200,2026-12-23T05:10:00Z,Voetbal International,Manchester United of Liverpool? Thom van Bergen laat zich niet gek maken
+2026-12-23T06:38:13Z,NL,9,voetbalzone,200,2026-12-23T04:40:00Z,Voetbalzone,"Van der Vaart: 'Zijn traptechniek is een van de mooiste ooit, maar ik was wel veel beter dan hij'"
+2026-12-23T06:38:13Z,NL,10,rosmalen,200,2026-12-23T04:30:00Z,Brabants Dagblad,Zware botsing in Rosmalen: vier slachtoffers naar het ziekenhuis
+2026-12-23T06:38:13Z,BR,1,mercado da bola 2027,200,2026-12-23T04:20:00Z,UOL,"Mercado: Fla estuda troca com Grêmio, São Paulo acerta com zagueiro e mais"
+2026-12-23T06:38:13Z,BR,2,cooper flagg,2000,2026-12-23T04:10:00Z,ESPN,Dallas Mavericks vs. Golden State Warriors: Game Highlights
+2026-12-23T06:38:13Z,BR,3,novela quem ama cuida,100,2026-12-23T04:10:00Z,O GLOBO,'Quem ama cuida': Fábia acoberta Ulisses para a polícia
+2026-12-23T06:38:13Z,BR,4,patrick stewart,100,2026-12-23T03:40:00Z,The Guardian,Letter: Sir Patrick Stewart obituary
+2026-12-23T06:38:13Z,BR,5,litoral,100,2026-12-23T03:20:00Z,UOL Notícias,Carlos Madeiro: PF e Marinha investigam origem de óleo em praias do Nordeste; casos reduzem
+2026-12-23T06:38:13Z,BR,6,bam margera,200,2026-12-23T03:10:00Z,TMZ,Bam Margera Arrested At Florida Gas Station
+2026-12-23T06:38:13Z,BR,7,aday mara,100,2026-12-23T03:00:00Z,Thunderous Intentions,Aday Mara is rewriting a tired stereotype that's followed him since draft day
+2026-12-23T06:38:13Z,BR,8,isaiah joe,100,2026-12-23T03:00:00Z,BeritaJejaring.co.id,Isaiah Joe Expands His Role Before Facing Former Team in OKC
+2026-12-23T06:38:13Z,BR,9,navidad,500,2026-12-23T02:50:00Z,Fundación Mapfre,¡Nuestros mejores deseos para esta Navidad! %
+2026-12-23T06:38:13Z,BR,10,paquitas,200,2026-12-23T02:50:00Z,Globo,Encontro de Paquitas! Bianca Rinaldi e Andréa Veiga curtem praia no Rio; fotos
+2026-12-23T06:38:13Z,MX,1,sorteos lotería nacional,200,2026-12-23T06:20:00Z,El Sol de México,Lotería Nacional: el Gordo de Navidad y el Sorteo Magno de Año Nuevo
+2026-12-23T06:38:13Z,MX,2,max christie,100,2026-12-23T06:00:00Z,NBA.com,Zaccharie Risacher hits from way downtown
+2026-12-23T06:38:13Z,MX,3,morez johnson jr.,100,2026-12-23T06:00:00Z,,
+2026-12-23T06:38:13Z,MX,4,charles bassey,100,2026-12-23T05:50:00Z,FanSided,"Davion Mitchell, Cedric Coward and the top Most Improved Player candidates"
+2026-12-23T06:38:13Z,MX,5,daniel gafford,100,2026-12-23T05:30:00Z,Limapagi,Daniel Gafford Takes Dallas News on Mavericks Game Commute
+2026-12-23T06:38:13Z,MX,6,brandin podziemski,200,2026-12-23T05:00:00Z,NBC Sports Bay Area & California,Warriors' Yaxel Lendeborg lauds Brandin Podziemski as a ‘natural-born leader'
+2026-12-23T06:38:13Z,MX,7,temperatura,500,2026-12-23T04:40:00Z,El Mañana de Nuevo Laredo,"Clima en Nuevo Laredo: temperaturas en picada, ¿estamos cerca de los 0 grados?"
+2026-12-23T06:38:13Z,MX,8,yaxel lendeborg,200,2026-12-23T04:30:00Z,Bolavip US,Yaxel Lendeborg matches Magic Johnson milestone LeBron James and Michael Jordan did not reach
+2026-12-23T06:38:13Z,MX,9,tris clásico de hoy,100,2026-12-23T04:10:00Z,Sin Embargo,"Resultados de la Lotería Nacional del lunes 21 de diciembre: Progol, Chispazo y Tris"
+2026-12-23T06:38:13Z,MX,10,cooper flagg,5000,2026-12-23T04:00:00Z,ESPN,Dallas Mavericks vs. Golden State Warriors: Game Highlights
+2026-12-23T06:38:13Z,IN,1,अवकाश,200,2026-12-23T06:20:00Z,Navbharat Live,"दुर्ग के 4 निकायों में कल मतदान, 744 केंद्रों पर 746 प्रत्याशियों की किस्मत दांव पर"
+2026-12-23T06:38:13Z,IN,2,అమ్రేలి,200,2026-12-23T06:20:00Z,TV9 Telugu,"ముందు మహిళలు, వెనుక ఆడ సింహం.. ఒక్క చూపుతో దృశ్యం తలకిందులు!"
+2026-12-23T06:38:13Z,IN,3,nayara petrol price,200,2026-12-23T06:20:00Z,The Hindu,"Nayara Energy cuts petrol price by ₹5, diesel by ₹3"
+2026-12-23T06:38:13Z,IN,4,सुचित्रा बांदेकर,200,2026-12-23T06:20:00Z,,
+2026-12-23T06:38:13Z,IN,5,డీజిల్,500,2026-12-23T06:10:00Z,Eenadu,"పెట్రోల్‌, డీజిల్‌ ధరలు తగ్గించిన నయారా |"
+2026-12-23T06:38:13Z,IN,6,haiwaan,200,2026-12-23T06:10:00Z,Asianet News Malayalam,"മുടക്കിയത് 130 കോടി, നേടിയത് 15 കോടി ! പ്രിയദർശന്റെ 'ഹൈവാൻ' ഇനി ഒടിടിയിൽ"
+2026-12-23T06:38:13Z,IN,7,ভারতীয় রেল,500,2026-12-23T06:00:00Z,News18 Bengali,"Indian Railways: ভিভিআইপি কালচার নয়, বন্ধ হতে চলেছে ভারতীয় রেলের সেলুন কোচ"
+2026-12-23T06:38:13Z,IN,8,રાશિ,200,2026-12-23T05:50:00Z,Sandesh,"Jupiter Transit 2027: Guru Enters Cancer, Leo and Virgo, Bringing Career Growth, Wealth"
+2026-12-23T06:38:13Z,IN,9,ಭಾರತ ಕ್ರಿಕೆಟ್ ನಿಯಂತ್ರಣ ಮಂಡಳಿ,200,2026-12-23T05:50:00Z,Asianet News Kannada,"ಐಪಿಎಲ್ 2027ರಲ್ಲಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಪಂದ್ಯ ವೀಕ್ಷಿಸುವ ಫ್ಯಾನ್ಸ್‌ಗೆ ಭರ್ಜರಿ ಕೊಡುಗೆ, ಬಿಸಿಸಿಐ ಘೋಷಣೆ"
+2026-12-23T06:38:13Z,IN,10,jahid ahmed hdfc bank exit,200,2026-12-23T05:50:00Z,ET BrandEquity,Jahid Ahmed moves on from HDFC Bank after over 11 years
+2026-12-23T06:38:13Z,JP,1,クーパー・フラッグ,200,2026-12-23T06:10:00Z,Yahoo!ニュース,NBA史上６人目、10代でのトリプルダブルを達成したフラッグだが、本人は10ターンオーバーを反省「この試合から学びを得た」＜DUNKSHOOT＞（THE DIGEST）
+2026-12-23T06:38:13Z,JP,2,ウォール街,200,2026-12-23T06:00:00Z,Yahoo!ニュース,ウォール街が突然の強気転換、「80/80デー」2日連続は底入れの合図か
+2026-12-23T06:38:13Z,JP,3,軽スーパーハイトワゴン,200,2026-12-23T05:50:00Z,くるまのニュース,新車196万円！ 日産「スライドドアワゴン」がすごい…カクカクボディに精悍な顔つき＆快適装備が充実した「最新ルークス ハイウェイスター」に注目
+2026-12-23T06:38:13Z,JP,4,セダン,1000,2026-12-23T05:50:00Z,Yahoo!ニュース,チェーンが巻けない大径タイヤの闇！ 新型「カムリ」は16インチで9万6800円安！ 「プリウス」「クラウンスポーツ」にも潜むチェーン装着の盲点（MotorFan）
+2026-12-23T06:38:13Z,JP,5,佐藤都志也,100,2026-12-23T05:50:00Z,,
+2026-12-23T06:38:13Z,JP,6,フリーエージェント,1000,2026-12-23T05:40:00Z,Yahoo!ニュース,大谷翔平は「史上最高のFA契約になる可能性」 10年1131億円、生み出す「莫大な収益」…米指摘（Full-Count）
+2026-12-23T06:38:13Z,JP,7,スズキ,1000,2026-12-23T05:40:00Z,Yahoo!ニュース,スズキの軽トラック『キャリイ』、パキスタンで発売 日本の軽そのままのエンジンとサイズで（レスポンス）
+2026-12-23T06:38:13Z,JP,8,高速鉄道,200,2026-12-23T05:30:00Z,ダイヤモンド・オンライン,残念ですが「だから中国が悪い」じゃ勝てません…インドネシアが日本製の中古電車→中国製の新造列車にシフトした深層
+2026-12-23T06:38:13Z,JP,9,博多大吉,2000,2026-12-23T05:20:00Z,,
+2026-12-23T06:38:13Z,JP,10,奥田芙美代,2000,2026-12-23T05:10:00Z,,
+2026-12-23T06:38:13Z,BD,1,ঘোড়া,2000,2026-12-23T06:10:00Z,The Daily Ittefaq,কোটি টাকা দামের ১২ ঘোড়া এলো ভারত থেকে
+2026-12-23T06:38:13Z,BD,2,স্বাধীনতার ঘোষণা,200,2026-12-23T06:00:00Z,প্রথম আলো,"নতুন বইয়ে নতুন আঙ্গিকে মুক্তিযুদ্ধের ইতিহাসের বর্ণনা, কী আছে তাতে, আগে কী ছিল"
+2026-12-23T06:38:13Z,BD,3,gpt 6.2 cyber,100,2026-12-23T06:00:00Z,OpenAI,Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+2026-12-23T06:38:13Z,BD,4,শ্রমিক,100,2026-12-23T06:00:00Z,Anandabazar Patrika,"আসানসোলের পর দুর্গাপুর! ইস্পাত কারখানায় গ্যাস লিক করে মৃত্যু চার শ্রমিকের, কয়েক জন ভর্তি হাসপাতালে"
+2026-12-23T06:38:13Z,BD,5,গ্রিন কার্ড,100,2026-12-23T05:30:00Z,RTV News,"নাগরিকত্বের আবেদনে নতুন নিয়ম, দিতে হবে সামাজিক যোগাযোগমাধ্যমের তথ্যও"
+2026-12-23T06:38:13Z,BD,6,ইসরাইল,200,2026-12-23T04:30:00Z,Daily Naya Diganta,ক্ষমতা ছাড়ার আগে ইরানে হামলার নির্দেশ দিয়েছিলেন নেতানিয়াহু!
+2026-12-23T06:38:13Z,BD,7,শেখ হাসিনার,2000,2026-12-23T04:00:00Z,BBC,"শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?"
+2026-12-23T06:38:13Z,BD,8,clint eastwood,500,2026-12-23T03:20:00Z,BBC,Hollywood titan Clint Eastwood dies aged 96 as tributes pour in for 'legendary filmmaker'
+2026-12-23T06:38:13Z,BD,9,চাকরি,500,2026-12-23T02:40:00Z,The Daily Ittefaq,"সরকারি চাকরিতে বয়সসীমা ৩৫ করার দাবি, প্রতিমন্ত্রীর সঙ্গে বৈঠকে ‘কোনো সিদ্ধান্ত নেওয়া হয়নি’"
+2026-12-23T06:38:13Z,BD,10,christmas 2026,200,2026-12-23T02:30:00Z,The New York Times,White Christmas: See If Your City Is Forecast for Snow
