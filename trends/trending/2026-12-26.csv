@@ -1680,3 +1680,143 @@ fetched_at,geo,rank,query,approx_traffic,published_at,news_source,news_title
 2026-12-26T11:38:14Z,BD,8,found,200,2026-12-26T09:30:00Z,ABC7 New York,"Body of 5-year-old boy missing on Staten Island found in NY Harbor, police sources say"
 2026-12-26T11:38:14Z,BD,9,aaradhya bachchan,100,2026-12-26T09:30:00Z,Gulf News,"Amitabh Bachchan's granddaughter Aaradhya dances to 1974 hit, Shah Rukh Khan's son AbRam recreates DDLJ"
 2026-12-26T11:38:14Z,BD,10,ফলাফল,1000,2026-12-26T09:10:00Z,Dainik Shiksha,মতিঝিল আইডিয়াল স্কুলে তিন শ্রেণির ভর্তি পরীক্ষার ফল প্রকাশ
+2026-12-26T12:38:16Z,US,1,un,100,2026-12-26T12:20:00Z,CNN,UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?
+2026-12-26T12:38:16Z,US,2,ford,200,2026-12-26T12:20:00Z,WSJ,Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint
+2026-12-26T12:38:16Z,US,3,walmart.com,100,2026-12-26T12:20:00Z,USA Today,"The Beanie Factory brings Cleveland-knit winter hats to more than 1,200 Walmart stores nationwide"
+2026-12-26T12:38:16Z,US,4,fox & friends,100,2026-12-26T12:10:00Z,Fox News,Santa Claus says he delivered to 700 million children in 400 million households
+2026-12-26T12:38:16Z,US,5,page six,100,2026-12-26T12:10:00Z,Page Six,Former child star shares heartwarming memories of working with Hollywood greats Robert Mitchum and John Wayne
+2026-12-26T12:38:16Z,US,6,chase brown,500,2026-12-26T12:00:00Z,NBC Sports,"Chase Brown (ankle) upgrades to full, questionable"
+2026-12-26T12:38:16Z,US,7,james madison football,100,2026-12-26T11:50:00Z,The Boston Globe,Pittsburgh and James Madison will swing for the fences at the Fenway Bowl
+2026-12-26T12:38:16Z,US,8,aston villa vs leeds,5000,2026-12-26T11:40:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,US,9,h1b news,100,2026-12-26T11:40:00Z,The Times of India,'This is the end of H-1B': Visa expert says H-1B visa holders should not move out of the US if the job is
+2026-12-26T12:38:16Z,US,10,guy ritchie,100,2026-12-26T11:40:00Z,MovieWeb,Amazon Scores Big in 2026 With Guy Ritchie's 8-Episode Reboot of a 139-Year-Old Franchise
+2026-12-26T12:38:16Z,GB,1,david strelec,200,2026-12-26T12:20:00Z,The Northern Echo,Middlesbrough forward closing in on January exit after permanent transfer bid
+2026-12-26T12:38:16Z,GB,2,simon levy,200,2026-12-26T12:20:00Z,Sky News,"Double killer Simon Levy a suspect in nine other incidents on public transport, police say"
+2026-12-26T12:38:16Z,GB,3,paul newman,200,2026-12-26T12:20:00Z,NewsBreak: Local News & Alerts,"Robert Redford Skipped ‘The Sting’ For 30 Years, But The Prank He Pulled On Paul Newman After It Was Never Forgotten"
+2026-12-26T12:38:16Z,GB,4,man utd news,200,2026-12-26T12:20:00Z,TEAMtalk,Lewis Hall to Man Utd from Newcastle update has just dropped
+2026-12-26T12:38:16Z,GB,5,500 million pound argos takeover,200,2026-12-26T12:10:00Z,Sky News,Argos buyer lines up £500m borrowing warchest
+2026-12-26T12:38:16Z,GB,6,james martin,200,2026-12-26T12:00:00Z,cwibc.co.id,James Martin Names Ynyshir His Favorite Restaurant Worldwide
+2026-12-26T12:38:16Z,GB,7,the argus,200,2026-12-26T12:00:00Z,Brighton and Hove News,Your top stories this year – February
+2026-12-26T12:38:16Z,GB,8,apple iphone update,1000,2026-12-26T11:50:00Z,The Independent,Apple issues urgent iPhone update to stop ‘extremely sophisticated attack’
+2026-12-26T12:38:16Z,GB,9,finland russia,2000,2026-12-26T11:50:00Z,The Guardian,Nato to bolster defences after suspected Russian missile shot down over Finland
+2026-12-26T12:38:16Z,GB,10,sheffield united vs middlesbrough,5000,2026-12-26T11:40:00Z,BBC,"Championship LIVE: Tteam news, match stats, score updates & live text commentary from across the Championship"
+2026-12-26T12:38:16Z,CA,1,vladimir poutine,100,2026-12-26T12:30:00Z,franceinfo,"""L'élection présidentielle française permettrait à Vladimir Poutine de changer l'équilibre des forces en Europe"", estime Garry Kasparov"
+2026-12-26T12:38:16Z,CA,2,sail,100,2026-12-26T12:30:00Z,The Guardian,Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes
+2026-12-26T12:38:16Z,CA,3,data breach,100,2026-12-26T12:10:00Z,SwiftCurrentOnline,Proposed class action filed over Loblaws data breach affecting 2 million Canadians
+2026-12-26T12:38:16Z,CA,4,lottomax,200,2026-12-26T12:00:00Z,VOCM,Winning $100K Lotto Max Ticket Sold in CBS
+2026-12-26T12:38:16Z,CA,5,aston villa vs leeds,1000,2026-12-26T11:50:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,CA,6,singer,200,2026-12-26T11:40:00Z,The Decoder,"Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all"
+2026-12-26T12:38:16Z,CA,7,yorkdale,100,2026-12-26T11:40:00Z,Global News,Global News at 5 & 6 Toronto
+2026-12-26T12:38:16Z,CA,8,journal de montréal,200,2026-12-26T11:30:00Z,Le Journal de Montréal,Les grands disparus de 2026: voici les personnalités québécoises et canadiennes qui nous ont quittés
+2026-12-26T12:38:16Z,CA,9,canada,2000,2026-12-26T11:10:00Z,Hockey Canada,World Juniors Preview: Canada vs. Switzerland
+2026-12-26T12:38:16Z,CA,10,cnn news,200,2026-12-26T11:10:00Z,People.com,CNN’s Abby Phillip Says She Has ‘All I Could Ever Ask for’ While Celebrating First Christmas as a Family of Four
+2026-12-26T12:38:16Z,AU,1,mitch marsh,200,2026-12-26T12:20:00Z,The Canberra Times,Cricket Australia poised to clear Marsh's PSL move
+2026-12-26T12:38:16Z,AU,2,lance morris,200,2026-12-26T11:50:00Z,cricket.com.au,'100 per cent ready': Ex-Test opener backs Morris for Baggy Green
+2026-12-26T12:38:16Z,AU,3,aston villa vs leeds,2000,2026-12-26T11:40:00Z,The Guardian,Premier League: 10 things to look out for this weekend
+2026-12-26T12:38:16Z,AU,4,mahli beardman,200,2026-12-26T11:00:00Z,NDTV Sports,"""Lost 60% Of Salary"": Rs 24 Crore IPL Star Reveals The Massive Mistake He Once Committed"
+2026-12-26T12:38:16Z,AU,5,elizabeth debicki,200,2026-12-26T11:00:00Z,,
+2026-12-26T12:38:16Z,AU,6,best movies 2026,200,2026-12-26T10:50:00Z,ABC News & Headlines – Australian Broadcasting Corporation,I watched dozens of new movies in 2026. Here are the best and the worst
+2026-12-26T12:38:16Z,AU,7,mark nawaqanitawase,100,2026-12-26T10:50:00Z,The Australian,‘Physical beast’: Eddie reveals how NRL transformed superstar Marky Mark
+2026-12-26T12:38:16Z,AU,8,carlton football club,100,2026-12-26T10:50:00Z,carltonfc.com.au,Year in review: Which AFL players re-signed with the Blues?
+2026-12-26T12:38:16Z,AU,9,hbo harry potter cast,100,2026-12-26T10:50:00Z,IMDb,"HBO Harry Potter TV Series Cast Salaries: How Much Are Hogwarts Professors Getting Paid? Dumbledore, Snape, Hagrid & McGonagall’s Potential Paychecks, Revealed!"
+2026-12-26T12:38:16Z,AU,10,nuclear test,500,2026-12-26T10:40:00Z,Ynetnews,Hidden for 58 years: Apollo 8 photographed Chinese nuclear explosion from space
+2026-12-26T12:38:16Z,DE,1,flughafen,2000,2026-12-26T12:20:00Z,DIE ZEIT,Asyl: Mutter und Tochter offenbar nach Syrien abgeschoben
+2026-12-26T12:38:16Z,DE,2,michel aus lönneberga heute,500,2026-12-26T12:20:00Z,TV Movie,Immer dieser Michel - Michel in der Suppenschüssel am 26. Dezember 2026 um 12:10 Uhr auf ZDF
+2026-12-26T12:38:16Z,DE,3,jutta leerdam,200,2026-12-26T12:20:00Z,HLN,Bokslegende Freddy De Kerpel snoeihard voor ‘shitshow’ van Jake Paul: “Een kaakslag voor al die echte boksers die wel goed zijn”
+2026-12-26T12:38:16Z,DE,4,vater,500,2026-12-26T12:10:00Z,Merkur.de,Ehefrau starb mit 30 Jahren: Alleinerziehender Vater kämpft für vier Kinder
+2026-12-26T12:38:16Z,DE,5,nico hülkenberg,500,2026-12-26T12:00:00Z,F1-Insider.com,Betrugsprozess gegen Ex-Formel-1-Star! Brisante Details um Hülkenberg
+2026-12-26T12:38:16Z,DE,6,kevin costner,200,2026-12-26T12:00:00Z,Collider,Netflix Officially Says Goodbye to Kevin Costner’s Near-Perfect Fantasy
+2026-12-26T12:38:16Z,DE,7,léonie perry,200,2026-12-26T11:50:00Z,SPORT1,Athletin gegen ihren Willen in Klinik: „Konnte es allein nicht schaffen“
+2026-12-26T12:38:16Z,DE,8,aston villa – leeds,2000,2026-12-26T11:40:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,DE,9,galatasaray istanbul,200,2026-12-26T11:40:00Z,Fanatik,Galatasaray'da Victor Osimhen farkı! Sakatlığı bile zirveye çıkmasına engel olamadı
+2026-12-26T12:38:16Z,DE,10,patrice aminati,1000,2026-12-26T11:30:00Z,RTL.de,Patrice Aminati: Neue Metastasen - Ärzte planen Gehirn-OP
+2026-12-26T12:38:16Z,FR,1,bradley barcola,500,2026-12-26T12:20:00Z,Foot Mercato,"La grande promesse de José Mourinho à Yan Diomandé, les coulisses du début de saison mitigé de Bradley Barcola"
+2026-12-26T12:38:16Z,FR,2,trappes,200,2026-12-26T12:20:00Z,Le Monde.fr,"Après l’attentat de Trappes, le poison du racisme à Lisieux"
+2026-12-26T12:38:16Z,FR,3,larry tanenbaum,200,2026-12-26T12:10:00Z,MadeInFoot,"ASSE - Le propriétaire des Verts, Larry Tanenbaum, pourrait faire partie du rachat d'un autre club"
+2026-12-26T12:38:16Z,FR,4,mercato,200,2026-12-26T12:10:00Z,Eurosport,Arsenal pourrait réactiver la piste Vinicius Jr en janvier
+2026-12-26T12:38:16Z,FR,5,l'indépendant,200,2026-12-26T12:00:00Z,L'Indépendant,"Dominé par l'histoire de Pierre Sablé ""papa à 91 ans"", voici le TOP3 des vidéos de L'Indépendant les plus vues en 2026"
+2026-12-26T12:38:16Z,FR,6,quai rauba capeu,500,2026-12-26T12:00:00Z,Nice-Matin,Il fait un malaise au volant sur le bord de mer et percute plusieurs piétons à Nice
+2026-12-26T12:38:16Z,FR,7,raffinerie,500,2026-12-26T11:50:00Z,,
+2026-12-26T12:38:16Z,FR,8,aston villa – leeds united,5000,2026-12-26T11:40:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,FR,9,pêche,1000,2026-12-26T11:30:00Z,L'Indépendant,Cartes de pêche 2027 dans l’Aude : quels sont les tarifs et comment faire des économies ?
+2026-12-26T12:38:16Z,FR,10,retraite complémentaire agirc arrco,1000,2026-12-26T11:30:00Z,Capital.fr,"Agirc-Arrco : votre pension de janvier n'arrivera pas le 1er, la date du virement et le calendrier complet de 2027"
+2026-12-26T12:38:16Z,IT,1,modena palermo,100,2026-12-26T12:20:00Z,La Gazzetta dello Sport,Pronostico Modena-Palermo quote sfida 19ª giornata Serie B
+2026-12-26T12:38:16Z,IT,2,club brugge - charleroi,1000,2026-12-26T12:00:00Z,Odds Scanner,"Club Brugge KV vs Charleroi – Prediction, Where to Watch, Kick-off Time and Lineups 26-12"
+2026-12-26T12:38:16Z,IT,3,danilo petrucci,200,2026-12-26T12:00:00Z,Motorcycle Sports,"Danilo Petrucci ammette di aver voluto ritirarsi, firma un contratto con Yamaha MotoAmerica"
+2026-12-26T12:38:16Z,IT,4,oroscopo 2027 capricorno,500,2026-12-26T12:00:00Z,Leggo.it,"Oroscopo della settimana dal 28 dicembre al 3 gennaio: più chiarezza organizzativa e intuizioni. Capricorno lucido, Scorpione magnetico,..."
+2026-12-26T12:38:16Z,IT,5,aston villa - leeds,1000,2026-12-26T11:40:00Z,Sky Sports,"Aston Villa vs Leeds LIVE! Premier League match updates, news and score"
+2026-12-26T12:38:16Z,IT,6,aumento stipendio docenti gennaio 2027,500,2026-12-26T11:40:00Z,,
+2026-12-26T12:38:16Z,IT,7,l'unione monregalese,200,2026-12-26T11:30:00Z,La Stampa,"Incidente a Montegrosso d’Asti nel giorno di Natale, grave un bimbo di 4 anni"
+2026-12-26T12:38:16Z,IT,8,emma heming,200,2026-12-26T11:30:00Z,BBC,Bruce Willis' wife Emma Heming Willis calls for US national dementia registry
+2026-12-26T12:38:16Z,IT,9,mazzarri,200,2026-12-26T11:30:00Z,La Gazzetta dello Sport,"Mazzarri esonerato dall'Iraklis Salonicco, fatali le tre sconfitte di fila in campionato"
+2026-12-26T12:38:16Z,IT,10,scompiglio,5000,2026-12-26T11:10:00Z,La Gazzetta dello Sport,Trovato morto Jonatan Bartoletti detto Scompiglio: il fantino del Palio di Siena aveva 45 anni
+2026-12-26T12:38:16Z,ES,1,daniel radcliffe,2000,2026-12-26T12:30:00Z,BBC,Harry Potter fans and critics give their verdicts on new TV show
+2026-12-26T12:38:16Z,ES,2,electricidad,500,2026-12-26T12:10:00Z,EFE - Agencia de noticias,Las renovables pierden peso en la producción eléctrica de Canarias en 2026
+2026-12-26T12:38:16Z,ES,3,audiencia,100,2026-12-26T12:10:00Z,El Mundo,"El discurso del Rey toca suelo histórico de audiencia, pero recupera un terreno que había perdido desde la pandemia"
+2026-12-26T12:38:16Z,ES,4,neymar,200,2026-12-26T12:00:00Z,SPORT,"Neymar (34 años), sobre su patrimonio: 'Cuando gané tanto dinero con el fútbol que pude comprar una casa para mi familia realmente me di cuenta. Fue una sensación muy agradable'"
+2026-12-26T12:38:16Z,ES,5,incendi,200,2026-12-26T12:00:00Z,Radiotelevisión del Principado de Asturias,Dos incendios en viviendas en Llanes y Sotrondio
+2026-12-26T12:38:16Z,ES,6,aston villa - leeds,2000,2026-12-26T11:40:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,ES,7,josé mourinho,500,2026-12-26T11:40:00Z,SPORT,Mensaje de Alexander-Arnold a Mourinho y el Madrid
+2026-12-26T12:38:16Z,ES,8,marc márquez i alentà,200,2026-12-26T11:40:00Z,LaSexta,"El mito de MotoGP que ""avisa"" con Bezzecchi: ""Ha sido más rápido que Márquez"""
+2026-12-26T12:38:16Z,ES,9,almudena cid,200,2026-12-26T11:40:00Z,Diez Minutos ES,Almudena Cid tiene un plan para el día de Navidad en un lugar idílico
+2026-12-26T12:38:16Z,ES,10,medicamento,200,2026-12-26T11:40:00Z,Listín Diario,Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer
+2026-12-26T12:38:16Z,NL,1,aston villa vs leeds,200,2026-12-26T12:20:00Z,Sky Sports,"Aston Villa vs Leeds LIVE! Premier League match updates, news and score"
+2026-12-26T12:38:16Z,NL,2,canada,100,2026-12-26T12:20:00Z,The Hollywood Reporter,"With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026"
+2026-12-26T12:38:16Z,NL,3,emmen,500,2026-12-26T12:10:00Z,DVHN,Verpleegkundigen uit Emmen zijn met deze kerstgroet een wereldwijde hit op Instagram en Tiktok
+2026-12-26T12:38:16Z,NL,4,bekende nederlander,200,2026-12-26T12:10:00Z,,
+2026-12-26T12:38:16Z,NL,5,tanker,200,2026-12-26T12:10:00Z,Мілітарний,Finland Prevented Damage to Undersea Cables by Shadow Fleet Tanker
+2026-12-26T12:38:16Z,NL,6,veldrijden,200,2026-12-26T12:10:00Z,Sporza,LIVESTREAM (13.30 uur): Brand en Alvarado dagen Wereldbekerleidster Casasola uit in Gavere
+2026-12-26T12:38:16Z,NL,7,ninochello,500,2026-12-26T12:00:00Z,de Stentor,"Gecrashte BMW hangt in sloot met touw eraan, realityster uit Andy & Melisa haalt auto op"
+2026-12-26T12:38:16Z,NL,8,club brugge - charleroi,200,2026-12-26T12:00:00Z,Headliner.nl,LIVE (13.30u) - Met Virgili en Potts in de basis: Club Brugge gaat op zoek naar eindejaarsknaller tegen ongewijzigd Charleroi
+2026-12-26T12:38:16Z,NL,9,aanvaller,2000,2026-12-26T12:00:00Z,PSV Inside,Bruggink wijst naar PSV'er: 'Beste aanvaller'
+2026-12-26T12:38:16Z,NL,10,bart verbruggen,100,2026-12-26T12:00:00Z,Voetbalzone,Toptransfer in 2027? 'Hij is een geschenk uit de hemel voor Nederland'
+2026-12-26T12:38:16Z,BR,1,situação de inundação próxima ao rio santa maria,5000,2026-12-26T12:20:00Z,,
+2026-12-26T12:38:16Z,BR,2,ano novo,100,2026-12-26T12:20:00Z,G1,Réveillon no centro de Brasília terá apresentações dos cantores Léo Santana e Gabriela Rocha
+2026-12-26T12:38:16Z,BR,3,roque santeiro - edição especial,200,2026-12-26T12:20:00Z,Notícias da TV,"Resumo de Roque Santeiro: Próximo capítulo da novela, sábado, 26 de dezembro"
+2026-12-26T12:38:16Z,BR,4,club brugge x charleroi,200,2026-12-26T12:00:00Z,Goal.com,Club Brugge x Sporting Charleroi ao vivo hoje: onde assistir na TV e pelo streaming?
+2026-12-26T12:38:16Z,BR,5,boxing day,200,2026-12-26T12:00:00Z,UOL,Rafael Reis: Boxing Day: Dia mais cheio do ano na Inglaterra tem 111 jogos em 10 horas
+2026-12-26T12:38:16Z,BR,6,rogério ceron,100,2026-12-26T12:00:00Z,Governo Federal,COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS
+2026-12-26T12:38:16Z,BR,7,aston villa,500,2026-12-26T11:50:00Z,The Guardian,Premier League: 10 things to look out for this weekend
+2026-12-26T12:38:16Z,BR,8,vera fischer,200,2026-12-26T11:40:00Z,O GLOBO,Rei da Pornochanchada lembra fim da parceria com Vera Fischer após lançá-la no cinema: 'Cachê elevado'
+2026-12-26T12:38:16Z,BR,9,agressão,200,2026-12-26T11:30:00Z,G1,Homem é esfaqueado ao tentar defender mulher de agressão do próprio companheiro em MG
+2026-12-26T12:38:16Z,BR,10,por você,500,2026-12-26T11:30:00Z,Gshow,"Vídeos do capítulo de 'Quem Ama Cuida' de sexta-feira, 25 de dezembro de 2026"
+2026-12-26T12:38:16Z,MX,1,grupo bronco muerte,200,2026-12-26T12:10:00Z,Univision,Bronco está de luto: lamentan la partida de famoso músico y querido compañero
+2026-12-26T12:38:16Z,MX,2,aston villa - leeds,1000,2026-12-26T11:50:00Z,The Guardian,Premier League: 10 things to look out for this weekend
+2026-12-26T12:38:16Z,MX,3,peso mexicano,100,2026-12-26T11:40:00Z,MILENIO,Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México
+2026-12-26T12:38:16Z,MX,4,championship,200,2026-12-26T09:00:00Z,The Bolton News,STRAIGHT FROM THE STANDS | Wanderers' wing dilemma for Burnley Boxing Day clash
+2026-12-26T12:38:16Z,MX,5,alud,200,2026-12-26T07:40:00Z,DW.com,Sube a 73 cifra de muertos en Perú por avalancha de lodo tras intensas lluvias
+2026-12-26T12:38:16Z,MX,6,christa pike,200,2026-12-26T07:10:00Z,The Washington Post,Sister details Christa Pike’s recovery after botched execution attempt
+2026-12-26T12:38:16Z,MX,7,leeds vs. fulham,100,2026-12-26T07:10:00Z,BBC,Follow Boxing Day's Premier League games live
+2026-12-26T12:38:16Z,MX,8,jennifer lawrence,200,2026-12-26T06:40:00Z,Bustle,18 Times Jennifer Lawrence Took A Major Red Carpet Fashion Risk
+2026-12-26T12:38:16Z,MX,9,hoy no circula 26 de diciembre 2026,500,2026-12-26T05:30:00Z,El Economista,Hoy No Circula sábado 26 de diciembre de 2026: ¿qué autos descansan en CDMX y Edomex?
+2026-12-26T12:38:16Z,MX,10,golden state,200,2026-12-26T05:00:00Z,NBC Sports Bay Area & California,Steph Curry shares advices he has given ‘curious' rookie Yaxel Lendeborg
+2026-12-26T12:38:16Z,IN,1,iqoo 16r,200,2026-12-26T12:20:00Z,GSMArena.com,iQOO 16R shows up in a carrier listing with a huge battery - GSMArena.com news
+2026-12-26T12:38:16Z,IN,2,bolton vs burnley,200,2026-12-26T12:20:00Z,BBC,Bolton Wanderers v Burnley: Championship stats & head-to-head
+2026-12-26T12:38:16Z,IN,3,weather new delhi,200,2026-12-26T12:00:00Z,The Hindu,"Delhi wakes up to foggy Christmas morning, air quality 'very poor'"
+2026-12-26T12:38:16Z,IN,4,sydney sixers vs brisbane heat,2000,2026-12-26T11:50:00Z,Nine.com.au,‘Absolute calamity’: Marnus run out in farcical fashion
+2026-12-26T12:38:16Z,IN,5,ప్రకాష్ రాజ్,200,2026-12-26T11:50:00Z,Eenadu,Prakash Raj: కొత్తగూడెం వచ్చా.. మీరే మిస్సింగ్‌.. ప్రకాశ్‌రాజ్‌ వీడియో
+2026-12-26T12:38:16Z,IN,6,শাহরুখ খান,200,2026-12-26T11:50:00Z,Anandabazar Patrika,দুর্গাপুজোর আবহে মহিলাদের সঙ্গে শাহরুখের মারপিটের দৃশ্য বাদ! বিতর্কের মাঝে ঘোষণা ‘কিং’ পরিচালকের
+2026-12-26T12:38:16Z,IN,7,india vs sri lanka 3rd t20,200,2026-12-26T11:50:00Z,Cricbuzz,"India vs Sri Lanka, 3rd T20I: Preview"
+2026-12-26T12:38:16Z,IN,8,aston villa vs leeds,5000,2026-12-26T11:40:00Z,The Guardian,Aston Villa v Leeds United: Premier League – live
+2026-12-26T12:38:16Z,IN,9,बस,1000,2026-12-26T11:40:00Z,India TV Hindi,"दिल्ली के कालकाजी में प्राइवेट बस का कहर, लोटस टेंपल के बाहर खड़े लोगों को कुचला"
+2026-12-26T12:38:16Z,IN,10,പോലീസ്,2000,2026-12-26T11:40:00Z,Manorama Online,കുംഭമേള വൈറൽ താരത്തിന്‍റെ ഭർത്താവ് ആലുവയിൽ അറസ്റ്റിൽ; ഫ്ലാറ്റിൽനിന്നു ചാടി രക്ഷപ്പെടാൻ ശ്രമം
+2026-12-26T12:38:16Z,JP,1,高木菜那,200,2026-12-26T12:20:00Z,,
+2026-12-26T12:38:16Z,JP,2,板垣瑞生,100,2026-12-26T12:20:00Z,,
+2026-12-26T12:38:16Z,JP,3,薬屋のひとりごと 実写,2000,2026-12-26T12:10:00Z,Yahoo!ニュース,実写版『薬屋のひとりごと』“猫猫の父”キャストにファン注目「雰囲気ぴったり」「アニメ版ビジュに近い」（マグミクス）
+2026-12-26T12:38:16Z,JP,4,個人向け国債,2000,2026-12-26T12:10:00Z,Yahoo!ファイナンス,【2026年12月】個人向け国債・固定3年とSBJ銀行の3年定期預金、100万円なら利息はいくら違う？
+2026-12-26T12:38:16Z,JP,5,aマッソ,200,2026-12-26T12:10:00Z,,
+2026-12-26T12:38:16Z,JP,6,可児市,100,2026-12-26T12:10:00Z,岐阜新聞デジタル,搾りたての新酒、飲み比べ楽しむ 可児市の林酒造で恒例の蔵開き
+2026-12-26T12:38:16Z,JP,7,ニーサ,100,2026-12-26T12:10:00Z,東洋経済オンライン,2027年の米国株､注目すべきセクターは？全11業種の収益ドライバーと投資戦略を探る
+2026-12-26T12:38:16Z,JP,8,gdp,200,2026-12-26T12:00:00Z,Japan Today,Japan faces major fiscal challenge as tax cuts add to budget pressures
+2026-12-26T12:38:16Z,JP,9,浅田真央,1000,2026-12-26T12:00:00Z,Yahoo!ニュース,「見惚れてしまう」 36歳になった浅田真央の“色褪せぬ技術”に絶賛 コスプレ姿でも「所作素敵」（THE ANSWER）
+2026-12-26T12:38:16Z,JP,10,aston villa vs leeds,200,2026-12-26T12:00:00Z,The Guardian,Premier League: 10 things to look out for this weekend
+2026-12-26T12:38:16Z,BD,1,মার্কিন যুক্তরাষ্ট্র,200,2026-12-26T12:20:00Z,প্রথম আলো,"কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ, বাড়ছে হামলার আশঙ্কা"
+2026-12-26T12:38:16Z,BD,2,দৈনিক প্রথম আলো,500,2026-12-26T12:20:00Z,New York Voice Bangla,"বিএনপি-জামায়াতের বেলায় ‘হত্যার রাজনীতি’, আ.লীগের লকডাউনে বাসে আগুনেও শুধু ‘দুর্বৃত্ত’: প্রথম আলোর শিরোনাম নিয়ে প্রশ্ন"
+2026-12-26T12:38:16Z,BD,3,club brugge vs charleroi,200,2026-12-26T12:10:00Z,Odds Scanner,"Club Brugge KV vs Charleroi – Prediction, Where to Watch, Kick-off Time and Lineups 26-12"
+2026-12-26T12:38:16Z,BD,4,sheffield united vs middlesbrough,1000,2026-12-26T11:50:00Z,Sky Sports,"Sheffield United vs Middlesbrough LIVE! Championship match updates, score, stream and free highlights"
+2026-12-26T12:38:16Z,BD,5,গ্রেফতার,500,2026-12-26T11:50:00Z,Anandabazar Patrika,ঢাকায় বিমান থেকে নামতেই গ্রেফতার হাসিনার দলের তিন নেতা! শুক্রবার রাতের উড়ানে কলকাতা থেকে যান বাংলাদেশে
+2026-12-26T12:38:16Z,BD,6,shah rukh khan king movie,100,2026-12-26T11:50:00Z,IMDb,"Shah Rukh Khan's 'King' Sets Up Sequel, Aryan Khan's Cameo Revealed In Post-Credit Scene"
+2026-12-26T12:38:16Z,BD,7,aston villa vs leeds,5000,2026-12-26T11:40:00Z,FootballPredictions.com,"Aston Villa vs Leeds United Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)"
+2026-12-26T12:38:16Z,BD,8,ভিসা,200,2026-12-26T11:30:00Z,Jugantor,"যুক্তরাষ্ট্র ভ্রমণে স্থায়ী নিষেধাজ্ঞা, বাংলাদেশিদের যা বলল মার্কিন দূতাবাস"
+2026-12-26T12:38:16Z,BD,9,বেনাপোল,1000,2026-12-26T11:20:00Z,bdnews24.com,"বেনাপোল থেকে সব পথে বাস-ট্রেন বন্ধ, বিপাকে যাত্রীরা"
+2026-12-26T12:38:16Z,BD,10,sydney sixers vs brisbane heat standings,2000,2026-12-26T11:00:00Z,Cricket World,BBL16 Match Predictions: Sydney Sixers vs Brisbane Heat & Perth Scorchers vs Melbourne Stars – December 26
