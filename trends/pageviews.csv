@@ -433,6 +433,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Amazon_(company),4271
 2026-12-24,en.wikipedia,Amazon_(company),3511
 2026-12-25,en.wikipedia,Amazon_(company),3294
+2026-12-26,en.wikipedia,Amazon_(company),3413
 2026-10-01,en.wikipedia,Amazon_Kindle,1071
 2026-10-02,en.wikipedia,Amazon_Kindle,1247
 2026-10-03,en.wikipedia,Amazon_Kindle,972
@@ -606,6 +607,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Apple_Watch,592
 2026-12-24,en.wikipedia,Apple_Watch,550
 2026-12-25,en.wikipedia,Apple_Watch,772
+2026-12-26,en.wikipedia,Apple_Watch,790
 2026-10-01,en.wikipedia,Best_Buy,605
 2026-10-02,en.wikipedia,Best_Buy,582
 2026-10-03,en.wikipedia,Best_Buy,580
@@ -692,6 +694,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Best_Buy,1397
 2026-12-24,en.wikipedia,Best_Buy,709
 2026-12-25,en.wikipedia,Best_Buy,452
+2026-12-26,en.wikipedia,Best_Buy,695
 2026-10-01,en.wikipedia,Black_Friday_(shopping),732
 2026-10-02,en.wikipedia,Black_Friday_(shopping),712
 2026-10-03,en.wikipedia,Black_Friday_(shopping),647
@@ -1039,6 +1042,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Costco,1987
 2026-12-24,en.wikipedia,Costco,1875
 2026-12-25,en.wikipedia,Costco,1721
+2026-12-26,en.wikipedia,Costco,2051
 2026-10-01,en.wikipedia,Cyber_Monday,122
 2026-10-02,en.wikipedia,Cyber_Monday,130
 2026-10-03,en.wikipedia,Cyber_Monday,137
@@ -1212,6 +1216,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Dyson_(company),572
 2026-12-24,en.wikipedia,Dyson_(company),443
 2026-12-25,en.wikipedia,Dyson_(company),536
+2026-12-26,en.wikipedia,Dyson_(company),578
 2026-10-01,en.wikipedia,EBay,1732
 2026-10-02,en.wikipedia,EBay,1614
 2026-10-03,en.wikipedia,EBay,1554
@@ -1298,6 +1303,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,EBay,1566
 2026-12-24,en.wikipedia,EBay,1285
 2026-12-25,en.wikipedia,EBay,1255
+2026-12-26,en.wikipedia,EBay,1447
 2026-10-01,en.wikipedia,Etsy,528
 2026-10-02,en.wikipedia,Etsy,539
 2026-10-03,en.wikipedia,Etsy,518
@@ -1384,6 +1390,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Etsy,442
 2026-12-24,en.wikipedia,Etsy,503
 2026-12-25,en.wikipedia,Etsy,500
+2026-12-26,en.wikipedia,Etsy,437
 2026-10-01,en.wikipedia,IPad,1135
 2026-10-02,en.wikipedia,IPad,1239
 2026-10-03,en.wikipedia,IPad,959
@@ -1557,6 +1564,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,IPhone,2319
 2026-12-24,en.wikipedia,IPhone,2111
 2026-12-25,en.wikipedia,IPhone,2197
+2026-12-26,en.wikipedia,IPhone,2450
 2026-10-01,en.wikipedia,Klarna,406
 2026-10-02,en.wikipedia,Klarna,375
 2026-10-03,en.wikipedia,Klarna,323
@@ -1643,6 +1651,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Klarna,331
 2026-12-24,en.wikipedia,Klarna,217
 2026-12-25,en.wikipedia,Klarna,243
+2026-12-26,en.wikipedia,Klarna,238
 2026-10-01,en.wikipedia,Lego,1680
 2026-10-02,en.wikipedia,Lego,1961
 2026-10-03,en.wikipedia,Lego,1472
@@ -1816,6 +1825,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,MacBook_Air,428
 2026-12-24,en.wikipedia,MacBook_Air,407
 2026-12-25,en.wikipedia,MacBook_Air,415
+2026-12-26,en.wikipedia,MacBook_Air,432
 2026-10-01,en.wikipedia,Meta_Quest_3,297
 2026-10-02,en.wikipedia,Meta_Quest_3,308
 2026-10-03,en.wikipedia,Meta_Quest_3,285
@@ -1902,6 +1912,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Meta_Quest_3,307
 2026-12-24,en.wikipedia,Meta_Quest_3,327
 2026-12-25,en.wikipedia,Meta_Quest_3,451
+2026-12-26,en.wikipedia,Meta_Quest_3,444
 2026-10-01,en.wikipedia,Nintendo_Switch_2,2473
 2026-10-02,en.wikipedia,Nintendo_Switch_2,2488
 2026-10-03,en.wikipedia,Nintendo_Switch_2,2594
@@ -2075,6 +2086,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,OLED,471
 2026-12-24,en.wikipedia,OLED,544
 2026-12-25,en.wikipedia,OLED,485
+2026-12-26,en.wikipedia,OLED,507
 2026-10-01,en.wikipedia,PlayStation_5,3502
 2026-10-02,en.wikipedia,PlayStation_5,3521
 2026-10-03,en.wikipedia,PlayStation_5,3395
@@ -2161,6 +2173,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,PlayStation_5,3636
 2026-12-24,en.wikipedia,PlayStation_5,3472
 2026-12-25,en.wikipedia,PlayStation_5,4299
+2026-12-26,en.wikipedia,PlayStation_5,4209
 2026-10-01,en.wikipedia,Robotic_vacuum_cleaner,57
 2026-10-02,en.wikipedia,Robotic_vacuum_cleaner,60
 2026-10-03,en.wikipedia,Robotic_vacuum_cleaner,92
@@ -2247,6 +2260,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Robotic_vacuum_cleaner,93
 2026-12-24,en.wikipedia,Robotic_vacuum_cleaner,121
 2026-12-25,en.wikipedia,Robotic_vacuum_cleaner,117
+2026-12-26,en.wikipedia,Robotic_vacuum_cleaner,129
 2026-10-01,en.wikipedia,Samsung_Galaxy,701
 2026-10-02,en.wikipedia,Samsung_Galaxy,738
 2026-10-03,en.wikipedia,Samsung_Galaxy,764
@@ -2333,6 +2347,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Samsung_Galaxy,666
 2026-12-24,en.wikipedia,Samsung_Galaxy,617
 2026-12-25,en.wikipedia,Samsung_Galaxy,659
+2026-12-26,en.wikipedia,Samsung_Galaxy,654
 2026-10-01,en.wikipedia,Shein,813
 2026-10-02,en.wikipedia,Shein,722
 2026-10-03,en.wikipedia,Shein,705
@@ -2506,6 +2521,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Shopify,697
 2026-12-24,en.wikipedia,Shopify,531
 2026-12-25,en.wikipedia,Shopify,460
+2026-12-26,en.wikipedia,Shopify,496
 2026-10-01,en.wikipedia,Singles'_Day,96
 2026-10-02,en.wikipedia,Singles'_Day,90
 2026-10-03,en.wikipedia,Singles'_Day,96
@@ -2679,6 +2695,7 @@ date,project,article,views
 2026-12-23,en.wikipedia,Steam_Deck,641
 2026-12-24,en.wikipedia,Steam_Deck,698
 2026-12-25,en.wikipedia,Steam_Deck,671
+2026-12-26,en.wikipedia,Steam_Deck,801
 2026-10-01,en.wikipedia,Target_Corporation,1091
 2026-10-02,en.wikipedia,Target_Corporation,987
 2026-10-03,en.wikipedia,Target_Corporation,887
@@ -3026,3 +3043,4 @@ date,project,article,views
 2026-12-23,en.wikipedia,Xbox_Series_X_and_Series_S,1410
 2026-12-24,en.wikipedia,Xbox_Series_X_and_Series_S,1415
 2026-12-25,en.wikipedia,Xbox_Series_X_and_Series_S,1510
+2026-12-26,en.wikipedia,Xbox_Series_X_and_Series_S,1593
